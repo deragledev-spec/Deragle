@@ -126,24 +126,26 @@ function findImageUrl(entity){
   
   let imageUrl = null;
   
-  if(raw_urls_obj){
-    if ( typeof raw_urls_obj == "string" || raw_urls_obj instanceof String){
-      imageUrl = raw_urls_obj;
-    } else{
-      raw_urls_obj.forEach(obj=>{
-        if(obj.image){
-          imageUrl = obj.image;
-        }
-      })
-      
-    }
-  } else{
-    console.log("Raw image urls not found :",raw_urls_obj);
-  }
+  imageUrl = entity?.["image_enrichment"]?.["entity_images"]?.["main_image"]?.["image_url"] 
+  
+  
   
   
   if (!imageUrl || imageUrl.length === 0){
-    imageUrl = entity?.["image_enrichment"]?.["entity_images"]?.["main_image"]?.["image_url"] 
+    if(raw_urls_obj){
+      if ( typeof raw_urls_obj == "string" || raw_urls_obj instanceof String){
+        imageUrl = raw_urls_obj;
+      } else{
+        raw_urls_obj.forEach(obj=>{
+          if(obj.image){
+            imageUrl = obj.image;
+          }
+        })
+        
+      }
+    } else{
+    console.log("Raw image urls not found :",raw_urls_obj);
+    }
   }
   
   if(!imageUrl){
