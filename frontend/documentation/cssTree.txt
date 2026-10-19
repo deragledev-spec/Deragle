@@ -1,0 +1,60 @@
+Frontend/
+
+├── index.html
+│
+├── Assets/
+│   ├── Images/
+│   ├── Icons/
+│   └── Fonts/
+│
+├── Css/
+│   │
+│   ├── main.css              // imports everything
+│   │
+│   ├── base/
+│   │   ├── reset.css
+│   │   ├── variables.css
+│   │   ├── typography.css
+│   │   └── animations.css
+│   │
+│   ├── layout/
+│   │   ├── app.css
+│   │   ├── header.css
+│   │   ├── footer.css
+│   │   └── navigation.css
+│   │
+│   ├── components/
+│   │   ├── buttons.css
+│   │   ├── cards.css
+│   │   ├── pills.css
+│   │   ├── modal.css
+│   │   ├── loader.css
+│   │   └── skeleton.css
+│   │
+│   └── pages/
+│       ├── pulse.css
+│       ├── home.css
+│       └── account.css
+│
+└── Js/
+
+
+
+
+//imports 
+
+@import "./base/reset.css";
+@import "./base/variables.css";
+@import "./base/typography.css";
+
+@import "./layout/app.css";
+@import "./layout/header.css";
+@import "./layout/footer.css";
+
+@import "./components/buttons.css";
+@import "./components/cards.css";
+@import "./components/pills.css";
+
+@import "./pages/home.css";
+@import "./pages/pulse.css";
+@import "./pages/account.css";

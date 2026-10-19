@@ -1,0 +1,1 @@
+entities = ["Kpop","Bts","Blackpink","Ai","Football","Cricket","Politics"]

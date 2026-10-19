@@ -1,0 +1,21 @@
+:root{
+  --default-font: "Montserrat";
+  --space-us: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  
+  --z-base: 1;  /* normal content */
+  --z-content: 10;  /* normal content */
+  --z-sticky: 100;   /*sticky headers */
+  --z-dropdown: 500;   /* dropdowns */
+  --z-overlay1: 1000;  /* overlays */
+  --z-overlay2: 1250; /* " " " " */
+  --z-overlay3: 1500; /* " " " " */
+  --z-overlay4: 1750; /* " " " " */
+  --z-modal: 2000;  /* modals */
+  --z-toast: 3000;  /* notifications */
+  --z-loader: 4000;  /* full screen loader  */
+}

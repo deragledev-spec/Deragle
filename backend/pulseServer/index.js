@@ -1,0 +1,25 @@
+import express from "express";
+import cors from "cors";
+
+import pulseRoute from "./routes/pulseRoutes.js";
+import homeRoute from "./routes/homeRoutes.js";
+import reviewRoute from "./routes/reviewRoutes.js";
+
+const app = express();
+
+app.use(cors());
+
+app.use(express.json());
+
+const PORT = 8000;
+
+app.get("/", (req, res) => {
+  console.log("route root hit");
+  return res.send("welcome to Deragle pulse server");
+});
+
+app.use("/pulse", pulseRoute);
+app.use("/home", homeRoute);
+app.use("/review", reviewRoute);
+
+app.listen(PORT, () => console.log("Pulse server started"));

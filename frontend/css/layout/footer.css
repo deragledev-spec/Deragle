@@ -1,0 +1,363 @@
+/* ============================================================
+   APP FOOTER
+   Uniform Deragle Glass Navigation
+============================================================ */
+
+.app-footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 4rem;
+  min-height: 4rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+
+  padding: 0.35rem 0.65rem 0.45rem;
+  box-sizing: border-box;
+
+  /*
+    Slightly more opaque than the old glass.
+    This prevents white cards behind the footer
+    from glowing through too strongly.
+  */
+  background:
+    linear-gradient(
+      135deg,
+      rgba(248, 247, 255, 0.72),
+      rgba(224, 221, 250, 0.62)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  border-bottom: 0;
+
+  border-radius: 1.35rem 1.35rem 0 0;
+
+  backdrop-filter: blur(20px) saturate(115%);
+  -webkit-backdrop-filter: blur(20px) saturate(115%);
+
+  /*
+    Dark lavender shadow gives separation from
+    bright cards without making the footer look black.
+  */
+  box-shadow:
+    0 -10px 24px rgba(45, 43, 82, 0.16),
+    0 -3px 10px rgba(55, 52, 105, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+
+  z-index: var(--z-sticky);
+  isolation: isolate;
+}
+
+
+/* ---------------------------------
+   TOP GLASS HIGHLIGHT
+---------------------------------- */
+
+.app-footer::before {
+  content: "";
+  position: absolute;
+
+  left: 1rem;
+  right: 1rem;
+  top: 0;
+
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.58);
+
+  pointer-events: none;
+}
+
+
+/* ---------------------------------
+   FOOTER BUTTON
+---------------------------------- */
+
+.app-footer__btn {
+  min-width: 3rem;
+  height: 3.15rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  color: var(--text-secondary);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.30),
+      rgba(232, 229, 255, 0.18)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 1rem;
+
+  box-shadow:
+    0 4px 12px rgba(70, 76, 140, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42);
+
+  margin-left: var(--space-xs);
+
+  cursor: pointer;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    color 0.2s ease;
+}
+
+
+/* ---------------------------------
+   BUTTON HOVER
+---------------------------------- */
+
+.app-footer__btn:hover {
+  color: var(--home-header-brand);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.46),
+      rgba(232, 229, 255, 0.30)
+    );
+
+  border-color: rgba(255, 255, 255, 0.58);
+
+  box-shadow:
+    0 5px 14px rgba(70, 76, 140, 0.10),
+    inset 0 1px 0 rgba(255, 255, 255, 0.52);
+
+  transform: translateY(-1px);
+}
+
+
+/* ---------------------------------
+   BUTTON ACTIVE / PRESS
+---------------------------------- */
+
+.app-footer__btn:active {
+  transform: scale(0.94);
+}
+
+
+/* ---------------------------------
+   BUTTON CONTENT
+---------------------------------- */
+
+.app-footer__btn_content {
+  padding: var(--space-xs);
+
+  height: 100%;
+  width: 100%;
+
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.2rem;
+
+  justify-content: space-evenly;
+  align-items: center;
+
+  font-size: 0.7rem !important;
+
+  color: inherit;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* ---------------------------------
+   DEFAULT ICON
+---------------------------------- */
+
+.app-footer__btn_content svg {
+  width: 1.1rem;
+  height: 1.1rem;
+
+  flex-shrink: 0;
+}
+
+.app-footer__btn_content svg path {
+  fill: currentColor;
+}
+
+
+/* ---------------------------------
+   ACTIVE BUTTON
+---------------------------------- */
+
+.app-footer__btn_content--active {
+  padding: 0.55rem 0.72rem;
+
+  display: flex;
+  flex-direction: row;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 0.38rem;
+
+  background: var(--gradient-btn);
+
+  color: var(--text-on-primary) !important;
+
+  border-radius: 0.85rem;
+
+  box-shadow:
+    0 5px 15px rgba(92, 82, 200, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* ---------------------------------
+   ACTIVE HOVER
+---------------------------------- */
+
+.app-footer__btn:hover
+.app-footer__btn_content--active {
+  box-shadow:
+    0 6px 17px rgba(92, 82, 200, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+
+
+/* ---------------------------------
+   ACTIVE ICON
+---------------------------------- */
+
+.app-footer__btn_content--active svg path {
+  fill: var(--text-on-primary) !important;
+}
+
+
+/* ---------------------------------
+   ACTIVE BUTTON PRESS
+---------------------------------- */
+
+.app-footer__btn:active
+.app-footer__btn_content--active {
+  transform: scale(0.96);
+}
+
+
+/* ---------------------------------
+   SMALL SCREENS
+---------------------------------- */
+
+@media (max-width: 600px) {
+
+  .app-footer {
+    height: 4rem;
+    min-height: 4rem;
+
+    padding:
+      0.3rem
+      0.5rem
+      0.4rem;
+
+    border-radius: 1.2rem 1.2rem 0 0;
+
+    box-shadow:
+      0 -9px 22px rgba(45, 43, 82, 0.15),
+      0 -3px 9px rgba(55, 52, 105, 0.09),
+      inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  }
+
+
+  .app-footer__btn {
+    min-width: 2.8rem;
+    height: 3rem;
+
+    margin-left: 0.15rem;
+
+    border-radius: 0.9rem;
+  }
+
+
+  .app-footer__btn_content {
+    font-size: 0.68rem !important;
+  }
+
+
+  .app-footer__btn_content--active {
+    padding:
+      0.5rem
+      0.65rem;
+
+    gap: 0.32rem;
+
+    border-radius: 0.8rem;
+  }
+
+}
+
+
+/* ---------------------------------
+   VERY SMALL SCREENS
+---------------------------------- */
+
+@media (max-width: 360px) {
+
+  .app-footer {
+    padding:
+      0.25rem
+      0.35rem
+      0.35rem;
+  }
+
+
+  .app-footer__btn {
+    min-width: 2.55rem;
+    height: 2.85rem;
+
+    border-radius: 0.8rem;
+  }
+
+
+  .app-footer__btn_content {
+    font-size: 0.62rem !important;
+    gap: 0.15rem;
+  }
+
+
+  .app-footer__btn_content svg {
+    width: 1rem;
+    height: 1rem;
+  }
+
+
+  .app-footer__btn_content--active {
+    padding:
+      0.45rem
+      0.55rem;
+
+    gap: 0.25rem;
+
+    border-radius: 0.72rem;
+  }
+
+}

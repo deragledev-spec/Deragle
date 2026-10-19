@@ -1,0 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+}
+.splashscreen{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+.wordmark_cont{
+  height: 20%;
+  width: 80%;
+}
+.wordmark_cont img{
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+.quotation{
+  margin-top: 0.5rem;
+}

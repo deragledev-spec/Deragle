@@ -1,0 +1,624 @@
+/* ================================================= */
+/* SEARCH PAGE HEADER                                */
+/* ================================================= */
+
+.searchPage__header {
+  width: calc(100% - 1rem);
+  max-width: 48rem;
+
+  min-height: 4rem;
+
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0.75rem 0.55rem;
+
+  box-sizing: border-box;
+}
+
+
+/* ================================================= */
+/* SEARCH BAR                                        */
+/* ================================================= */
+
+.searchPage__searchBar {
+  position: relative;
+
+  width: 100%;
+  max-width: 40rem;
+  height: 3.2rem;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 0.75rem;
+
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.62),
+      rgba(255, 255, 255, 0.38)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.82);
+
+  border-radius: 1.15rem;
+
+  backdrop-filter: blur(18px) saturate(115%);
+  -webkit-backdrop-filter: blur(18px) saturate(115%);
+
+  box-shadow:
+    0 8px 22px rgba(70, 76, 140, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+/* ================================================= */
+/* SEARCH BAR TOP HIGHLIGHT                          */
+/* ================================================= */
+
+.searchPage__searchBar::before {
+  content: "";
+
+  position: absolute;
+
+  left: 1rem;
+  right: 1rem;
+  top: 0;
+
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.82);
+
+  pointer-events: none;
+}
+
+
+/* ================================================= */
+/* SEARCH BAR FOCUS                                  */
+/* ================================================= */
+
+.searchPage__searchBar:focus-within {
+  border-color: rgba(255, 255, 255, 0.95);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.70),
+      rgba(255, 255, 255, 0.46)
+    );
+
+  box-shadow:
+    0 9px 24px rgba(70, 76, 140, 0.10),
+    0 0 0 3px rgba(126, 112, 230, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.82);
+}
+
+
+/* ================================================= */
+/* SEARCH ICON                                       */
+/* ================================================= */
+
+.searchPage__searchIcon {
+  width: 1.7rem;
+  height: 1.7rem;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-right: 0.5rem;
+
+  color: var(--home-header-brand);
+}
+
+.searchPage__searchIcon svg {
+  width: 1.3rem;
+  height: 1.3rem;
+
+  display: block;
+
+  opacity: 0.9;
+}
+
+.searchPage__searchIcon svg path {
+  fill: currentColor;
+}
+
+
+/* ================================================= */
+/* INPUT                                             */
+/* ================================================= */
+
+.searchPage__input {
+  width: 100%;
+  height: 100%;
+
+  flex: 1;
+  min-width: 0;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: var(--text-primary);
+
+  font-family: inherit;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  line-height: 1;
+}
+
+.searchPage__input::placeholder {
+  color: var(--text-muted);
+  opacity: 0.72;
+}
+
+.searchPage__input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.searchPage__input::-webkit-search-cancel-button {
+  display: none;
+}
+
+
+/* ================================================= */
+/* CANCEL                                            */
+/* ================================================= */
+
+.searchPage__cancel {
+  width: 2rem;
+  height: 2rem;
+
+  flex-shrink: 0;
+
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.55);
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.42);
+
+  color: var(--text-muted);
+
+  cursor: pointer;
+
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    transform 0.16s ease,
+    background 0.16s ease,
+    color 0.16s ease,
+    border-color 0.16s ease;
+}
+
+.searchPage__cancel:hover {
+  color: var(--home-header-brand);
+
+  background: rgba(255, 255, 255, 0.62);
+
+  border-color: rgba(255, 255, 255, 0.76);
+
+  transform: translateY(-1px);
+}
+
+.searchPage__cancel:active {
+  transform: scale(0.91);
+}
+
+.searchPage__cancel svg {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.searchPage__cancel svg path {
+  fill: currentColor;
+}
+
+
+/* ================================================= */
+/* SEARCH CATEGORIES                                 */
+/* ================================================= */
+
+.search-categories {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 1.6rem;
+
+  padding:
+    0.45rem
+    1rem
+    10rem;
+
+  box-sizing: border-box;
+}
+
+
+/* ================================================= */
+/* CATEGORY                                          */
+/* ================================================= */
+
+.search-category {
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.7rem;
+  
+}
+
+
+/* ================================================= */
+/* CATEGORY HEADER                                   */
+/* ================================================= */
+
+.search-category__header {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 1.8rem;
+}
+
+
+/* ================================================= */
+/* CATEGORY TITLE                                    */
+/* ================================================= */
+
+.search-category__title-cont {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 0.65rem;
+}
+
+
+/* ================================================= */
+/* CATEGORY NAME                                     */
+/* ================================================= */
+
+.search-category__name {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: 0.92rem;
+  font-weight: 700;
+
+  text-transform: capitalize;
+
+  white-space: nowrap;
+
+  letter-spacing: -0.015em;
+}
+
+
+/* ================================================= */
+/* CATEGORY SEPARATOR                                */
+/* ================================================= */
+
+.search-category__line {
+  height: 1px;
+
+  flex: 1;
+
+  margin-top: 0.15rem;
+
+  background:
+    linear-gradient(
+      90deg,
+      var(--border-muted),
+      rgba(126, 112, 230, 0.14),
+      transparent
+    );
+
+  opacity: 0.85;
+}
+
+/* ================================================= */
+/* CATEGORY OPTIONS                                  */
+/* ================================================= */
+
+.category-options__cont {
+  width: 100%;
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 0.72rem;
+}
+
+.category-options__cont > * {
+  flex-shrink: 0;
+}
+
+
+/* ================================================= */
+/* ENTITY CARD                                       */
+/* ================================================= */
+
+.search-entity-card {
+  min-width: 2rem;
+
+  display: flex;
+  align-items: center;
+
+  gap: 0.42rem;
+
+  padding:
+    0.3rem
+    0.7rem
+    0.3rem
+    0.3rem;
+
+  box-sizing: border-box;
+
+  border: 1px solid var(--search-pill-border);
+
+  border-radius: 999px;
+
+  /*
+    IMPORTANT:
+    This is intentionally much more WHITE than the
+    previous version so the pill reads as a surface,
+    not just a transparent outline.
+  */
+  background: var(--search-pill-bg);
+
+  backdrop-filter: blur(16px) saturate(110%);
+  -webkit-backdrop-filter: blur(16px) saturate(110%);
+
+  box-shadow:
+    var(--search-pill-shadow),
+    inset 0 1px 0 var(--search-pill-inner-highlight);
+
+  color: var(--text-secondary);
+
+  cursor: pointer;
+
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    transform 0.18s ease,
+    background 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+
+/* ================================================= */
+/* ENTITY CARD HOVER                                 */
+/* ================================================= */
+
+.search-entity-card:hover {
+  transform: translateY(-1px);
+
+  background: var(--search-pill-bg-hover);
+
+  border-color: var(--search-pill-border-hover);
+
+  box-shadow:
+    var(--search-pill-shadow-hover),
+    inset 0 1px 0 var(--search-pill-inner-highlight);
+}
+
+.search-entity-card:active {
+  transform: scale(0.96);
+
+  transition:
+    transform 0.08s ease;
+}
+
+
+/* ================================================= */
+/* ENTITY IMAGE                                      */
+/* ================================================= */
+
+.search-entity-card__image-cont {
+  width: 1.7rem;
+  height: 1.7rem;
+
+  flex-shrink: 0;
+
+  overflow: hidden;
+
+  border-radius: 50%;
+
+  border: 1px solid var(--search-pill-image-border);
+
+  background: var(--search-pill-image-bg);
+
+  box-shadow:
+    0 2px 6px rgba(70, 76, 140, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+
+.search-entity-card__image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+
+/* ================================================= */
+/* ENTITY NAME                                       */
+/* ================================================= */
+
+.search-entity-card__name {
+  max-width: 8rem;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+
+  color: var(--text-secondary);
+
+  font-size: 0.72rem;
+
+  font-weight: 550;
+
+  line-height: 1;
+}
+
+
+/* ================================================= */
+/* SMALL SCREENS                                     */
+/* ================================================= */
+
+@media (max-width: 600px) {
+
+  .searchPage__header {
+    width: calc(100% - 0.75rem);
+
+    padding:
+      0.65rem
+      0.35rem
+      0.75rem;
+  }
+
+  .searchPage__searchBar {
+    height: 3.15rem;
+
+    border-radius: 1.05rem;
+  }
+
+  .search-categories {
+    padding:
+      0.35rem
+      0.85rem
+      10rem;
+
+    gap: 1.45rem;
+  }
+
+  .category-options__cont {
+    gap: 0.65rem;
+  }
+
+}
+
+
+/* ================================================= */
+/* VERY SMALL SCREENS                                */
+/* ================================================= */
+
+@media (max-width: 360px) {
+
+  .searchPage__header {
+    width: calc(100% - 0.5rem);
+
+    padding:
+      0.55rem
+      0.25rem
+      0.65rem;
+  }
+
+  .searchPage__searchBar {
+    height: 3rem;
+
+    padding: 0 0.65rem;
+
+    border-radius: 1rem;
+  }
+
+  .searchPage__searchIcon {
+    width: 1.55rem;
+    height: 1.55rem;
+
+    margin-right: 0.4rem;
+  }
+
+  .searchPage__searchIcon svg {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+
+  .searchPage__input {
+    font-size: 0.86rem;
+  }
+
+  .searchPage__cancel {
+    width: 1.85rem;
+    height: 1.85rem;
+  }
+
+  .search-categories {
+    padding:
+      0.25rem
+      0.7rem
+      10rem;
+
+    gap: 1.3rem;
+  }
+
+  .search-category {
+    gap: 0.6rem;
+  }
+
+  .search-category__name {
+    font-size: 0.88rem;
+  }
+
+  .category-options__cont {
+    gap: 0.55rem;
+  }
+
+  .search-entity-card {
+    gap: 0.36rem;
+
+    padding:
+      0.27rem
+      0.6rem
+      0.27rem
+      0.27rem;
+  }
+
+  .search-entity-card__image-cont {
+    width: 1.6rem;
+    height: 1.6rem;
+  }
+
+  .search-entity-card__name {
+    max-width: 7rem;
+
+    font-size: 0.68rem;
+  }
+
+}

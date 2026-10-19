@@ -1,0 +1,285 @@
+/* ================================================= */
+/* ENTITY SCREEN                                     */
+/* ================================================= */
+
+.entity__screen {
+  position: relative;
+
+  width: 100%;
+  min-height: 100vh;
+  height: 100vh;
+
+  box-sizing: border-box;
+
+  overflow-x: hidden;
+  overflow-y: auto;
+
+  background: transparent;
+
+  color: var(--text-primary);
+}
+
+
+/* ================================================= */
+/* ENTITY SCREEN HEADER                               */
+/* ================================================= */
+
+.entity__screen_header {
+  position: sticky;
+
+  top: 0;
+  left: 0;
+
+  width: calc(100% - 1rem);
+  min-height: 4rem;
+
+  margin: 0 auto;
+
+  padding:
+    0.7rem
+    0.7rem;
+
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: var(--home-header-bg);
+
+  border: 0;
+  border-bottom: 1px solid var(--home-header-border);
+
+  border-radius:
+    0 0
+    1.4rem
+    1.4rem;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow:
+    var(--home-header-shadow),
+    inset 0 -1px 0 var(--home-header-inner-highlight);
+
+  z-index: var(--z-modal);
+
+  isolation: isolate;
+}
+
+
+/* ================================================= */
+/* HEADER TOP HIGHLIGHT                              */
+/* ================================================= */
+
+.entity__screen_header::before {
+  content: "";
+
+  position: absolute;
+
+  left: 1rem;
+  right: 1rem;
+  top: 0;
+
+  height: 1px;
+
+  background: var(--home-header-inner-highlight);
+
+  pointer-events: none;
+}
+
+
+/* ================================================= */
+/* BACK BUTTON                                       */
+/* ================================================= */
+
+.entity__backscreen_btn {
+  width: 2.75rem;
+  height: 2.75rem;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  background: var(--home-header-button-bg);
+
+  border: 1px solid var(--home-header-button-border);
+
+  border-radius: 50%;
+
+  color: var(--home-header-icon);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow:
+    var(--home-header-button-shadow),
+    inset 0 1px 0 var(--home-header-inner-highlight);
+
+  cursor: pointer;
+
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    transform 0.16s ease,
+    background 0.16s ease,
+    border-color 0.16s ease,
+    box-shadow 0.16s ease;
+}
+
+
+.entity__backscreen_btn:hover {
+  background: var(--home-header-bg);
+
+  border-color: var(--home-header-border);
+
+  box-shadow:
+    var(--home-header-button-shadow),
+    inset 0 1px 0 var(--home-header-inner-highlight);
+
+  transform: translateY(-1px);
+}
+
+
+.entity__backscreen_btn:active {
+  transform: scale(0.92);
+}
+
+
+/* ================================================= */
+/* BACK BUTTON SVG                                   */
+/* ================================================= */
+
+.entity__backscreen_btn svg {
+  width: 1.15rem;
+  height: 1.15rem;
+
+  flex-shrink: 0;
+}
+
+
+.entity__backscreen_btn svg path {
+  fill: currentColor;
+}
+
+
+/* ================================================= */
+/* ENTITY CARDS CONTAINER                            */
+/* ================================================= */
+
+.entity__cards_cont {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  width: min(94vw, 38rem);
+  max-width: 35rem;
+
+  margin: 1.45rem auto 2.25rem;
+
+  padding: 0rem;
+  
+  gap: 1.15rem;
+
+  box-sizing: border-box;
+
+}
+
+
+/* ================================================= */
+/* CONTAINER INNER HIGHLIGHT                         */
+/* ================================================= */
+
+.entity__cards_cont::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.18),
+      transparent 32%,
+      transparent 70%,
+      rgba(126, 112, 230, 0.035)
+    );
+}
+
+
+/* ================================================= */
+/* MOBILE                                            */
+/* ================================================= */
+
+@media (max-width: 600px) {
+
+  .entity__screen_header {
+    width: calc(100% - 0.75rem);
+
+    padding:
+      0.6rem
+      0.55rem;
+  }
+
+
+  .entity__backscreen_btn {
+    width: 2.65rem;
+    height: 2.65rem;
+  }
+
+
+  .entity__cards_cont {
+    width: calc(100% - 1.5rem);
+
+    margin-top: 0.85rem;
+
+    padding: 0.65rem;
+
+    border-radius: 1.1rem;
+  }
+
+}
+
+
+/* ================================================= */
+/* VERY SMALL SCREENS                                */
+/* ================================================= */
+
+@media (max-width: 360px) {
+
+  .entity__screen_header {
+    width: calc(100% - 0.5rem);
+
+    padding:
+      0.55rem
+      0.4rem;
+  }
+
+
+  .entity__backscreen_btn {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+
+  .entity__cards_cont {
+    width: calc(100% - 1.2rem);
+
+    margin-top: 0.7rem;
+
+    padding: 0.55rem;
+
+    border-radius: 1rem;
+  }
+
+}

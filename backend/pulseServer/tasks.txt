@@ -1,0 +1,4 @@
+1) extract title
+2) images ko extract krna hai 
+3) source image 
+4) location 

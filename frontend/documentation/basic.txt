@@ -1,0 +1,55 @@
+1) main.js  - only start app {
+  import {startApp} from routers/router.js
+  startApp()
+}
+  
+2) routers.js - decides what app will do {
+  eg :- home page , pulse page & account page eg code:-
+      export function startApp(){
+     renderPulse();
+    }
+}
+
+3) renderPulse() :- inject full page {
+  eg :- app.innerHTML = "";
+  app.append(
+  Header(),
+  Pills(),
+  Feed(), // render feed
+  Navbar()
+  )
+}
+
+4) states = manage states {
+  const appState = {
+  page:"pulse",
+  theme:"dark",
+  user:null,
+  pulseCache:[]
+  }
+}
+
+final structure 
+index.html
+      │
+      ▼
+main.js
+      │
+      ▼
+Router
+      │
+      ├──────────────┐
+      ▼              ▼
+renderHome()   renderPulse()   renderAccount()
+      │              │               │
+      ▼              ▼               ▼
+Components      Components      Components
+      │              │               │
+      ▼              ▼               ▼
+API Services ─────► Backend ─────► JSON
+      │
+      ▼
+State Cache
+      │
+      ▼
+DOM Update

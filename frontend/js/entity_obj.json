@@ -1,0 +1,425 @@
+{
+  _id: ObjectId('6aa0acc5e940bb970710df16'),
+  id: 'cristiano ronaldo',
+  api_queries: [
+    {
+      query: 'Cristiano Ronaldo Al Nassr',
+      page_num: 2,
+      page_day: '2026-09-23',
+      sleep_until: null,
+      stats: {
+        lifetime_articles: 78,
+        total_runs: 10,
+        successful_runs: 10,
+        last_run_at: ISODate('2026-09-23T04:00:22.267Z'),
+        last_run_articles: 7
+      }
+    },
+    {
+      query: 'Cristiano Ronaldo Portugal',
+      page_num: 1,
+      page_day: '2026-09-23',
+      sleep_until: null,
+      stats: {
+        lifetime_articles: 67,
+        total_runs: 7,
+        successful_runs: 7,
+        last_run_at: ISODate('2026-09-23T01:59:46.267Z'),
+        last_run_articles: 2
+      }
+    },
+    {
+      query: 'Cristiano Ronaldo career',
+      page_num: 0,
+      page_day: '2026-09-23',
+      sleep_until: ISODate('2026-09-23T09:00:02.230Z'),
+      stats: {
+        lifetime_articles: 73,
+        total_runs: 9,
+        successful_runs: 9,
+        last_run_at: ISODate('2026-09-23T03:00:02.433Z'),
+        last_run_articles: 1
+      }
+    }
+  ],
+  initial_popularity_score: 56.36,
+  initial_score: 54.51,
+  initial_trend_score: 50.19,
+  knowledge_graph: {
+    title: 'Cristiano Ronaldo',
+    type: 'Portuguese footballer',
+    entity_type: 'people, athlete, soccer_player',
+    kgmid: '/m/02xt6q',
+    knowledge_graph_search_link: 'https://www.google.com/search?kgmid=/m/02xt6q&hl=en-IN&q=Cristiano+Ronaldo',
+    serpapi_knowledge_graph_search_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en-IN&kgmid=%2Fm%2F02xt6q&q=Cristiano+Ronaldo',
+    header_images: [
+      {
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv09GaHyMTLrrluSWAyYuNg01eAjGElhpwPw1aFiZNuEu.webp',
+        source: 'https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQORiItpiOnTjKauhikLuVNZZmtoS3Z7CWfWwbNDcIruOhPj_McmvRXz4gmX3EuHX1_cePro1PJ8MpUT5k'
+      },
+      {
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv3UDt1Wdh22Fi5LOZYZfH00jF8K0Y9jqAwzpyWAIxHut.webp',
+        source: 'https://en.wikipedia.org/wiki/Cristiano_Ronaldo'
+      },
+      {
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqvz31CROvTFUWjSIa5bN3Kwy5QqZtxDSx4gfJ-YTtisGa.webp',
+        source: 'https://www.instagram.com/p/DNVviU1opUz/'
+      }
+    ],
+    description: 'Cristiano Ronaldo dos Santos Aveiro is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr and the Portugal national team.',
+    source: {
+      name: 'Wikipedia',
+      link: 'https://en.wikipedia.org/wiki/Cristiano_Ronaldo'
+    },
+    born: '5 February 1985 (age 41 years), Hospital Dr. Nélio Mendonça, Funchal, Portugal',
+    born_links: [
+      {
+        text: 'Hospital Dr. Nélio Mendonça, Funchal, Portugal',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=Hospital+Dr.+N%C3%A9lio+Mendon%C3%A7a&si=APenkKmVGdgpMPDQZoEWS8RIAhsqXAKlNLP0B8DNkkiU9KPI0aRObBJkIoG4BS147Xf4sBi1TrmWQwEqZtR5TJOm2VQCAQ6z43MxTlmdgtHCpsha2VdLryWyZ7IYNvPmQ3F9Edrj4av0UB47n1CBSizgNUskOwHdNwG3LvGxoUqSxuODZtYv98hXT4D9pkT_nnnvECkftw1KLvP56pzAlNmUq9z5YlHjXth4GElsLB3fXhKJK5I3urg%3D&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QmxN6BAgfEAI'
+      }
+    ],
+    current_teams: 'Portugal national football team (#7 / Forward), Al-Nassr FC (#7 / Forward)',
+    current_teams_links: [
+      {
+        text: 'Portugal national football team',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=Portugal+national+football+team&si=APenkKlisoOXLiCMwraINHtdqOQii4CK9kOlkQc8Apn-pS60yWrpvwpeZ70JtBD0zEAnGwwntRkGkctlgmKsyl8pwIkQB0VrZuaT0CpQM297X6gO9SDwvrT2kOxtsEn7c81ekXNhcSug3SHkO07EZFg59NdgkvxP_eeBxEw48QAE-Ov7UuEF3E5y8oF2EBSmW17UiyyDh1M6X9a_qyxSEv1lMyWykrB6QjP2nuqX0kOIFULHi3vhkxB3ikXfT8mM5cYBAJyiR_c0feqJuKEWRjy8EeG4gJGbKzN8lLdNc7sSmQXK5Pd57Ls%3D&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QmxN6BAghEAI'
+      },
+      {
+        text: 'Al-Nassr FC',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=Al-Nassr&si=APenkKlisoOXLiCMwraINHtdqOQii4CK9kOlkQc8Apn-pS60ydGMpYPgQv8E4D4bh60gH5jyFdMgdgMIu3YUarXrBfH0GcBBL7VzoPZ-O0UfsbfmlDhbRwUIDUezy3j7w969X8yDyGl8MeB2CDUxICS5JQaSPGUULR9jUCNH6VkArU0fh32D_rKZ5aRcjMV6d6Mm-8Zqp6JMz_xLz2yrN69c72z88uFMOdQMPLyD3Ql5MZodWSSwH6dPW7nG6sKA26x8qrMTl0XU&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QmxN6BAghEAM'
+      }
+    ],
+    children: 'Cristiano Ronaldo Jr, Angel dos Santos Aveiro',
+    children_links: [
+      {
+        text: 'Cristiano Ronaldo Jr',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=Cristiano+Ronaldo+Jr&si=APenkKkicnuBo3HChbgOSg9PTrSKjmOZoDYMZFfiLeKjxtW675VgZsyL1a6aTm_GqjrtRr8o6i3IleOD5vEsckEg216hlwy4tIhU32r4wljiBsi44PAjhWurJtHXgNSQOmuNftODLO9XAkT3vzN3ydMBVzIrHDI8pxz_ISBoYyC3VDXYy1-O3PXbas_CMVeIOlsAavBn-5YO6E-bXqNIKzFrS8Ys6Zr0OQPXfB2RmuQomhcy-T90iAa1TDrU0aSEknmE7Vn0rhKZ8wyn-Rqq1yxqbg4B-WcYEw%3D%3D&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QmxN6BAgjEAI'
+      },
+      {
+        text: 'Angel dos Santos Aveiro',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=Angel+dos+Santos+Aveiro&si=APenkKmVGdgpMPDQZoEWS8RIAhsqXAKlNLP0B8DNkkiU9KPI0Wk0tCKI9AibUpXm_Xw_9p-PVsbhL1wc4q11BJjUqYOW5VSrF2VqGr8-E22MzFZoj6mNRggeGCv-jLoZVhofzXiv0lwv8e99jSPKMu1xOoPmpugKHHIe2hox-1NlJGCLb1Ypb5KIGzWys7HgTbfoEedfvuY9Y4UqluJO-N6g9hDrHkptDL-kGnVC3dgmCxrPM1B-R2ydiiOcxq_gqUnWMmrrSmZi6JwIOLSUmQ5VbbMp9PlfxgN-rroKyk21Lo9RRpuGBFY%3D&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QmxN6BAgjEAM'
+      },
+      {
+        text: 'See more',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=cristiano+ronaldo+children&stick=H4sIAAAAAAAAAOPgE-LUz9U3MKooMSvUkspOttIvSM0vyEkFUkXF-XlWyRmZOSlFqXmLWKWSizKLSzIT8_IVivLzEnNS8hVgkgAxcTpORgAAAA&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34Q44YBegQIIxAE'
+      }
+    ],
+    net_worth: '120 crores USD (2026) Forbes',
+    net_worth_links: [ { text: 'Forbes', link: 'http://www.forbes.com/billionaires/' } ],
+    salary: '20.84 crores EUR (2026)',
+    height: '1.87 m',
+    full_name: 'Cristiano Ronaldo dos Santos Aveiro',
+    web_results: [
+      {
+        title: 'Stats',
+        snippet: 'Saudi Pro League · Al-Nassr · 2026-27',
+        stats: { matches: 4, goals: 2, assists: 0, yellow_cards: 0 },
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=&si=APenkKmuSA1p4JEtQx8bKw6exvfQi8v4l0X_SXIJd2EFDZCwb8hJXU1qKjF37vDKzAXcOerT_NX6fsj0CG4J3wXjWsKKfzF1aWK2ebM9apuOvYSTNktnorg%3D&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34Qi4sKegQIKxAB&ictx=0'
+      },
+      {
+        title: 'Cristiano Ronaldo - Soccer News, Rumors, & Updates',
+        snippet: 'Cristiano Ronaldo drops retirement bombshell after World Cup heartbreak Ronaldo and Portugal were eliminated in the Round of 16 at the 2026...',
+        thumbnail: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqvxHMvALczO-4R9eGGoDBppvdu59ZwjSvSHPqMrzDtuMN.jpeg',
+        source: 'FOX Sports',
+        date: '16 hours ago',
+        link: 'https://www.foxsports.com/soccer/cristiano-ronaldo-player'
+      },
+      {
+        title: 'Another day at work 💪🏽',
+        thumbnail: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv9ppQlPWQU-20OBHaXyJhJ5T2XRW38RnU7_wiaufZcMU.jpeg',
+        source: 'Instagram',
+        account_handle: '@cristiano',
+        source_image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv9QkM9PK_I9JW05zDknxFX-EcfpxdkbcZeP7S3G0CAAl.png',
+        date: '6 hours ago',
+        link: 'https://www.instagram.com/p/DdCaH6oAAhJ/'
+      }
+    ],
+    people_also_search_for: [
+      {
+        name: 'Harry Kane',
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv5XcJQYf_W-_icZ7vERXUPZZjzGL_EmRzx-jABk1Rihl.jpeg',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&si=APenkKkicnuBo3HChbgOSg9PTrSKjmOZoDYMZFfiLeKjxtW67xcqQ7lO9xsefNQI7FIxFgWcHyXhoL38iEpti-y2y3gg0vZ7TiTnDQkXmelA3HUiboo8ZFPXzv_evzuGNO_YZcCnbtC-fqY50hXdX_Zy-JdrsJIGeQeqBvAmEIhcoXIeYA-fxpIBljPCKAf2dnp6nxl683QV&q=Harry+Kane&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34Qs9oBKAB6BAgbEAY',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Harry+Kane&si=APenkKkicnuBo3HChbgOSg9PTrSKjmOZoDYMZFfiLeKjxtW67xcqQ7lO9xsefNQI7FIxFgWcHyXhoL38iEpti-y2y3gg0vZ7TiTnDQkXmelA3HUiboo8ZFPXzv_evzuGNO_YZcCnbtC-fqY50hXdX_Zy-JdrsJIGeQeqBvAmEIhcoXIeYA-fxpIBljPCKAf2dnp6nxl683QV',
+        extensions: [ 'Trending' ]
+      },
+      {
+        name: 'Lionel Messi',
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv5XcJQYf_W-_icZ7vERXUPavcwdxezTdDgopRV-3wnEW.jpeg',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&si=APenkKlisoOXLiCMwraINHtdqOQii4CK9kOlkQc8Apn-pS60ybG9ovOMb3nLT6fBQ2TUptEQsP--521yHweU32QTbjRgoDNPWqcVE6aGeI4NXHjGinTLjlxlN2JXklyLgAm2yBhtQRf5QDcU02VKyIjTv-7pYE-EweBSpx8ZVK3vqW-o0IulANkvVKD_UM3cc_-RtBL7amyQFGooyGpsEvlaY5foOULDtQ%3D%3D&q=Lionel+Messi&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34Qs9oBKAB6BAgbEAo',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Lionel+Messi&si=APenkKlisoOXLiCMwraINHtdqOQii4CK9kOlkQc8Apn-pS60ybG9ovOMb3nLT6fBQ2TUptEQsP--521yHweU32QTbjRgoDNPWqcVE6aGeI4NXHjGinTLjlxlN2JXklyLgAm2yBhtQRf5QDcU02VKyIjTv-7pYE-EweBSpx8ZVK3vqW-o0IulANkvVKD_UM3cc_-RtBL7amyQFGooyGpsEvlaY5foOULDtQ%3D%3D'
+      },
+      {
+        name: 'Arda Güler',
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv5XcJQYf_W-_icZ7vERXUPYyxdZjvjxadX0z1oMJZvBr.jpeg',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&si=APenkKmVGdgpMPDQZoEWS8RIAhsqXAKlNLP0B8DNkkiU9KPI0edY1_pU9I5DEZfy9vhGZ9MolrxW3DJioFWT3vVMzFGsqbxBKyQ5lCtehcvnb1HZVjrx7G1YsbfulhBtFsBs6Op8bZGmOsAMvUHsidJr4KB5xwm9aA0tIhSbvPaADCJu05x45PBwJFidAnFC5Xjq3Ldbin_gco47U73N_t9LQOU45WxzTg%3D%3D&q=Arda+G%C3%BCler&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34Qs9oBKAB6BAgbEA4',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Arda+G%C3%BCler&si=APenkKmVGdgpMPDQZoEWS8RIAhsqXAKlNLP0B8DNkkiU9KPI0edY1_pU9I5DEZfy9vhGZ9MolrxW3DJioFWT3vVMzFGsqbxBKyQ5lCtehcvnb1HZVjrx7G1YsbfulhBtFsBs6Op8bZGmOsAMvUHsidJr4KB5xwm9aA0tIhSbvPaADCJu05x45PBwJFidAnFC5Xjq3Ldbin_gco47U73N_t9LQOU45WxzTg%3D%3D',
+        extensions: [ 'Trending' ]
+      },
+      {
+        name: 'Neymar',
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv5XcJQYf_W-_icZ7vERXUPavmnWvAaU9gRH68WoxY3Bp.jpeg',
+        link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&si=APenkKkicnuBo3HChbgOSg9PTrSKjmOZoDYMZFfiLeKjxtW67xykp7RStDMslAcaORvz1AVmPbW4daH0DGBpDbMBhaHGddX0aNmCVJEOE68QNfF3IwhvmJXlZOo3kqaW89mbYOKRuo6wOaRpgzEUYnvgwaHYsjMOZ2DdchW-4HgMkQ2YJA6KsU_N_-RE4dFziRQKci2gifoE&q=Neymar&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34Qs9oBKAB6BAgbEBI',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Neymar&si=APenkKkicnuBo3HChbgOSg9PTrSKjmOZoDYMZFfiLeKjxtW67xykp7RStDMslAcaORvz1AVmPbW4daH0DGBpDbMBhaHGddX0aNmCVJEOE68QNfF3IwhvmJXlZOo3kqaW89mbYOKRuo6wOaRpgzEUYnvgwaHYsjMOZ2DdchW-4HgMkQ2YJA6KsU_N_-RE4dFziRQKci2gifoE'
+      }
+    ],
+    people_also_search_for_link: 'https://www.google.com/search?sca_esv=50369337f1543958&gl=in&hl=en&q=Cristiano+Ronaldo&stick=H4sIAAAAAAAAAONgFuLUz9U3MKooMStUQjC1BIMzU1LLEyuL_VIrSoJLUguKfzGKBaTmF-SkKiTmFOcrFKcmFiVnKKTlFy1iFXQuyiwuyUzMy1cIys9LzEnJv8UmyfDGoSIwl6-pc0m44SFW7UWbI5KCbdLDvh8HAGUNwYd0AAAA&sa=X&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QzO0BKAR6BAgbEBQ',
+    people_also_search_for_stick: 'H4sIAAAAAAAAAONgFuLUz9U3MKooMStUQjC1BIMzU1LLEyuL_VIrSoJLUguKfzGKBaTmF-SkKiTmFOcrFKcmFiVnKKTlFy1iFXQuyiwuyUzMy1cIys9LzEnJv8UmyfDGoSIwl6-pc0m44SFW7UWbI5KCbdLDvh8HAGUNwYd0AAAA',
+    profiles: [
+      {
+        name: 'Facebook',
+        link: 'https://www.facebook.com/Cristiano',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Cristiano+Ronaldo',
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv5zlAaM_F_4n6ZosWc90bLc_nUuNRrYhHvwC7v9PvdfW.png'
+      },
+      {
+        name: 'Instagram',
+        link: 'https://www.instagram.com/cristiano',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Cristiano+Ronaldo',
+        image: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/AGhA4ocPt2amMXeQ98qqv7BiiiDfL-PgfR1Bs5lwALcLljdCB2WAq5QfzagYmuxs.png'
+      },
+      {
+        name: 'YouTube',
+        link: 'https://www.youtube.com/@cristiano',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Cristiano+Ronaldo',
+        image: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAP1BMVEX_____z8__n5__kJD_gID_cHD_YGD_v7__39__ICD_AAD_r6__EBD_7-__oKD_MDD_QED_UFD_X1__j4__f396G04EAAAAhklEQVR4AeXQRQLDQAwDQC3bajj5_1dLYb63czYKf8VY50OcBO9swkyUB_SBkfJQlqOXeKJAz_FEQM9zVCqXInqRIy-RC9W-AJDypgCwyoGiV68LkLJFwX6CVJcr8nBwZJgLXMaDAs9RxsMcLE949IQnEnpoeKjEpC25o12OpVwkTURy_JQX1r4RC2S7kZYAAAAASUVORK5CYII.png'
+      },
+      {
+        name: 'X (Twitter)',
+        link: 'https://twitter.com/Cristiano',
+        serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google&gl=in&google_domain=google.com&hl=en&q=Cristiano+Ronaldo',
+        image: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAAAAABWESUoAAABhUlEQVR4AczOA6xcARCF4X_us23btuLUQR3WZlhbQW3bto2gtm3b2J3GN4tY74uHh3okOi42Nj4AAUDwTvDEhisABCOAEAzYTBh0bN-lc5d0QgAhHPqX4Y4pkd367Zc-xMcXCPDg8TPwxeQH724Uj9N95GJ4pnHxby1xgCmV3v-GsFb7k0Iee7UjaQgmIYe9v9O4-wUKWaATyMPAViwvr1NnOQWDdTV5CHYSaKWLmaGDyvU4mTgQcllracaFr-9uk-yLM8k8fAJff0IUTghRVFu3M1ynkYk4nchiqqU3Ry05RDibMMhjtj6Ht3dJxVk_l1G64cspOusychBsCWm01WNM0jFs0sbEYUtIIuTXNco588OLh09JxE6wweuXEAvfL9PQus3-iU80N34KCaQyUOcxTTuSjEmMRI5rS9JwIZfD1t7ceo34YIpnuQ4nGwP8XXlq_fJZd9jE8KBHC5IwAELJ7dWrZ6fOuNhkgFgAEEIAwA1MQkw0AgDC_wnKycrKSQ2iPAkAVyNzq8rxicIAAAAASUVORK5CYII.png'
+      }
+    ]
+  },
+  name: 'Cristiano Ronaldo',
+  organic_results: [
+    {
+      position: 1,
+      title: 'Cristiano Ronaldo',
+      link: 'https://en.wikipedia.org/wiki/Cristiano_Ronaldo',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESZwHrOzAVGD1sePYvHETZNjg2V2ggyf_qjA78q2td0VY82rIDuL5XV1NfFvHvaPn-_FlfyUlVtgiaxYKusnOeHF8GjfaORHJOo8a7rwFbkG8dAReck-8qqItIDTjmTPp6p14KN94t8JI&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoECDkQAQ&uoh=1',
+      displayed_link: 'https://en.wikipedia.org › wiki › Cristiano_Ronaldo',
+      thumbnail: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2nRM9y2IT22ttiEx41hf4RC_kC1v4qj3XkK2aSlnxBV6eXZtntvpu&usqp=CAE&s',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png',
+      snippet: 'Ronaldo is one of the most decorated players in the history of professional football, having won 35 trophies in his career, including five UEFA Champions ...',
+      snippet_highlighted_words: [
+        'one of the most decorated players in the history of professional football'
+      ],
+      about_this_result: {
+        source: {
+          description: 'Ronaldo is one of the most decorated players in the history of professional football, having won 35 trophies in his career, including five UEFA Champions ...',
+          source_info_link: 'https://en.wikipedia.org/wiki/Cristiano_Ronaldo',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAnklEQVR4AeTNIQiDQABG4b-u17X1aF6PK3YEO9iMJqPVau82y4FgMezS0oVLhqsHtrcqeqzDXv3CEz_6L4yTtZM3dnHmPTtjzXZAXKYVo4agkU2GI2Lloc6JDez1-flswMu1EQZ3xlE7lK8eKDkjtwE-crBMV-wesKmCiisGGepZIfQJpMj9SNb2MYWrChjVkULuCyCfRvsdmBieyQQAsoDk_9ryhFMAAAAASUVORK5CYII.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://en.wikipedia.org/wiki/Cristiano_Ronaldo&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FCristiano_Ronaldo',
+      source: 'Wikipedia',
+      read_more_link: 'https://en.wikipedia.org/wiki/Cristiano_Ronaldo#:~:text=Ronaldo%20is%20one%20of%20the,and%20the%20UEFA%20European%20Championship.'
+    },
+    {
+      position: 2,
+      title: 'Cristiano Ronaldo',
+      link: 'https://www.facebook.com/Cristiano/',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESWwHrOzAVoP8xta36snNa7K-d1bgM0LjKfPS5aGOsTG_8tnRbBzkKyyNCUtmH6rmI_eXIMgmnxzB-yF1SWY7lOdxpHGajVLfH_2tX5eUSyK3lJJj5qukSUIzj52U&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoECDcQAQ&uoh=1',
+      displayed_link: '17.5Cr+ followers',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png',
+      snippet: 'Welcome to the official Facebook page of Cristiano Ronaldo. basketball, tennis, football and text … incredible Esports World Cup.',
+      snippet_highlighted_words: [ 'Welcome to the official Facebook page of Cristiano Ronaldo' ],
+      about_this_result: {
+        source: {
+          description: 'Welcome to the official Facebook page of Cristiano Ronaldo. basketball, tennis, football and text … incredible Esports World Cup.',
+          source_info_link: 'https://www.facebook.com/Cristiano/',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAXVBMVEVHcEwHZv8HaP8IZ_8IZ_8IZv8IaP8IZ_8HZv8Haf8IZ_8IaP8IZ_8AXv8AV_8AYv-SqP_P1__m6__e5f9wlP____-tvP9jiv82c_8IZ_8Iaf-fsf________8AW_-wrobhAAAAH3RSTlMAM4bC6v1h7v8Z3UL_______7_________wRiFwenBhp_Z0gAAAOhJREFUeAFtk0UWwzAMBWWHFHOZe_9bBn9Nr7Mdg5AiQjZt17WNFFTTDxwZ-kKNigvUmJw2XGF0dByx1jlnPTPDjiYqDofj8XQ4L9bsL6vozpedq13_3eJk4G-XXPIac8zBHUs5EIl48Q4Tws3ziiAZ5f7j3Vq7O5b0iOGE1Z0cRxpqS3mwSbbU4VHndukW8GwHiQ_BzUO2KceIw7MIqJBHyIZk_WwKSv6KcD_frlsqt_P5joBELJ-3iNZD8YDC_82zz1pWS5U1u5bmmY1JLdMQmVoaOIxmIdVYDXWUxVAD8Xp_FvnN1mEG0f0e5ixC4ikAAAAASUVORK5CYII.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://www.facebook.com/Cristiano/&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.facebook.com%2FCristiano%2F',
+      source: 'Facebook · Cristiano Ronaldo'
+    },
+    {
+      position: 3,
+      title: 'Cristiano Ronaldo (@cristiano)',
+      link: 'https://www.instagram.com/cristiano/?hl=en',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESYgHrOzAVT_7dmy-DC-m5_Lm_Y63m9MI-AdJJwSl-IA4KgkCdNkuK8a_8Xm8-MryR7ayPf-5oM6Dw-6SSisiwoYdHTvbfDvWNcvMrFqGPRnM8ZAmSfUcKTF1MBz3HpmPDeHau&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoECGsQAQ&uoh=1',
+      displayed_link: '68Cr+ followers',
+      favicon: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/KC2BBCNAla9fb7i9RurNzPz6Ccz2jVWiEhgnwQJKyDc.png',
+      snippet: 'Football, art and passion. Proud to be part of Knight of Najd – Chapter II with @alnassr and @vhils. 100 moments from my journey, carved into one work. A ...',
+      snippet_highlighted_words: [ 'Football, art and passion' ],
+      about_this_result: {
+        source: {
+          description: 'Football, art and passion. Proud to be part of Knight of Najd – Chapter II with @alnassr and @vhils. 100 moments from my journey, carved into one work. A ...',
+          source_info_link: 'https://www.instagram.com/cristiano/?hl=en',
+          icon: 'https://serpapi.com/searches/6aa0acc128c7fb5861ff60d4/images/KC2BBCNAla9fb7i9RurNzFJsUZmLnwDp07ZlfjpinZDboSXIOVh_x6KNjzYe7clq.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://www.instagram.com/cristiano/?hl=en&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.instagram.com%2Fcristiano%2F%3Fhl%3Den',
+      source: 'Instagram · cristiano'
+    },
+    {
+      position: 4,
+      title: 'Cristiano Ronaldo | Official Website',
+      link: 'https://www.cristianoronaldo.com/',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESWQHrOzAVB7H1GCrKGOD_wHe8gP_2B4Uw011KIGyQLvgJDcWwuGzdMjJlmf8iiqJFOUfBzjk1Lu60T17FPkhAyRGygRV2JfmgfxU5-xAgTqyRUtFUJDz4e0un&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoFCIsBEAE&uoh=1',
+      displayed_link: 'https://www.cristianoronaldo.com',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADLcPMfAAAAE3RSTlMAC180SP7_vhz46ISasdF2JxaoX84AiwAAAPZJREFUeAGl0sG6xBAMBeCAA1qY93_Ym6Ttp9cs5yxI_XQh6JcYa53OnGt-QuQDgGgoZSCUSnTgzklGDDgUtXihBVrPKIaxtICQFEMQ5NLzEMbMOGSrNYOTGld0Ao4q4BVn4UHigUYX9gdNwanYZPnB8B89EOnGOYZJN37oWvUPShRHRuV6ZhTaMNp4nbDAsaOkmfXXHWGlLsDcsUSgczmAQjt-BvC5b2Chbc1Nxpl1tQLnjev6TmooU5t2LOwPRvmSsX6flMLqxXbFd8u0u3Xhu9mMDogL1zNRnLKNMVy4HlhgNAUYxEPfnmZKk2imZGg4N-mn_AEA5Q5-MXWy5wAAAABJRU5ErkJggg.png',
+      snippet: "Cristiano Ronaldo's highlights and achievements. Fitness, Nutrition and Mental Balance, founded by Cristiano Ronaldo.",
+      snippet_highlighted_words: [ "Cristiano Ronaldo's highlights and achievements" ],
+      about_this_result: {
+        source: {
+          description: "Cristiano Ronaldo's highlights and achievements. Fitness, Nutrition and Mental Balance, founded by Cristiano Ronaldo.",
+          source_info_link: 'https://www.cristianoronaldo.com/',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAOVBMVEVHcEwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADLcPMfAAAAE3RSTlMAC180SP7_vhz46ISasdF2JxaoX84AiwAAAPZJREFUeAGl0sG6xBAMBeCAA1qY93_Ym6Ttp9cs5yxI_XQh6JcYa53OnGt-QuQDgGgoZSCUSnTgzklGDDgUtXihBVrPKIaxtICQFEMQ5NLzEMbMOGSrNYOTGld0Ao4q4BVn4UHigUYX9gdNwanYZPnB8B89EOnGOYZJN37oWvUPShRHRuV6ZhTaMNp4nbDAsaOkmfXXHWGlLsDcsUSgczmAQjt-BvC5b2Chbc1Nxpl1tQLnjev6TmooU5t2LOwPRvmSsX6flMLqxXbFd8u0u3Xhu9mMDogL1zNRnLKNMVy4HlhgNAUYxEPfnmZKk2imZGg4N-mn_AEA5Q5-MXWy5wAAAABJRU5ErkJggg.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://www.cristianoronaldo.com/&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.cristianoronaldo.com%2F',
+      source: 'Cristiano Ronaldo | Official Website'
+    },
+    {
+      position: 5,
+      title: 'Cristiano Ronaldo',
+      link: 'https://x.com/Cristiano',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESTwHrOzAV7pVH3qFjz85ptzxbu5FHgPLPX3rsAwTn_-Xo1FiLoAhWLaM4YBjiiVmF9WGbcy0WMiDsEC2lr6ItU4Zbr9f2mSZvugDhy2p1csQ&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoECEEQAQ&uoh=1',
+      displayed_link: '11.4Cr+ followers',
+      thumbnail: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGe4y4ydNfYaNmYI6YsqNgqcsbP6w28vpBozv4owrlggPTal1Yc1PRMhW8AsZp86xabgs7uA&s',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png',
+      snippet: 'Welcome to the official account of Cristiano Ronaldo. Born February 5, 1985 Joined June 2010 82 Following 114.1M Followers Mention',
+      snippet_highlighted_words: [ 'Welcome to the official account of Cristiano Ronaldo' ],
+      images: [
+        'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGe4y4ydNfYaNmYI6YsqNgqcsbP6w28vpBozv4owrlggPTal1Yc1PRMhW8AsZp86xabgs7uA&s'
+      ],
+      about_this_result: {
+        source: {
+          description: 'Welcome to the official account of Cristiano Ronaldo. Born February 5, 1985 Joined June 2010 82 Following 114.1M Followers Mention',
+          source_info_link: 'https://x.com/Cristiano',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAAAAABXZoBIAAAAqUlEQVR4AdXQEQwCUQDG8b87pFkcRmGuyfFpFB-HuZ20_DA4yndLHj17dHJ08G_V1qp7vvWjT77t28cfKlIIMS54KmPa8uli35l4WGvNtyQ7G2CmF37M7WncQe-NidKW5CyYyDhboY5kRZelLshz5OyevK0dySVZNz1iT07r0LkpbJmqdcUoJyt-VVrAxkB0NRnzKhysGQfevt--mgavfOpi844hhFjyf-4xHWjgrPr73gAAAABJRU5ErkJggg.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://x.com/Cristiano&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fx.com%2FCristiano',
+      source: 'X · Cristiano'
+    },
+    {
+      position: 6,
+      title: 'Cristiano Ronaldo - Al Nassr Forward',
+      link: 'https://www.espn.in/football/player/_/id/22774/cristiano-ronaldo',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESeAHrOzAVxzcLE8odrmfTk3YqOBfWN76PPVajLH_aze8w6dizGZcFYQKS4JihO1KnrlgzH5YQCYsqpa0qVallwhaeYwPPYJEEz_JhZjTbO1B7AWdK7Xm1vx3DfUXCtC9PZFNZS-rvO8-VQeSM0vS_0BuqXuqyotqeKA&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoECDYQAQ&uoh=1',
+      displayed_link: 'https://www.espn.in › football › player › cristiano-ronal...',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAWlBMVEXsHCTsGyPsDxrsFR7uQUf82tz70tTtKjHxYWb____96OnsBBTzf4P71NXrAA_2pKf5wML3r7L3q67ydHfrAADwUVbtLzb_9_fvSE384uP6y830gobyeHzwWFzD1SbZAAAAj0lEQVR4AcXSNQKEQAAEQdx93f7_zHOZiQjptGA9u7KcYssLrCQtqxprWtSi67EhQxwnwnlEXFbCbcmgYtqPf7soEHNJjWTZNjdz82pu5lqVuBNtaE5LaMmMfiFv033yvM3w2vq4jK-Kl_E2nYjvUkm40ZzrgjsZZ8JppG0OhF2B2DY1VtGceVlg-fkjuaY7LXoMIxMy1FEAAAAASUVORK5CYII.png',
+      snippet: 'CristianoRonaldo · HT/WT. 1.88 m, 78 kg · Birthdate. 5/2/1985 (41) · Nationality. Portugal. Follow. 2026-27 Saudi Pro League Stats. START ...',
+      snippet_highlighted_words: [ 'CristianoRonaldo' ],
+      about_this_result: {
+        source: {
+          description: 'CristianoRonaldo · HT/WT. 1.88 m, 78 kg · Birthdate. 5/2/1985 (41) · Nationality. Portugal. Follow. 2026-27 Saudi Pro League Stats. START ...',
+          source_info_link: 'https://www.espn.in/football/player/_/id/22774/cristiano-ronaldo',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAAWlBMVEXsHCTsGyPsDxrsFR7uQUf82tz70tTtKjHxYWb____96OnsBBTzf4P71NXrAA_2pKf5wML3r7L3q67ydHfrAADwUVbtLzb_9_fvSE384uP6y830gobyeHzwWFzD1SbZAAAAj0lEQVR4AcXSNQKEQAAEQdx93f7_zHOZiQjptGA9u7KcYssLrCQtqxprWtSi67EhQxwnwnlEXFbCbcmgYtqPf7soEHNJjWTZNjdz82pu5lqVuBNtaE5LaMmMfiFv033yvM3w2vq4jK-Kl_E2nYjvUkm40ZzrgjsZZ8JppG0OhF2B2DY1VtGceVlg-fkjuaY7LXoMIxMy1FEAAAAASUVORK5CYII.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://www.espn.in/football/player/_/id/22774/cristiano-ronaldo&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.espn.in%2Ffootball%2Fplayer%2F_%2Fid%2F22774%2Fcristiano-ronaldo',
+      source: 'ESPN India',
+      read_more_link: 'https://www.espn.in/football/player/_/id/22774/cristiano-ronaldo#:~:text=CristianoRonaldo&text=HT%2FWT,1.88%20m%2C%2078%20kg&text=Birthdate,5%2F2%2F1985%20(41)&text=Nationality,START%20(SUB)'
+    },
+    {
+      position: 7,
+      title: 'UR · Cristiano',
+      link: 'https://www.youtube.com/@cristiano',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESWgHrOzAVGjNjj6vuKr5M4wjJxe6v_cw3nmMYppcMAwPO-rl3LwyJ3du96oi3yDHopSibvcVSiyA_76lLt0gcS9DKFh12LeXJzoHrl3CZjBBFl7y8aeuftEjDYQ&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoECDgQAQ&uoh=1',
+      displayed_link: '8.3Cr+ followers',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png',
+      snippet: 'Welcome to UR Cristiano - the official YouTube channel of Cristiano Ronaldo. Cristiano and Esports World Cup 2.3M views 1 month ago. Cristiano 69M views 1 year ...',
+      snippet_highlighted_words: [ 'Cristiano', 'Cristiano Ronaldo', 'Cristiano', 'Cristiano' ],
+      about_this_result: {
+        source: {
+          description: 'Welcome to UR Cristiano - the official YouTube channel of Cristiano Ronaldo. Cristiano and Esports World Cup 2.3M views 1 month ago. Cristiano 69M views 1 year ...',
+          source_info_link: 'https://www.youtube.com/@cristiano',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8_9hAAAAhUlEQVR4AWNwL_ChCFPHgP8MxqxA7ArEKVBcCcUNIAznI-RdQXrABgAZpv8ZjP6Tg0F6QQbsosCAXSADHmGVVPIC0jKEDHgAMuAbmgRE445D___feYzXIJBeBigH04BVW_9DAcgwqEGYaik2gGIvUByIlEbjDooTEiwps5GRlNmolpkowgBVP9wMSzSKGAAAAABJRU5ErkJggg.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://www.youtube.com/@cristiano&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.youtube.com%2F%40cristiano',
+      source: 'YouTube · UR · Cristiano'
+    },
+    {
+      position: 8,
+      title: 'Cristiano Ronaldo Al Nassr Forward, Profile & Stats',
+      link: 'https://www.premierleague.com/en/players/14937/cristiano-ronaldo/overview',
+      redirect_link: 'https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=CAESgQEB6zswFYKruaaH3fCmo9CMnNi4o5mcBdikeOhSnEYclSJRwuZv8GYhvJph96pNxj7bCQ6YdbqRpuTwEcgVLn8B0jx1WI3rweKotkqPJZbkDtmFPngil5jlDkN0hYi_aM5zP-Uxm4Stcr9RZTy3hq8d2q5tdAIa9-TJXNvYZTqUrf8&ved=2ahUKEwiT9fqgo-CWAxVcFRAIHVeMH34QFnoFCI4BEAE&uoh=1',
+      displayed_link: 'https://www.premierleague.com › players › overview',
+      favicon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX________49vjo5OiQhpLv7PBBLUXTzdQEAAne2d5vYnF5bXuupa-ck51jVWYcASKGfIi7s7zLw8tWRVgqATA0DDkvGDOTL-tcAAAAAXRSTlP484CiSAAAAPZJREFUeAF9z1GuhCAMQFFbAQqABanuf6kP49OgzMyFv5OSMv0OvtYhIswKsN0PqM1syfkQ3Yg2LWS4ZaYRwXMu9gg-4LwqQ0Q5KBwQsSxs0lq5Mr7QZUVcobVCKk_U7BXXuSzRAmr3xEW2KruzORgEnx-oG7ZjHGLxzvr0nmwJb7IbISHXYaHtTExErNaHDqv8I8fjGUyEN2q6cDOAinIie6NN4VJZ9qCDUOkW8vcoW4CVH3h85XRRfq1C62NSfD2VxbSjO1S8Y76flqqhw0IOFF_ICXpEB5BvJN1jvzFvFOGNuLOIEEVWMCDMMSy5IFgYcWz62R_ITxOWZserAgAAAABJRU5ErkJggg.png',
+      snippet: 'CristianoRonaldo · Nationality. Portugal Country Flag. Portugal · Preferred Foot. Right · Date of Birth. 05/02/1985. Appearances. 236. Goals. 103. Assists. 37.',
+      snippet_highlighted_words: [ 'CristianoRonaldo' ],
+      about_this_result: {
+        source: {
+          description: 'CristianoRonaldo · Nationality. Portugal Country Flag. Portugal · Preferred Foot. Right · Date of Birth. 05/02/1985. Appearances. 236. Goals. 103. Assists. 37.',
+          source_info_link: 'https://www.premierleague.com/en/players/14937/cristiano-ronaldo/overview',
+          icon: 'https://serpapi.com/images/i/iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y-mAAAARVBMVEX________49vjo5OiQhpLv7PBBLUXTzdQEAAne2d5vYnF5bXuupa-ck51jVWYcASKGfIi7s7zLw8tWRVgqATA0DDkvGDOTL-tcAAAAAXRSTlP484CiSAAAAPZJREFUeAF9z1GuhCAMQFFbAQqABanuf6kP49OgzMyFv5OSMv0OvtYhIswKsN0PqM1syfkQ3Yg2LWS4ZaYRwXMu9gg-4LwqQ0Q5KBwQsSxs0lq5Mr7QZUVcobVCKk_U7BXXuSzRAmr3xEW2KruzORgEnx-oG7ZjHGLxzvr0nmwJb7IbISHXYaHtTExErNaHDqv8I8fjGUyEN2q6cDOAinIie6NN4VJZ9qCDUOkW8vcoW4CVH3h85XRRfq1C62NSfD2VxbSjO1S8Y76flqqhw0IOFF_ICXpEB5BvJN1jvzFvFOGNuLOIEEVWMCDMMSy5IFgYcWz62R_ITxOWZserAgAAAABJRU5ErkJggg.png'
+        },
+        languages: [ 'en' ],
+        regions: [ 'IN' ]
+      },
+      about_page_link: 'https://www.google.com/search?q=About+https://www.premierleague.com/en/players/14937/cristiano-ronaldo/overview&tbm=ilp',
+      about_page_serpapi_link: 'https://serpapi.com/search.json?engine=google_about_this_result&google_domain=google.com&q=About+https%3A%2F%2Fwww.premierleague.com%2Fen%2Fplayers%2F14937%2Fcristiano-ronaldo%2Foverview',
+      source: 'Premier League',
+      read_more_link: 'https://www.premierleague.com/en/players/14937/cristiano-ronaldo/overview#:~:text=CristianoRonaldo&text=Nationality,Portugal&text=Preferred%20Foot,Right&text=Date%20of%20Birth,37'
+    }
+  ],
+  related_questions: [
+    {
+      question: 'How many kids does Ronaldo have?',
+      type: 'ai_overview',
+      page_token: 'bEBuEXicHdBdboIwAADg7DI-ThHnpolZUqEokWJLf6AvC7YiSvmZY-L6trvsVDvNkn1H-L5_zLmpfh9uZd93H8vxeBiGx1PbnszxUbX1OP_4atRY5cYcclUt589z57VQK_9zC9bvW4BZ13GPTJK020csuisKz9iAz5iSMLIa5s6CIAv9xItmB19ZfNGxgAtAqraXwhSkCoukObmqhkZ7AIsNLLRFVk1fbMzBWQfSwc5ifwhKIXjVyw3KeUoyHvSYVl1JhEx5EE7zKWe7FNUyIEXia0Q2pCd-OUMUhcQDWVTjJyH0nbv4S2xkTdnwpKa6Y1auFUSMT16G2JOzo7-4sspx_VK7KjVNloI9ZffJMYUu8yGOKH_f0RJk9_aMGbHqYmpmy_WB9VtKCd5xfc0uMtFVaZImDCKHoIyjWA6jQt1W7uj_c_VW1P2yu7anP0rtg4U',
+      serpapi_ai_overview_link: 'https://serpapi.com/search.json?engine=google_ai_overview&page_token=bEBuEXicHdBdboIwAADg7DI-ThHnpolZUqEokWJLf6AvC7YiSvmZY-L6trvsVDvNkn1H-L5_zLmpfh9uZd93H8vxeBiGx1PbnszxUbX1OP_4atRY5cYcclUt589z57VQK_9zC9bvW4BZ13GPTJK020csuisKz9iAz5iSMLIa5s6CIAv9xItmB19ZfNGxgAtAqraXwhSkCoukObmqhkZ7AIsNLLRFVk1fbMzBWQfSwc5ifwhKIXjVyw3KeUoyHvSYVl1JhEx5EE7zKWe7FNUyIEXia0Q2pCd-OUMUhcQDWVTjJyH0nbv4S2xkTdnwpKa6Y1auFUSMT16G2JOzo7-4sspx_VK7KjVNloI9ZffJMYUu8yGOKH_f0RJk9_aMGbHqYmpmy_WB9VtKCd5xfc0uMtFVaZImDCKHoIyjWA6jQt1W7uj_c_VW1P2yu7anP0rtg4U',
+      next_page_token: 'eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJIb3cgbWFueSBraWRzIGRvZXMgUm9uYWxkbyBoYXZlPyIsImxrIjoiR2g5b2IzY2diV0Z1ZVNCcmFXUnpJR1J2WlhNZ2NtOXVZV3hrYnlCb1lYWmwiLCJicyI6ImMtTnk1Vkx3eUM5WHlFM01xMVRJemt3cFZrakpUeTFXQ01yUFM4eEp5VmZJU0N4THRUZFNsSkxQd0ZSVGhLU0d5NHBMeGhPaHJTaTFKTE1vTXk5ZElUTlB3Y2pBeU56ZVNFcEtJaE9oQlM0UGt1Unk1cElMejhoWEFNb25wUmFYNkNqNHBoWVhaeXJrRjhHTUF6dWdIS0VDWkdvdVRBM1VTSzVJTGkwa0J5UXFKR1htNUdRQ2VabEZxU0JsS0FMMlJ0cFNta2pPd2E5YWdCRUEiLCJpZCI6ImZjX3dxeWdhcE9NTHR5cXdQQVAxNWotOEFjXzUifQ==',
+      serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJIb3cgbWFueSBraWRzIGRvZXMgUm9uYWxkbyBoYXZlPyIsImxrIjoiR2g5b2IzY2diV0Z1ZVNCcmFXUnpJR1J2WlhNZ2NtOXVZV3hrYnlCb1lYWmwiLCJicyI6ImMtTnk1Vkx3eUM5WHlFM01xMVRJemt3cFZrakpUeTFXQ01yUFM4eEp5VmZJU0N4THRUZFNsSkxQd0ZSVGhLU0d5NHBMeGhPaHJTaTFKTE1vTXk5ZElUTlB3Y2pBeU56ZVNFcEtJaE9oQlM0UGt1Unk1cElMejhoWEFNb25wUmFYNkNqNHBoWVhaeXJrRjhHTUF6dWdIS0VDWkdvdVRBM1VTSzVJTGkwa0J5UXFKR1htNUdRQ2VabEZxU0JsS0FMMlJ0cFNta2pPd2E5YWdCRUEiLCJpZCI6ImZjX3dxeWdhcE9NTHR5cXdQQVAxNWotOEFjXzUifQ%3D%3D'
+    },
+    {
+      question: 'Is Ronaldo retiring in 2027?',
+      type: 'ai_overview',
+      page_token: '21_n1HicHdBdboIwAADg7DI-ClR00cQsYyKGCKSlf_RlgVZRWqEbONS33WWn2mmW7DvC9_1jzq3-feKnYbD9ynHGcZzWXVebw1R2F6fs7610ZGlMVUq9WjwvvJejXIf9GLx1YwCJtXSD3BxsjxwoUXLV4ybeS5cmgqCEEEowsEWJaYuiuctnyiuAsaxRRHrLXDbQz6gGip_8wlCKeOwibW45UB_pQ8-Qa0nF0s2B1Z7aJGN1dv0EWMg28TzHNBXYEHHRftXESWUCRhq1p8xcK6ruUKMTiuJrTnxXtNbjD-njaDtCLfYlrfPtTN0OTJ1kuEzxDs0lVxDS11vKuiELt010jgO0S-8ZExizYi70kKQhimBrFhgTIEL5kI3KDji4kGhoJ0f5tZ5N_sfW78fLsLKfXf0HHZt4_Q',
+      serpapi_ai_overview_link: 'https://serpapi.com/search.json?engine=google_ai_overview&page_token=21_n1HicHdBdboIwAADg7DI-ClR00cQsYyKGCKSlf_RlgVZRWqEbONS33WWn2mmW7DvC9_1jzq3-feKnYbD9ynHGcZzWXVebw1R2F6fs7610ZGlMVUq9WjwvvJejXIf9GLx1YwCJtXSD3BxsjxwoUXLV4ybeS5cmgqCEEEowsEWJaYuiuctnyiuAsaxRRHrLXDbQz6gGip_8wlCKeOwibW45UB_pQ8-Qa0nF0s2B1Z7aJGN1dv0EWMg28TzHNBXYEHHRftXESWUCRhq1p8xcK6ruUKMTiuJrTnxXtNbjD-njaDtCLfYlrfPtTN0OTJ1kuEzxDs0lVxDS11vKuiELt010jgO0S-8ZExizYi70kKQhimBrFhgTIEL5kI3KDji4kGhoJ0f5tZ5N_sfW78fLsLKfXf0HHZt4_Q',
+      next_page_token: 'eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJJcyBSb25hbGRvIHJldGlyaW5nIGluIDIwMjc/IiwibGsiOiJHaGhwY3lCeWIyNWhiR1J2SUhKbGRHbHlhVzVuSURJd01qYyIsImJzIjoiYy1OeTVWTHd5QzlYeUUzTXExVEl6a3dwVmtqSlR5MVdDTXJQUzh4SnlWZklTQ3hMdFRkU2xKTFB3RlJUaEtTR3k0cEx4aE9oclNpMUpMTW9NeTlkSVROUHdjakF5TnplU0VwS0loT2hCUzRQa3VSeTVwSUx6OGhYQU1vbnBSYVg2Q2o0cGhZWFp5cmtGOEdNQXp1Z0hLRUNaR291VEEzVVNLNUlMaTBrQnlRcUpHWG01R1FDZVpsRnFTQmxLQUwyUnRwU21rak93YTlhZ0JFQSIsImlkIjoiZmNfd3F5Z2FwT01MdHlxd1BBUDE1ai04QWNfNSJ9',
+      serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJJcyBSb25hbGRvIHJldGlyaW5nIGluIDIwMjc%2FIiwibGsiOiJHaGhwY3lCeWIyNWhiR1J2SUhKbGRHbHlhVzVuSURJd01qYyIsImJzIjoiYy1OeTVWTHd5QzlYeUUzTXExVEl6a3dwVmtqSlR5MVdDTXJQUzh4SnlWZklTQ3hMdFRkU2xKTFB3RlJUaEtTR3k0cEx4aE9oclNpMUpMTW9NeTlkSVROUHdjakF5TnplU0VwS0loT2hCUzRQa3VSeTVwSUx6OGhYQU1vbnBSYVg2Q2o0cGhZWFp5cmtGOEdNQXp1Z0hLRUNaR291VEEzVVNLNUlMaTBrQnlRcUpHWG01R1FDZVpsRnFTQmxLQUwyUnRwU21rak93YTlhZ0JFQSIsImlkIjoiZmNfd3F5Z2FwT01MdHlxd1BBUDE1ai04QWNfNSJ9'
+    },
+    {
+      question: 'Who is best, Messi or Ronaldo?',
+      type: 'ai_overview',
+      page_token: 'ZJmqynicHdDbToMwGADg-DK7dAXcDEsWE1zLwFGltj-HG1MKG0I5KRvb7nwXn8qn0fgEX_J9fev3tv65OZXj2H-u5vNpmm4PXXfQxa3qmrn8vLRqrqTWmVT1anm_NB72ao2PnvM4eE4o-h42DHFCjpnWg7L8lG8JSk3dsmv6mFyMfWxqyF07UoJFhWsHAfYsZnijbMtJcj_ksX8WLtnRWDOmaQimsRMYnhJEcdIYY7HtYwZ2JQ1bhPXZLzYOyDaZMuJbSowDtQCAOy7VwJgJQ1jfmaFgZRr1S44Mj1fOMUWB9exS_HolgXLtikKZZtCNOVqEeQMMgDTBhpKoXjS7iDBc5paKdZvEzgsXZ1TExBKYhAGHYcdLJzl373_GVVW6EXW-fEVkSsxe5nhBqVj4eeW8ZKI2BcYXicoxn2Z7dVpbs__P9du-GVf9R3f4Bb5AgVo',
+      serpapi_ai_overview_link: 'https://serpapi.com/search.json?engine=google_ai_overview&page_token=ZJmqynicHdDbToMwGADg-DK7dAXcDEsWE1zLwFGltj-HG1MKG0I5KRvb7nwXn8qn0fgEX_J9fev3tv65OZXj2H-u5vNpmm4PXXfQxa3qmrn8vLRqrqTWmVT1anm_NB72ao2PnvM4eE4o-h42DHFCjpnWg7L8lG8JSk3dsmv6mFyMfWxqyF07UoJFhWsHAfYsZnijbMtJcj_ksX8WLtnRWDOmaQimsRMYnhJEcdIYY7HtYwZ2JQ1bhPXZLzYOyDaZMuJbSowDtQCAOy7VwJgJQ1jfmaFgZRr1S44Mj1fOMUWB9exS_HolgXLtikKZZtCNOVqEeQMMgDTBhpKoXjS7iDBc5paKdZvEzgsXZ1TExBKYhAGHYcdLJzl373_GVVW6EXW-fEVkSsxe5nhBqVj4eeW8ZKI2BcYXicoxn2Z7dVpbs__P9du-GVf9R3f4Bb5AgVo',
+      next_page_token: 'eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJXaG8gaXMgYmVzdCwgTWVzc2kgb3IgUm9uYWxkbz8iLCJsayI6IkdoOTNhRzhnYVhNZ1ltVnpkQ0JwYmlCdFpYTnphU0J2Y2lCeWIyNWhiR1J2IiwiYnMiOiJjLU55NVZMd3lDOVh5RTNNcTFUSXprd3BWa2pKVHkxV0NNclBTOHhKeVZmSVNDeEx0VGRTbEpMUHdGUlRoS1NHeTRwTHhoT2hyU2kxSkxNb015OWRJVE5Qd2NqQXlOemVTRXBLSWhPaEJTNFBrdVJ5NXBJTHo4aFhBTW9ucFJhWDZDajRwaFlYWnlya0Y4R01BenVnSEtFQ1pHb3VUQTNVU0s1SUxpMGtCeVFxSkdYbTVHUUNlWmxGcVNCbEtBTDJSdHBTbWtqT3dhOWFnQkVBIiwiaWQiOiJmY193cXlnYXBPTUx0eXF3UEFQMTVqLThBY181In0=',
+      serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJXaG8gaXMgYmVzdCwgTWVzc2kgb3IgUm9uYWxkbz8iLCJsayI6IkdoOTNhRzhnYVhNZ1ltVnpkQ0JwYmlCdFpYTnphU0J2Y2lCeWIyNWhiR1J2IiwiYnMiOiJjLU55NVZMd3lDOVh5RTNNcTFUSXprd3BWa2pKVHkxV0NNclBTOHhKeVZmSVNDeEx0VGRTbEpMUHdGUlRoS1NHeTRwTHhoT2hyU2kxSkxNb015OWRJVE5Qd2NqQXlOemVTRXBLSWhPaEJTNFBrdVJ5NXBJTHo4aFhBTW9ucFJhWDZDajRwaFlYWnlya0Y4R01BenVnSEtFQ1pHb3VUQTNVU0s1SUxpMGtCeVFxSkdYbTVHUUNlWmxGcVNCbEtBTDJSdHBTbWtqT3dhOWFnQkVBIiwiaWQiOiJmY193cXlnYXBPTUx0eXF3UEFQMTVqLThBY181In0%3D'
+    },
+    {
+      question: 'Is Ronaldo a billionaire or a billionaire?',
+      type: 'ai_overview',
+      page_token: 'RWF4QXicHdBdboIwAADg7DI-KpWfJSZmSRH8idS10iJ9WaAVEVqoioq87S471U6zZN8Rvu8fdW7q37dH2XXmNptMns_n-NS2J3Uci1ZPsturERORKZVnop557x74KMQ8uK-hf1lDTI1hC2LtmSGZDl5RKMNIm4rbar8LzJk0hmW0v5KV9JAynC-lxX2QErphex9gXoNNnACcW8KKgw3FCjo4ASHxrSFP-HUf8kQsXYSTMI2mEpMFmlKmXD6V7o72hKq6x1Om8wXBxyVpt3FItww6QkUgtVWbDsTjVamTZlNEtdtKZhI5CAcBtiOaVJENK04BFA25cqbuuEKaMdUEpbTFQTXpAX7GtLeOh9CmQYijmF22cQnTvj1jSgZRKU1ph7Dl9LxBnqgR2q3MLU0QzoDxJIg6NEBPPkeFeMzt0f_n_KvQ3cxc29Mfg8mC1w',
+      serpapi_ai_overview_link: 'https://serpapi.com/search.json?engine=google_ai_overview&page_token=RWF4QXicHdBdboIwAADg7DI-KpWfJSZmSRH8idS10iJ9WaAVEVqoioq87S471U6zZN8Rvu8fdW7q37dH2XXmNptMns_n-NS2J3Uci1ZPsturERORKZVnop557x74KMQ8uK-hf1lDTI1hC2LtmSGZDl5RKMNIm4rbar8LzJk0hmW0v5KV9JAynC-lxX2QErphex9gXoNNnACcW8KKgw3FCjo4ASHxrSFP-HUf8kQsXYSTMI2mEpMFmlKmXD6V7o72hKq6x1Om8wXBxyVpt3FItww6QkUgtVWbDsTjVamTZlNEtdtKZhI5CAcBtiOaVJENK04BFA25cqbuuEKaMdUEpbTFQTXpAX7GtLeOh9CmQYijmF22cQnTvj1jSgZRKU1ph7Dl9LxBnqgR2q3MLU0QzoDxJIg6NEBPPkeFeMzt0f_n_KvQ3cxc29Mfg8mC1w',
+      next_page_token: 'eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJJcyBSb25hbGRvIGEgYmlsbGlvbmFpcmUgb3IgYSBiaWxsaW9uYWlyZT8iLCJsayI6ImM1UFN6Q3hXS01yUFM4eEp5VmRJVkVqS3pNbkpCUEl5aTFJVjhvdFFCUUEiLCJicyI6ImMtTnk1Vkx3eUM5WHlFM01xMVRJemt3cFZrakpUeTFXQ01yUFM4eEp5VmZJU0N4THRUZFNsSkxQd0ZSVGhLU0d5NHBMeGhPaHJTaTFKTE1vTXk5ZElUTlB3Y2pBeU56ZVNFcEtJaE9oQlM0UGt1Unk1cElMejhoWEFNb25wUmFYNkNqNHBoWVhaeXJrRjhHTUF6dWdIS0VDWkdvdVRBM1VTSzVJTGkwa0J5UXFKR1htNUdRQ2VabEZxU0JsS0FMMlJ0cFNta2pPd2E5YWdCRUEiLCJpZCI6ImZjX3dxeWdhcE9NTHR5cXdQQVAxNWotOEFjXzUifQ==',
+      serpapi_link: 'https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRXFFQkNtSkJTbWxVTkhSS2JESXlhbmQyTFdaSU9WbG5iR1l6U0RJMVpWbFNTMHBMY25Bd2QyZGFTVmxPTlVWU1pITXpVVjlKWm1sdGNHVkhPRWRzTmtOU2JWQnZabkJsTFdKd2IyVm1VM1JWZEZGZlEzbGpTRkp3U210d2NHWk9aMW8zVjI1MmR4SVhkM0Y1WjJGd1QwMU1kSGx4ZDFCQlVERTFhaTA0UVdNYUlrRkVjM0k1WmxSVFNXY3ljM2wzT1hweU1GSTFlVkZDTFhCbVJrVlJZbUpFZGxFIiwiZmN2IjoiMyIsImVpIjoid3F5Z2FwT01MdHlxd1BBUDE1ai04QWMiLCJxYyI6IkNoRmpjbWx6ZEdsaGJtOGdjbTl1WVd4a2J4QUFmWUpDUVQ4IiwicXVlc3Rpb24iOiJJcyBSb25hbGRvIGEgYmlsbGlvbmFpcmUgb3IgYSBiaWxsaW9uYWlyZT8iLCJsayI6ImM1UFN6Q3hXS01yUFM4eEp5VmRJVkVqS3pNbkpCUEl5aTFJVjhvdFFCUUEiLCJicyI6ImMtTnk1Vkx3eUM5WHlFM01xMVRJemt3cFZrakpUeTFXQ01yUFM4eEp5VmZJU0N4THRUZFNsSkxQd0ZSVGhLU0d5NHBMeGhPaHJTaTFKTE1vTXk5ZElUTlB3Y2pBeU56ZVNFcEtJaE9oQlM0UGt1Unk1cElMejhoWEFNb25wUmFYNkNqNHBoWVhaeXJrRjhHTUF6dWdIS0VDWkdvdVRBM1VTSzVJTGkwa0J5UXFKR1htNUdRQ2VabEZxU0JsS0FMMlJ0cFNta2pPd2E5YWdCRUEiLCJpZCI6ImZjX3dxeWdhcE9NTHR5cXdQQVAxNWotOEFjXzUifQ%3D%3D'
+    }
+  ],
+  search_information: {
+    query_displayed: 'Cristiano Ronaldo',
+    total_results: 3230,
+    time_taken_displayed: 0.34,
+    organic_results_state: 'Results for exact spelling'
+  },
+  last_api_check: ISODate('2026-09-23T04:00:22.010Z'),
+  next_api_check: ISODate('2026-09-23T05:00:22.010Z')
+}
