@@ -1,45 +1,102 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title> Deragle </title>
-    
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="theme-color"
+      content="transparent"
+    />
+
+    <title>Deragle</title>
+
+    <!-- Splash styles -->
     <link rel="stylesheet" href="css/bootstrap/splash.css" />
-    
-    
+
+    <!-- Base styles -->
     <link rel="stylesheet" href="css/base/theme.css" />
     <link rel="stylesheet" href="css/base/variables.css" />
     <link rel="stylesheet" href="css/base/utils.css" />
     <link rel="stylesheet" href="css/base/base.css" />
+
+    <!-- App styles -->
     <link rel="stylesheet" href="css/main.css" />
     <link rel="stylesheet" href="css/layout/app.css" />
     <link rel="stylesheet" href="css/layout/footer.css" />
-    
-    
+
+    <!-- Page styles -->
     <link rel="stylesheet" href="css/pages/reviewPage.css" />
     <link rel="stylesheet" href="css/pages/pulsePage.css" />
     <link rel="stylesheet" href="css/pages/homePage.css" />
     <link rel="stylesheet" href="css/pages/searchPage.css" />
-    
-    
+
+    <!-- Overlay styles -->
     <link rel="stylesheet" href="css/overlays/searchOverlay.css" />
     <link rel="stylesheet" href="css/overlays/entityDetailsOverlay.css" />
     <link rel="stylesheet" href="css/overlays/viewAllEntitiesOverlay.css" />
     <link rel="stylesheet" href="css/overlays/entityScreenOverlay.css" />
-    
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
-
-				<script defer src="https://cloud.umami.is/script.js" data-website-id="4c797e1a-f1e2-4b95-aa98-a462d275d474"></script>
   </head>
+
   <body>
-    <div class="splashscreen">
-      <div class="wordmark_cont">
-        <img src="assets/t_watermark.png" alt="image not found">
+    <!-- Initial loading screen -->
+    <div
+      class="splashscreen"
+      role="status"
+      aria-label="Loading Deragle"
+    >
+      <!-- Centered branding -->
+      <div class="splash-brand">
+        <div class="wordmark_cont">
+          <img
+            src="assets/t_watermark.png"
+            alt="Deragle"
+          />
+        </div>
+
+        <p class="quotation">Track what matters.</p>
       </div>
-      <p class="quotation">Track what matters.</p>
+
+      <!-- Loading section -->
+      <div class="splash-loading">
+        <div
+          class="loader-track"
+          aria-hidden="true"
+        >
+          <div class="loader-progress"></div>
+        </div>
+
+        <p class="loading-text">
+          Getting Deragle ready…
+        </p>
+      </div>
+
+      <!-- Informational notice -->
+      <aside class="notice">
+        <div class="notice-icon" aria-hidden="true">
+          i
+        </div>
+
+        <div class="notice-content">
+          <p class="notice-title">
+            Taking a little longer?
+          </p>
+
+          <p class="notice-message">
+            Sometimes it takes longer. Please keep Deragle open while it loads.
+          </p>
+        </div>
+      </aside>
     </div>
+
+    <!-- Main application -->
     <div id="app">
       <div class="app-screens"></div>
     </div>
+
     <script type="module" src="js/main.js"></script>
   </body>
 </html>
