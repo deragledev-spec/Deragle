@@ -1,0 +1,36 @@
+name: Pulse Health Check
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 * * * *'
+
+jobs:
+  check-pulse:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check Pulse server
+        run: |
+          node <<'EOF'
+          async function checkPulse() {
+            const start = performance.now();
+
+            try {
+              const response = await fetch(
+                "https://deragle.onrender.com"
+              );
+
+              console.log({
+                status: response.status,
+                totalTime:
+                  ((performance.now() - start) / 1000).toFixed(2) + "s"
+              });
+            } catch (error) {
+              console.error("Request failed:", error.message);
+              process.exitCode = 1;
+            }
+          }
+
+          checkPulse();
+          EOF

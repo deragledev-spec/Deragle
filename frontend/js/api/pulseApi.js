@@ -2,7 +2,7 @@ import {addPulseFallbackImages} from "../fallback_workers/article_image_fallback
 
 export async function getEntities(){
   try{
-    const response = await fetch("http://localhost:8000/pulse/entities");
+    const response = await fetch("https://deragle.onrender.com/pulse/entities");
     const jsonObj = await response.json();
     console.log(jsonObj[0])
     return jsonObj;
@@ -21,7 +21,7 @@ export async function getPulseArticles(
 
     console.log("Pulse api check - ", id);
 
-    let url = `http://localhost:8000/pulse/articles?id=${encodeURIComponent(id)}`;
+    let url = `https://deragle.onrender.com/pulse/articles?id=${encodeURIComponent(id)}`;
 
     // Pagination request
     if (start_cursor && last_cursor) {
