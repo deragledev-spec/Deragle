@@ -1,0 +1,462 @@
+ /* =====================================================
+ DERAGLE MORE OPTIONS
+ Lavender Glass UI
+ Supports Light + Black themes
+===================================================== */
+
+.options-overlay {
+  width: 100%;
+  max-width: 680px;
+  min-height: 100vh;
+  
+  margin: 0 auto;
+  padding: 20px 17px 30px;
+  padding-bottom: 10rem;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.options-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding: 14px;
+
+  background: var(--home-header-bg);
+  border: 1px solid var(--home-header-border);
+  border-radius: 20px;
+
+  box-shadow: var(--home-header-shadow);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.option-back-button {
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+
+  background: var(--home-header-button-bg);
+  border: 1px solid var(--home-header-button-border);
+  border-radius: 14px;
+
+  color: var(--home-header-icon);
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.back-button:active {
+  transform: scale(0.94);
+}
+
+.back-button svg {
+  width: 21px;
+  height: 21px;
+}
+
+.header-copy {
+  min-width: 0;
+}
+
+.header-copy h1 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.45px;
+  color: var(--home-header-text);
+}
+
+.header-copy p {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* =====================================================
+   INTRO
+===================================================== */
+
+.options-intro {
+  padding: 30px 5px 23px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  margin-bottom: 12px;
+
+  color: var(--brand-text);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.eyebrow-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 12px var(--glow-primary);
+}
+
+.options-intro h2 {
+  max-width: 420px;
+  margin: 0;
+
+  font-size: clamp(27px, 7vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -1.2px;
+
+  color: var(--text-heading);
+}
+
+.options-intro h2 span {
+  color: var(--brand-text);
+}
+
+.options-intro > p {
+  max-width: 440px;
+  margin: 12px 0 0;
+
+  font-size: 14px;
+  line-height: 1.75;
+
+  color: var(--text-secondary);
+}
+
+/* =====================================================
+   SECTION HEADING
+===================================================== */
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin: 8px 3px 13px;
+}
+
+.section-heading h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--text-heading);
+}
+
+.section-count {
+  padding: 5px 10px;
+
+  font-size: 11px;
+  font-weight: 700;
+
+  color: var(--brand-text);
+  background: var(--background-glass);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+}
+
+/* =====================================================
+   OPTIONS LIST
+   Add future options as more .option-card elements.
+===================================================== */
+
+.options-list {
+  display: grid;
+  gap: 11px;
+}
+
+.option-card {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  width: 100%;
+  min-height: 78px;
+  padding: 14px;
+
+  background: var(--card-background);
+  border: 1px solid var(--card-border);
+  border-radius: 19px;
+
+  box-shadow: var(--card-shadow);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.option-card:hover {
+  transform: translateY(-2px);
+
+  background: var(--card-background-hover);
+  border-color: var(--card-border-hover);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.option-icon {
+  display: grid;
+  place-items: center;
+
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+
+  color: var(--primary);
+  background: var(--background-glass);
+  border: 1px solid var(--card-border);
+  border-radius: 15px;
+}
+
+.option-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.option-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.option-copy h4 {
+  margin: 0;
+
+  font-size: 14px;
+  font-weight: 750;
+
+  color: var(--text-primary);
+}
+
+.option-copy p {
+  margin: 5px 0 0;
+
+  font-size: 12px;
+  line-height: 1.55;
+
+  color: var(--text-muted);
+}
+
+.option-arrow {
+  display: grid;
+  place-items: center;
+
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+
+  color: var(--text-muted);
+  border-radius: 10px;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.option-arrow svg {
+  width: 18px;
+  height: 18px;
+}
+
+.option-card:hover .option-arrow {
+  color: var(--brand-text);
+  transform: translateX(3px);
+}
+
+/* =====================================================
+   ABOUT DERAGLE CARD
+===================================================== */
+
+.about-card {
+  position: relative;
+  overflow: hidden;
+
+  margin-top: 30px;
+  padding: 23px 20px 20px;
+
+  background: var(--entity-overlay-card);
+  border: 1px solid var(--entity-overlay-border);
+  border-radius: 24px;
+
+  box-shadow: var(--entity-overlay-shadow);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.about-card::before {
+  content: "";
+
+  position: absolute;
+  top: -65px;
+  right: -55px;
+
+  width: 160px;
+  height: 160px;
+
+  background: var(--glow-primary);
+  border-radius: 50%;
+  filter: blur(35px);
+
+  pointer-events: none;
+}
+
+.about-brand {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+
+  color: white;
+  background: var(--gradient-btn);
+  border-radius: 16px;
+
+  box-shadow: 0 7px 18px var(--glow-primary);
+
+  font-size: 21px;
+  font-weight: 850;
+}
+
+.brand-name {
+  margin: 0;
+
+  font-size: 19px;
+  font-weight: 850;
+  letter-spacing: -0.6px;
+
+  color: var(--brand-text);
+}
+
+.brand-tagline {
+  margin: 3px 0 0;
+
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.about-description {
+  position: relative;
+
+  margin: 19px 0 0;
+
+  font-size: 13px;
+  line-height: 1.85;
+
+  color: var(--entity-overlay-muted);
+}
+
+.about-link {
+  position: relative;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  margin-top: 17px;
+  padding: 10px 14px;
+
+  color: var(--entity-overlay-accent);
+  background: var(--background-glass);
+  border: 1px solid var(--entity-overlay-border);
+  border-radius: 13px;
+
+  font-size: 12px;
+  font-weight: 750;
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.about-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--entity-overlay-accent);
+}
+
+.about-link svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.options-footer {
+  padding: 25px 5px 5px;
+  text-align: center;
+}
+
+.footer-brand {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  color: var(--brand-text);
+}
+
+.footer-note {
+  margin: 6px 0 0;
+
+  font-size: 11px;
+  line-height: 1.7;
+
+  color: var(--text-muted);
+}
+
+/* =====================================================
+   ACCESSIBILITY
+===================================================== */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (min-width: 600px) {
+  .options-page {
+    padding: 28px 22px 38px;
+  }
+
+  .options-intro {
+    padding-top: 37px;
+    padding-bottom: 28px;
+  }
+
+  .about-card {
+    padding: 27px 25px 24px;
+  }
+}

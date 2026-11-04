@@ -1,51 +1,42 @@
 /* ============================================================
    PULSE HEADER
-   Uniform Deragle Glass Header
 ============================================================ */
 
 .pulse-header {
   position: relative;
+  z-index: 10;
 
   width: calc(100% - 1rem);
   min-height: 4rem;
 
   margin: 0 auto;
+  padding: 0.85rem 0.8rem;
 
   display: flex;
   align-items: center;
 
-  padding: 0.85rem 0.8rem;
-
   box-sizing: border-box;
 
   background: var(--home-header-bg);
-
   border: 0;
   border-bottom: 1px solid var(--home-header-border);
-
   border-radius: 0 0 1.4rem 1.4rem;
 
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-
-  box-shadow:
-    var(--home-header-shadow),
-    inset 0 -1px 0 var(--home-header-inner-highlight);
-
-  z-index: 10;
+  box-shadow: var(--home-header-shadow);
 }
 
 
-/* Header highlight */
+/* ============================================================
+   HEADER HIGHLIGHT
+============================================================ */
 
 .pulse-header::before {
   content: "";
 
   position: absolute;
-
+  top: 0;
   left: 1rem;
   right: 1rem;
-  top: 0;
 
   height: 1px;
 
@@ -61,9 +52,7 @@
 
 .pulse-header__brand {
   display: inline-flex;
-
   align-items: center;
-
   gap: 0.62rem;
 
   min-width: 0;
@@ -72,7 +61,6 @@
   margin: 0;
 
   border: 0;
-
   background: transparent;
 
   color: var(--home-header-text);
@@ -98,25 +86,17 @@
   flex-shrink: 0;
 
   border: 1px solid var(--home-header-button-border);
-
   border-radius: 50%;
 
   background: var(--home-header-button-bg);
-
   color: var(--home-header-icon);
 
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-
-  box-shadow:
-    var(--home-header-button-shadow),
-    inset 0 1px 0 var(--home-header-inner-highlight);
+  box-shadow: var(--home-header-button-shadow);
 
   transition:
     transform 0.16s ease,
     background 0.16s ease,
-    border-color 0.16s ease,
-    box-shadow 0.16s ease;
+    border-color 0.16s ease;
 }
 
 
@@ -125,19 +105,13 @@
   height: 1.35rem;
 
   fill: none;
-
   stroke: currentColor;
 
   stroke-width: 2.8;
-
   stroke-linecap: round;
   stroke-linejoin: round;
 
-  filter:
-    drop-shadow(
-      0 2px 5px
-      rgba(116, 91, 220, 0.16)
-    );
+  filter: drop-shadow(var(--pulse-header-icon-glow));
 }
 
 
@@ -151,11 +125,9 @@
   color: var(--home-header-text);
 
   font-size: 1rem;
-
   line-height: 1.15;
 
   font-weight: 600;
-
   letter-spacing: -0.025em;
 
   white-space: nowrap;
@@ -171,6 +143,7 @@
   height: 2.75rem;
 
   margin-left: auto;
+  padding: 0;
 
   display: flex;
   align-items: center;
@@ -178,22 +151,13 @@
 
   flex-shrink: 0;
 
-  padding: 0;
-
   border: 1px solid var(--home-header-button-border);
-
   border-radius: 50%;
 
   background: var(--home-header-button-bg);
-
   color: var(--home-header-icon);
 
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-
-  box-shadow:
-    var(--home-header-button-shadow),
-    inset 0 1px 0 var(--home-header-inner-highlight);
+  box-shadow: var(--home-header-button-shadow);
 
   cursor: pointer;
 
@@ -202,8 +166,7 @@
   transition:
     transform 0.16s ease,
     background 0.16s ease,
-    border-color 0.16s ease,
-    box-shadow 0.16s ease;
+    border-color 0.16s ease;
 }
 
 
@@ -212,22 +175,15 @@
   height: 1.15rem;
 
   fill: currentColor;
-
   opacity: 0.85;
 
-  transition:
-    transform 0.35s ease;
+  transition: transform 0.35s ease;
 }
 
 
 .pulse-header__refresh:hover {
   background: var(--home-header-bg);
-
   border-color: var(--home-header-border);
-
-  box-shadow:
-    var(--home-header-button-shadow),
-    inset 0 1px 0 var(--home-header-inner-highlight);
 
   transform: translateY(-1px);
 }
@@ -252,7 +208,6 @@
   align-items: center;
 
   padding-left: 0.5rem;
-
   margin-top: 0.45rem;
 }
 
@@ -267,28 +222,16 @@
 
   border-radius: 1rem;
 
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255,255,255,0.32),
-      rgba(232,229,255,0.20)
-    );
+  background: var(--pulse-pills-bg);
+  border: 1px solid var(--pulse-pills-border);
 
-  border: 1px solid rgba(255,255,255,0.48);
-
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-
-  box-shadow:
-    0 6px 18px rgba(86,82,155,0.06),
-    inset 0 1px 0 rgba(255,255,255,0.52);
+  box-shadow: var(--pulse-pills-shadow);
 }
 
 
 .pills__container {
-  height: 2.5rem;
-
   width: 100%;
+  height: 2.5rem;
 
   padding: 0 0.35rem;
 
@@ -303,9 +246,9 @@
   white-space: nowrap;
 
   scrollbar-width: none;
-  
   cursor: grab;
 }
+
 
 .pills__container.is-dragging {
   cursor: grabbing;
@@ -318,7 +261,9 @@
 }
 
 
-/* Pill */
+/* ============================================================
+   FILTER PILL BUTTON
+============================================================ */
 
 .pill__btn {
   min-width: 3.8rem;
@@ -329,39 +274,31 @@
   align-items: center;
   justify-content: center;
 
-  color: var(--text);
-
-  background:
-    rgba(255,255,255,0.28);
-
-  border: 1px solid rgba(255,255,255,0.42);
-
-  border-radius: 999px;
-
-  box-shadow:
-    0 3px 9px rgba(70,76,140,0.06),
-    inset 0 1px 0 rgba(255,255,255,0.48);
-
-  cursor: pointer;
+  flex-shrink: 0;
 
   overflow: hidden;
 
-  flex-shrink: 0;
+  color: var(--text);
+  background: var(--pulse-pill-bg);
+
+  border: 1px solid var(--pulse-pill-border);
+  border-radius: 999px;
+
+  box-shadow: var(--pulse-pill-shadow);
+
+  cursor: pointer;
+
+  -webkit-tap-highlight-color: transparent;
 
   transition:
     transform 0.2s ease,
     background 0.2s ease,
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
-
-  -webkit-tap-highlight-color: transparent;
+    border-color 0.2s ease;
 }
 
 
 .pill__btn:hover {
-
-  border-color: rgba(255,255,255,0.62);
-
+  border-color: var(--pulse-pill-hover-border);
   transform: translateY(-1px);
 }
 
@@ -377,25 +314,16 @@
   font-size: 0.9rem;
 
   background: var(--gradient-btn);
-
   color: var(--text-on-primary) !important;
 
   border-color: transparent;
-
-  box-shadow:
-    0 5px 14px rgba(92,82,200,0.16),
-    inset 0 1px 0 rgba(255,255,255,0.22);
 }
 
 
 .more__btn {
-  color: var(--text-dark) !important;
-
-  background:
-    rgba(255,255,255,0.48) !important;
-
-  border-color:
-    rgba(255,255,255,0.62) !important;
+  color: var(--pulse-more-text) !important;
+  background: var(--pulse-more-bg) !important;
+  border-color: var(--pulse-more-border) !important;
 }
 
 
@@ -404,15 +332,13 @@
 ============================================================ */
 
 .pulse-container {
-  display: flex;
-
-  flex-direction: column;
-
   width: min(94vw, 38rem);
 
   margin: 1.45rem auto 2.25rem;
-
   padding: 0;
+
+  display: flex;
+  flex-direction: column;
 
   gap: 1.15rem;
 
@@ -430,63 +356,45 @@
   width: 100%;
 
   overflow: hidden;
+  isolation: isolate;
 
   border: 1px solid var(--pulse-card-border);
-
   border-radius: 1.35rem;
 
-  background:
-    var(--pulse-card-bg);
+  background: var(--pulse-card-bg);
 
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-
-  box-shadow:
-    var(--pulse-glass-shadow),
-    inset 0 1px 0 rgba(255,255,255,0.42);
+  box-shadow: var(--pulse-glass-shadow);
 
   transition:
     transform 0.28s ease,
     box-shadow 0.28s ease,
     border-color 0.28s ease;
-
-  isolation: isolate;
 }
 
 
-/* Glass reflection */
+/* ============================================================
+   CARD REFLECTION
+============================================================ */
 
 .pulse-card::before {
   content: "";
 
   position: absolute;
-
   inset: 0;
-
-  pointer-events: none;
 
   z-index: 0;
 
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255,255,255,0.20),
-      transparent 34%,
-      transparent 68%,
-      rgba(126,112,230,0.055)
-    );
+  background: var(--pulse-card-reflection);
+
+  pointer-events: none;
 }
 
 
 .pulse-card:hover {
   transform: translateY(-2px);
 
-  box-shadow:
-    var(--pulse-card-shadow-hover),
-    inset 0 1px 0 rgba(255,255,255,0.48);
-
-  border-color:
-    rgba(255,255,255,0.72);
+  box-shadow: var(--pulse-card-shadow-hover);
+  border-color: var(--pulse-card-hover-border);
 }
 
 
@@ -516,8 +424,7 @@
   object-fit: cover;
   object-position: center;
 
-  transition:
-    transform 0.55s cubic-bezier(.2,.7,.2,1);
+  transition: transform 0.55s cubic-bezier(.2, .7, .2, 1);
 }
 
 
@@ -532,18 +439,16 @@
 
 .pulse-card__image-overlay {
   position: absolute;
-
   inset: 0;
 
   z-index: 1;
 
-  background:
-    linear-gradient(
-      to bottom,
-      rgba(20,20,40,0.01) 30%,
-      rgba(30,30,65,0.14) 56%,
-      rgba(20,20,40,0.68) 100%
-    );
+  background: linear-gradient(
+    to bottom,
+    rgba(20, 20, 40, 0.01) 30%,
+    rgba(30, 30, 65, 0.14) 56%,
+    rgba(20, 20, 40, 0.68) 100%
+  );
 
   pointer-events: none;
 }
@@ -562,34 +467,24 @@
   z-index: 3;
 
   display: inline-flex;
-
   align-items: center;
 
   gap: 0.42rem;
 
   max-width: calc(100% - 5.5rem);
-
   min-height: 1.8rem;
 
   padding: 0.3rem 0.6rem;
 
   border: 1px solid var(--pulse-entity-border);
-
   border-radius: 999px;
 
   color: var(--pulse-entity-text);
-
   background: var(--pulse-entity-bg);
 
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-
-  box-shadow:
-    0 5px 18px rgba(0,0,0,0.14),
-    inset 0 1px 0 rgba(255,255,255,0.20);
+  box-shadow: var(--pulse-entity-shadow);
 
   font-size: 0.68rem;
-
   font-weight: 560;
 
   letter-spacing: 0.015em;
@@ -597,7 +492,6 @@
   white-space: nowrap;
 
   overflow: hidden;
-
   text-overflow: ellipsis;
 }
 
@@ -607,7 +501,6 @@
   height: 1.1rem;
 
   display: flex;
-
   align-items: center;
   justify-content: center;
 
@@ -631,7 +524,6 @@
   min-width: 0;
 
   overflow: hidden;
-
   text-overflow: ellipsis;
 }
 
@@ -643,13 +535,11 @@
 .pulse-card__entity-id {
   padding-left: 0.38rem;
 
-  border-left:
-    1px solid rgba(255,255,255,0.24);
+  border-left: 1px solid var(--pulse-entity-id-border);
 
   opacity: 0.58;
 
   font-size: 0.61rem;
-
   font-weight: 450;
 
   letter-spacing: 0.01em;
@@ -668,36 +558,25 @@
 
   z-index: 3;
 
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
   min-width: 2.8rem;
-
   height: 1.8rem;
 
   padding: 0 0.58rem;
 
-  border: 1px solid var(--pulse-counter-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
+  border: 1px solid var(--pulse-counter-border);
   border-radius: 999px;
 
   color: var(--pulse-counter-text);
-
-  background: rgba(12,13,25,0.44);
-
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: var(--pulse-counter-bg);
 
   font-size: 0.67rem;
-
   font-weight: 520;
 
   font-variant-numeric: tabular-nums;
-
-  box-shadow:
-    inset 0 1px 0 rgba(255,255,255,0.12);
 }
 
 
@@ -707,11 +586,9 @@
 
 .pulse-card__body {
   position: relative;
-
   z-index: 2;
 
   display: flex;
-
   flex-direction: column;
 
   padding: 1.15rem 1.15rem 1rem;
@@ -732,16 +609,10 @@
 
   color: var(--pulse-title);
 
-  font-size: clamp(
-    1.05rem,
-    3vw,
-    1.3rem
-  );
-
+  font-size: clamp(1.05rem, 3vw, 1.3rem);
   line-height: 1.34;
 
   font-weight: 690;
-
   letter-spacing: -0.018em;
 
   text-wrap: balance;
@@ -763,11 +634,9 @@
   color: var(--pulse-description);
 
   font-size: 0.84rem;
-
   line-height: 1.55;
 
   letter-spacing: 0.002em;
-
   font-weight: 430;
 
   opacity: 0.88;
@@ -785,7 +654,6 @@
 
 .pulse-card__more-btn {
   display: inline-flex;
-
   align-items: center;
   justify-content: center;
 
@@ -794,19 +662,15 @@
   gap: 0.12rem;
 
   margin-top: 0.68rem;
-
   padding: 0.4rem 0.68rem;
 
   border: 1px solid var(--pulse-more-border);
-
   border-radius: 999px;
 
   background: var(--pulse-more-bg);
-
   color: var(--pulse-more-text);
 
   font-size: 0.7rem;
-
   font-weight: 620;
 
   cursor: pointer;
@@ -824,14 +688,12 @@
 
   fill: currentColor;
 
-  transition:
-    transform 0.22s ease;
+  transition: transform 0.22s ease;
 }
 
 
 .pulse-card__more-btn:hover {
   background: var(--pulse-more-hover);
-
   transform: translateY(-1px);
 }
 
@@ -864,11 +726,9 @@
   gap: 0.7rem;
 
   margin-top: 0.95rem;
-
   padding-top: 0.85rem;
 
-  border-top:
-    1px solid var(--pulse-footer-divider);
+  border-top: 1px solid var(--pulse-footer-divider);
 }
 
 
@@ -878,7 +738,6 @@
 
 .pulse-card__info-item {
   display: flex;
-
   align-items: center;
 
   gap: 0.42rem;
@@ -892,13 +751,12 @@
 
 
 .pulse-card__info-item > svg {
-  flex-shrink: 0;
-
   width: 17px;
   height: 17px;
 
-  fill: currentColor;
+  flex-shrink: 0;
 
+  fill: currentColor;
   color: var(--pulse-footer-icon);
 
   opacity: 0.76;
@@ -911,7 +769,6 @@
 
 .pulse-card__info-content {
   display: flex;
-
   flex-direction: column;
 
   min-width: 0;
@@ -921,17 +778,14 @@
 .pulse-card__info-value {
   overflow: hidden;
 
-  text-overflow: ellipsis;
-
-  white-space: nowrap;
-
   color: var(--pulse-footer-value);
 
   font-size: 0.7rem;
-
   font-weight: 470;
-
   line-height: 1.3;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 
@@ -941,9 +795,7 @@
   color: var(--pulse-footer-label);
 
   font-size: 0.59rem;
-
   font-weight: 400;
-
   line-height: 1.2;
 }
 
@@ -962,27 +814,22 @@
 ============================================================ */
 
 .source_link--btn {
-  display: flex;
+  width: 2.25rem;
+  height: 2.25rem;
 
+  margin-left: auto;
+  padding: 0;
+
+  display: flex;
   align-items: center;
   justify-content: center;
 
   flex-shrink: 0;
 
-  width: 2.25rem;
-  height: 2.25rem;
-
-  margin-left: auto;
-
-  padding: 0;
-
-  border:
-    1px solid var(--pulse-link-border);
-
+  border: 1px solid var(--pulse-link-border);
   border-radius: 50%;
 
   background: var(--pulse-link-bg);
-
   color: var(--pulse-link-text);
 
   cursor: pointer;
@@ -990,8 +837,7 @@
   transition:
     background 0.22s ease,
     border-color 0.22s ease,
-    transform 0.22s ease,
-    box-shadow 0.22s ease;
+    transform 0.22s ease;
 }
 
 
@@ -1006,16 +852,10 @@
 .source_link--btn:hover {
   background: var(--pulse-link-hover-bg);
 
-  border-color:
-    rgba(118,87,232,0.55);
-
-  color: #fff;
+  border-color: var(--pulse-source-hover-border);
+  color: var(--pulse-source-hover-text);
 
   transform: translateY(-1px);
-
-  box-shadow:
-    0 7px 18px
-    rgba(89,76,220,0.20);
 }
 
 
@@ -1026,7 +866,6 @@
 
 .source_link--btn:disabled {
   opacity: 0.35;
-
   cursor: not-allowed;
 }
 
@@ -1035,12 +874,9 @@
   background: var(--pulse-link-bg);
 
   border-color: var(--pulse-link-border);
-
   color: var(--pulse-link-text);
 
   transform: none;
-
-  box-shadow: none;
 }
 
 
@@ -1280,7 +1116,6 @@
     right: 0.65rem;
 
     height: 1.7rem;
-
     min-width: 2.65rem;
 
     font-size: 0.62rem;
@@ -1302,7 +1137,6 @@
 
   .pulse-card__description {
     font-size: 0.76rem;
-
     line-height: 1.5;
   }
 
@@ -1317,7 +1151,6 @@
     gap: 0.4rem;
 
     margin-top: 0.82rem;
-
     padding-top: 0.75rem;
   }
 

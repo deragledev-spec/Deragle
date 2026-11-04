@@ -1,0 +1,29 @@
+<div class="loader"></div>
+
+<style>
+  body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(
+      circle at top center,
+      #fff 0%,
+      hsl(235,80%,91%) 20%,
+      hsl(240,90%,91%) 100%
+    );;
+  }
+  .loader {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(89, 100, 232, 0.16);
+  border-top-color: hsl(228 65% 55%);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+</style>

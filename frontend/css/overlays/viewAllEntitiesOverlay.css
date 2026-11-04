@@ -1,244 +1,332 @@
-/* ================================================
-  CONTAINER CSS
-================================================== */
+/* =========================================================
+   VIEW ALL ENTITIES
+   Lavender + Black Theme
+   Performance Optimized
+   ========================================================= */
 
-.trendingEntitiesViewAll{
-  width:100%;
-  max-width:720px;
-  min-height:100vh;
-  margin:auto;
-  padding:0 1rem 3rem;
+
+/* =========================================================
+   CONTAINER
+   ========================================================= */
+
+.trendingEntitiesViewAll {
+  width: 100%;
+  max-width: 720px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 0 1rem 3rem;
+
+  background: var(--view-all-bg);
 }
 
-/* ================================================
-  CONTAINER HEADER
-================================================== */
 
-.trendingEntitiesViewAll__header{
-  position:relative;
+/* =========================================================
+   CONTAINER HEADER
+   ========================================================= */
 
-  width:calc(100% - 1rem);
-  min-height:4rem;
+.trendingEntitiesViewAll__header {
+  position: relative;
 
-  margin:0 auto;
+  width: calc(100% - 1rem);
+  min-height: 4rem;
 
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
+  margin: 0 auto;
 
-  padding:
-    .85rem .8rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
-  box-sizing:border-box;
+  padding: 0.85rem 0.8rem;
 
-  background:var(--home-header-bg);
+  box-sizing: border-box;
 
-  /*
-   * No full container outline.
-   * Header should blend into the page.
-   */
-  border:0;
+  background: var(--home-header-bg);
 
-  border-bottom:1px solid var(--home-header-border);
+  border: 0;
+  border-bottom: 1px solid var(--home-header-border);
 
-  border-radius:0 0 1.4rem 1.4rem;
+  border-radius: 0 0 1.4rem 1.4rem;
 
-  backdrop-filter:blur(18px);
-  -webkit-backdrop-filter:blur(18px);
+  box-shadow: var(--home-header-shadow);
 
-  box-shadow:
-    var(--home-header-shadow),
-    inset 0 -1px 0 var(--home-header-inner-highlight);
-
-  z-index:10;
-}
-.trendingEntitiesViewAll__header::before{
-  content:"";
-
-  position:absolute;
-
-  left:1rem;
-  right:1rem;
-  top:0;
-
-  height:1px;
-
-  background:var(--home-header-inner-highlight);
-
-  pointer-events:none;
-}
-.trendingEntitiesViewAll__back{
-  width:2.35rem;
-  height:2.35rem;
-  flex-shrink:0;
-  
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:0;
-  
-  border:1px solid var(--button-border);
-  border-radius:.75rem;
-  
-  background:var(--button-bg);
-  color:var(--primary);
-  
-  cursor:pointer;
-  transition:transform .18s ease;
+  z-index: 10;
 }
 
-.trendingEntitiesViewAll__back svg{
-  width:1.15rem;
-  height:1.15rem;
-  fill:currentColor
+
+/* Header top highlight */
+
+.trendingEntitiesViewAll__header::before {
+  content: "";
+
+  position: absolute;
+
+  left: 1rem;
+  right: 1rem;
+  top: 0;
+
+  height: 1px;
+
+  background: var(--home-header-inner-highlight);
+
+  pointer-events: none;
 }
 
-.trendingEntitiesViewAll__back:active{
-  transform:scale(.92)
+
+/* =========================================================
+   BACK BUTTON
+   ========================================================= */
+
+.trendingEntitiesViewAll__back {
+  width: 2.35rem;
+  height: 2.35rem;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid var(--view-all-back-border);
+  border-radius: 0.75rem;
+
+  background: var(--view-all-back-bg);
+  color: var(--view-all-back-text);
+
+  cursor: pointer;
+
+  transition: transform 0.18s ease;
 }
 
-.trendingEntitiesViewAll__title{
-  margin:0;
+.trendingEntitiesViewAll__back svg {
+  width: 1.15rem;
+  height: 1.15rem;
 
-  color:var(--home-header-text);
-
-  /*
-   * Use the application's existing font.
-   */
-  font-family:inherit;
-
-  font-size:1rem;
-
-  /*
-   * Not overly bold.
-   */
-  font-weight:600;
-
-  line-height:1.15;
-
-  letter-spacing:-.025em;
+  fill: currentColor;
 }
-.trendingEntitiesViewAll__list{
-  display:flex;
-  flex-direction:column;
-  gap:.7rem;
-  padding-top:1rem;
+
+.trendingEntitiesViewAll__back:active {
+  transform: scale(0.92);
 }
+
+
+/* =========================================================
+   HEADER TITLE
+   ========================================================= */
+
+.trendingEntitiesViewAll__title {
+  margin: 0;
+
+  color: var(--home-header-text);
+
+  font-family: inherit;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  line-height: 1.15;
+
+  letter-spacing: -0.025em;
+}
+
+
+/* =========================================================
+   ENTITY LIST
+   ========================================================= */
+
+.trendingEntitiesViewAll__list {
+  display: flex;
+  flex-direction: column;
+
+  gap: 0.7rem;
+
+  padding-top: 1rem;
+}
+
+
+/* =========================================================
+   ENTITY ITEM
+   ========================================================= */
+
 .trendingEntitiesViewAll__item {
   width: 100%;
   min-height: 5.35rem;
+
   display: flex;
   align-items: center;
-  gap: .7rem;
-  padding: .65rem .7rem;
-  border-radius: 1rem;
-  background: var(--card);
-  border: 1px solid var(--card-border);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  box-shadow: 0 8px 22px rgba(70, 76, 140, .08), inset 0 1px 0 rgba(255, 255, 255, .62);
-  transition: transform .18s ease;
-}
 
-body.theme-black .trendingEntitiesViewAll__item {
-  box-shadow: 0 10px 26px rgba(0, 0, 0, .28), inset 0 1px 0 rgba(255, 255, 255, .05);
+  gap: 0.7rem;
+
+  padding: 0.65rem 0.7rem;
+
+  border-radius: 1rem;
+
+  background: var(--view-all-card-bg);
+  border: 1px solid var(--view-all-card-border);
+
+  box-shadow: var(--view-all-card-shadow);
+
+  transition: transform 0.18s ease;
 }
 
 .trendingEntitiesViewAll__item:active {
-  transform: scale(.985);
+  transform: scale(0.985);
 }
+
+
+/* =========================================================
+   ENTITY RANK
+   ========================================================= */
 
 .trendingEntitiesViewAll__rank {
   width: 1.25rem;
+
   flex-shrink: 0;
+
   text-align: center;
-  color: var(--text-muted);
-  font-size: .72rem;
+
+  color: var(--view-all-rank);
+
+  font-size: 0.72rem;
   font-weight: 700;
 }
+
+
+/* =========================================================
+   ENTITY IMAGE
+   ========================================================= */
 
 .trendingEntitiesViewAll__image_cont {
   width: 3.65rem;
   height: 3.65rem;
+
   flex-shrink: 0;
+
   overflow: hidden;
-  border-radius: .9rem;
-  background: #fff;
-  border: 1px solid var(--image-border);
-  box-shadow: 0 4px 10px rgba(70, 76, 140, .12);
+
+  border-radius: 0.9rem;
+
+  background: var(--view-all-image-bg);
+
+  border: 1px solid var(--view-all-image-border);
+
+  box-shadow: var(--view-all-image-shadow);
 }
 
 .trendingEntitiesViewAll__image {
   width: 100%;
   height: 100%;
+
   display: block;
+
   object-fit: cover;
 }
+
+
+/* =========================================================
+   ENTITY INFORMATION
+   ========================================================= */
 
 .trendingEntitiesViewAll__info {
   min-width: 0;
   flex: 1;
+
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: .28rem;
+
+  gap: 0.28rem;
 }
+
+
+/* Entity name */
 
 .trendingEntitiesViewAll__name {
   margin: 0;
-  color: var(--text);
-  font-size: .88rem;
+
+  color: var(--view-all-name);
+
+  font-size: 0.88rem;
   font-weight: 700;
   line-height: 1.2;
+
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
+
+/* Entity type */
+
 .trendingEntitiesViewAll__type {
   margin: 0;
-  color: var(--text-muted);
-  font-size: .68rem;
+
+  color: var(--view-all-type);
+
+  font-size: 0.68rem;
   font-weight: 500;
   line-height: 1.2;
+
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+
+/* =========================================================
+   TAP BUTTON
+   ========================================================= */
 
 .trendingEntitiesViewAll__tap {
   width: 2.7rem;
   height: 2rem;
+
   flex-shrink: 0;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   padding: 0;
-  border-radius: .65rem;
-  border: 1px solid var(--tap-border);
-  background: var(--tap-bg);
-  color: var(--primary);
-  font-size: .65rem;
+
+  border-radius: 0.65rem;
+
+  border: 1px solid var(--view-all-tap-border);
+
+  background: var(--view-all-tap-bg);
+  color: var(--view-all-tap-text);
+
+  font-size: 0.65rem;
   font-weight: 700;
+
   cursor: pointer;
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+
+  transition: transform 0.16s ease;
 }
 
 .trendingEntitiesViewAll__tap:active {
-  transform: scale(.92);
+  transform: scale(0.92);
 }
 
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
 @media (max-width: 420px) {
+
   .trendingEntitiesViewAll {
-    padding-left: .75rem;
-    padding-right: .75rem;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
   }
 
   .trendingEntitiesViewAll__item {
     min-height: 5.1rem;
-    padding: .6rem;
-    gap: .6rem;
+
+    padding: 0.6rem;
+
+    gap: 0.6rem;
   }
 
   .trendingEntitiesViewAll__image_cont {

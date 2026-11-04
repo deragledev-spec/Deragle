@@ -1,643 +1,533 @@
-/* ================================================= */
-/* SEARCH OVERLAY SCREEN                             */
-/* ================================================= */
+/* ================================================= /
+/ SEARCH OVERLAY SCREEN                             /
+/ ================================================= */
 
 .search__overlay_screen {
-  position: fixed;
-  inset: 0;
+position: fixed;
+inset: 0;
 
-  width: 100%;
-  min-height: 100vh;
+width: 100%;
+min-height: 100vh;
 
-  box-sizing: border-box;
+box-sizing: border-box;
 
-  overflow-x: hidden;
-  overflow-y: auto;
+overflow-x: hidden;
+overflow-y: auto;
 
-  color: var(--text-primary);
+color: var(--text-primary);
 
-  background:
-    radial-gradient(
-      circle at 10% 2%,
-      rgba(255, 255, 255, 0.58),
-      transparent 28%
-    ),
-    linear-gradient(
-      180deg,
-      #e9e8ff 0%,
-      #dfddfc 48%,
-      #e7e6ff 100%
-    );
+background: var(--search-overlay-bg);
 
-  z-index: var(--z-overlay2);
+z-index: var(--z-overlay2);
 }
 
-
-/* ================================================= */
-/* SEARCH OVERLAY HEADER                             */
-/* ================================================= */
+/* ================================================= /
+/ SEARCH OVERLAY HEADER                             /
+/ ================================================= */
 
 .search-header {
-  position: sticky;
-  top: 0;
-  left: 0;
+position: sticky;
+top: 0;
+left: 0;
 
-  width: calc(100% - 1rem);
-  min-height: 4rem;
+width: calc(100% - 1rem);
+min-height: 4rem;
 
-  margin: 0 auto;
+margin: 0 auto;
 
-  padding: 0.65rem 0.6rem;
+padding: 0.65rem 0.6rem;
 
-  box-sizing: border-box;
+box-sizing: border-box;
 
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+display: flex;
+align-items: center;
+justify-content: space-between;
 
-  gap: 0.55rem;
+gap: 0.55rem;
 
-  background: var(--home-header-bg);
+background: var(--home-header-bg);
 
-  border: 0;
-  border-bottom: 1px solid var(--home-header-border);
+border: 0;
+border-bottom: 1px solid var(--home-header-border);
 
-  border-radius: 0 0 1.4rem 1.4rem;
+border-radius: 0 0 1.4rem 1.4rem;
 
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+box-shadow: var(--home-header-shadow);
 
-  box-shadow:
-    var(--home-header-shadow),
-    inset 0 -1px 0 var(--home-header-inner-highlight);
+z-index: var(--z-modal);
 
-  z-index: var(--z-modal);
-
-  isolation: isolate;
+isolation: isolate;
 }
 
-
-/* ================================================= */
-/* HEADER TOP HIGHLIGHT                              */
-/* ================================================= */
-
-.search-header::before {
-  content: "";
-
-  position: absolute;
-
-  left: 1rem;
-  right: 1rem;
-  top: 0;
-
-  height: 1px;
-
-  background: var(--home-header-inner-highlight);
-
-  pointer-events: none;
-}
-
-
-/* ================================================= */
-/* BACK BUTTON                                       */
-/* ================================================= */
+/* ================================================= /
+/ BACK BUTTON                                       /
+/ ================================================= */
 
 .backArrowCont {
-  width: 2.75rem;
-  height: 2.75rem;
+width: 2.75rem;
+height: 2.75rem;
 
-  flex-shrink: 0;
+flex-shrink: 0;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+display: flex;
+align-items: center;
+justify-content: center;
 
-  padding: 0;
+padding: 0;
 
-  box-sizing: border-box;
+box-sizing: border-box;
 
-  background: var(--home-header-button-bg);
+background: var(--home-header-button-bg);
 
-  border: 1px solid var(--home-header-button-border);
+border: 1px solid var(--home-header-button-border);
 
-  border-radius: 50%;
+border-radius: 50%;
 
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+box-shadow: var(--home-header-button-shadow);
 
-  box-shadow:
-    var(--home-header-button-shadow),
-    inset 0 1px 0 var(--home-header-inner-highlight);
+cursor: pointer;
 
-  cursor: pointer;
+-webkit-tap-highlight-color: transparent;
 
-  -webkit-tap-highlight-color: transparent;
-
-  transition:
-    transform 0.16s ease,
-    background 0.16s ease,
-    border-color 0.16s ease,
-    box-shadow 0.16s ease;
+transition:
+transform 0.16s ease,
+background 0.16s ease,
+border-color 0.16s ease,
+box-shadow 0.16s ease;
 }
-
 
 .backArrowCont:hover {
-  background: var(--home-header-bg);
+background: var(--home-header-bg);
 
-  border-color: var(--home-header-border);
+border-color: var(--home-header-border);
 
-  box-shadow:
-    var(--home-header-button-shadow),
-    inset 0 1px 0 var(--home-header-inner-highlight);
+box-shadow: var(--home-header-button-shadow);
 
-  transform: translateY(-1px);
+transform: translateY(-1px);
 }
-
 
 .backArrowCont:active {
-  transform: scale(0.92);
+transform: scale(0.92);
 }
-
 
 .backArrowCont svg {
-  width: 1.15rem;
-  height: 1.15rem;
+width: 1.15rem;
+height: 1.15rem;
 }
-
 
 .backArrowCont path {
-  fill: var(--home-header-icon);
+fill: var(--home-header-icon);
 }
 
-
-/* ================================================= */
-/* HEADER SEARCH BAR                                 */
-/* ================================================= */
+/* ================================================= /
+/ HEADER SEARCH BAR                                 /
+/ ================================================= */
 
 .header-search__bar {
-  position: relative;
+position: relative;
 
-  height: 2.85rem;
+height: 2.85rem;
 
-  width: 100%;
+width: 100%;
 
-  flex: 1;
-  min-width: 0;
+flex: 1;
+min-width: 0;
 
-  padding:
-    0.35rem
-    0.65rem;
+padding:
+0.35rem
+0.65rem;
 
-  box-sizing: border-box;
+box-sizing: border-box;
 
-  display: flex;
-  align-items: center;
+display: flex;
+align-items: center;
 
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.68),
-      rgba(255, 255, 255, 0.40)
-    );
+background: var(--overlay-search-bg);
 
-  border: 1px solid rgba(255, 255, 255, 0.76);
+border: 1px solid var(--overlay-search-border);
 
-  border-radius: 1rem;
+border-radius: 1rem;
 
-  backdrop-filter: blur(16px) saturate(115%);
-  -webkit-backdrop-filter: blur(16px) saturate(115%);
+box-shadow: var(--overlay-search-shadow);
 
-  box-shadow:
-    0 6px 16px rgba(70, 76, 140, 0.07),
-    inset 0 1px 0 rgba(255, 255, 255, 0.72);
-
-  transition:
-    background 0.2s ease,
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
+transition:
+background 0.2s ease,
+border-color 0.2s ease,
+box-shadow 0.2s ease;
 }
-
 
 .header-search__bar:focus-within {
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.76),
-      rgba(255, 255, 255, 0.48)
-    );
+background: var(--overlay-search-focus-bg);
 
-  border-color: rgba(255, 255, 255, 0.90);
+border-color: var(--overlay-search-focus-border);
 
-  box-shadow:
-    0 7px 18px rgba(70, 76, 140, 0.09),
-    0 0 0 3px rgba(126, 112, 230, 0.06),
-    inset 0 1px 0 rgba(255, 255, 255, 0.80);
+box-shadow:
+var(--overlay-search-focus-shadow),
+var(--overlay-search-focus-ring);
 }
 
-
-/* ================================================= */
-/* SEARCH ICON / KAIRO ICON                          */
-/* ================================================= */
+/* ================================================= /
+/ SEARCH ICON / KAIRO ICON                          /
+/ ================================================= */
 
 .header-search__bar kairo-icon {
-  flex-shrink: 0;
+flex-shrink: 0;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+display: flex;
+align-items: center;
+justify-content: center;
 
-  padding-right: 0.55rem;
+padding-right: 0.55rem;
 
-  color: var(--home-header-brand);
+color: var(--home-header-brand);
 
-  font-size: 1.35rem;
-  font-weight: 700;
+font-size: 1.35rem;
+font-weight: 700;
 }
 
-
-/* ================================================= */
-/* SEARCH INPUT                                      */
-/* ================================================= */
+/* ================================================= /
+/ SEARCH INPUT                                      /
+/ ================================================= */
 
 .search-input {
-  width: 100%;
-  height: 95%;
+width: 100%;
+height: 95%;
 
-  flex-grow: 1;
-  min-width: 0;
+flex-grow: 1;
+min-width: 0;
 
-  padding: 0;
+padding: 0;
 
-  background: transparent;
+background: transparent;
 
-  border: none;
+border: none;
 
-  outline: none;
+outline: none;
 
-  box-shadow: none;
+box-shadow: none;
 
-  color: var(--text-primary);
+color: var(--text-primary);
 
-  font-family: inherit;
+font-family: inherit;
 
-  font-size: 0.9rem;
-  font-weight: 500;
+font-size: 0.9rem;
+font-weight: 500;
 }
-
 
 .search-input::placeholder {
-  color: var(--text-muted);
-  opacity: 0.72;
+color: var(--text-muted);
+opacity: 0.72;
 }
-
 
 .search-input:focus {
-  outline: none;
-
-  box-shadow: none;
+outline: none;
+box-shadow: none;
 }
-
 
 .search-input::-webkit-search-cancel-button {
-  display: none;
+display: none;
 }
 
-
-/* ================================================= */
-/* CANCEL BUTTON                                     */
-/* ================================================= */
+/* ================================================= /
+/ CANCEL BUTTON                                     /
+/ ================================================= */
 
 .search-cancel_button {
-  width: 2rem;
-  height: 2rem;
+width: 2rem;
+height: 2rem;
 
-  min-width: 2rem;
+min-width: 2rem;
 
-  flex-shrink: 0;
+flex-shrink: 0;
 
-  padding: 0;
+padding: 0;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+display: flex;
+align-items: center;
+justify-content: center;
 
-  border: 1px solid rgba(255, 255, 255, 0.48);
+border: 1px solid var(--overlay-cancel-border);
 
-  border-radius: 50%;
+border-radius: 50%;
 
-  background: rgba(255, 255, 255, 0.30);
+background: var(--overlay-cancel-bg);
 
-  color: var(--text-muted);
+color: var(--text-muted);
 
-  cursor: pointer;
+cursor: pointer;
 
-  -webkit-tap-highlight-color: transparent;
+-webkit-tap-highlight-color: transparent;
 
-  transition:
-    transform 0.16s ease,
-    background 0.16s ease,
-    border-color 0.16s ease,
-    color 0.16s ease;
+transition:
+transform 0.16s ease,
+background 0.16s ease,
+border-color 0.16s ease,
+color 0.16s ease;
 }
-
 
 .search-cancel_button:hover {
-  color: var(--home-header-brand);
+color: var(--home-header-brand);
 
-  background: rgba(255, 255, 255, 0.52);
+background: var(--overlay-cancel-hover-bg);
 
-  border-color: rgba(255, 255, 255, 0.68);
+border-color: var(--overlay-cancel-hover-border);
 
-  transform: translateY(-1px);
+transform: translateY(-1px);
 }
-
 
 .search-cancel_button:active {
-  transform: scale(0.90);
+transform: scale(0.90);
 }
-
 
 .search-cancel_button svg {
-  width: 1.05rem;
-  height: 1.05rem;
+width: 1.05rem;
+height: 1.05rem;
 }
-
 
 .search-cancel_button path {
-  fill: currentColor;
+fill: currentColor;
 }
 
-
-/* ================================================= */
-/* VOICE INPUT                                       */
-/* ================================================= */
+/* ================================================= /
+/ VOICE INPUT                                       /
+/ ================================================= */
 
 .voice-input {
-  width: 2rem;
-  height: 2rem;
+width: 2rem;
+height: 2rem;
 
-  flex-shrink: 0;
+flex-shrink: 0;
 
-  padding: 0;
+padding: 0;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+display: flex;
+align-items: center;
+justify-content: center;
 
-  color: var(--home-header-icon);
+color: var(--home-header-icon);
 
-  background: transparent;
+background: transparent;
 
-  border: none;
+border: none;
 
-  cursor: pointer;
+cursor: pointer;
 
-  -webkit-tap-highlight-color: transparent;
+-webkit-tap-highlight-color: transparent;
 
-  transition:
-    transform 0.16s ease,
-    opacity 0.16s ease;
+transition:
+transform 0.16s ease,
+opacity 0.16s ease;
 }
-
 
 .voice-input:hover {
-  opacity: 0.78;
+opacity: 0.78;
 
-  transform: translateY(-1px);
+transform: translateY(-1px);
 }
-
 
 .voice-input:active {
-  transform: scale(0.90);
+transform: scale(0.90);
 }
-
 
 .voice-input svg {
-  width: 1.15rem;
-  height: 1.15rem;
+width: 1.15rem;
+height: 1.15rem;
 }
-
 
 .voice-input path {
-  fill: currentColor;
+fill: currentColor;
 }
 
-
-/* ================================================= */
-/* SUGGESTION CONTAINER                              */
-/* ================================================= */
+/* ================================================= /
+/ SUGGESTION CONTAINER                              /
+/ ================================================= */
 
 .suggestionCont {
-  width: 100%;
+width: 100%;
 
-  margin: 0;
+margin: 0;
 
-  padding:
-    0.85rem
-    1rem
-    5rem;
+padding:
+0.85rem
+1rem
+5rem;
 
-  box-sizing: border-box;
+box-sizing: border-box;
 
-  list-style-type: none;
+list-style-type: none;
 }
 
-
-/* ================================================= */
-/* SUGGESTION ITEM                                   */
-/* ================================================= */
+/* ================================================= /
+/ SUGGESTION ITEM                                   /
+/ ================================================= */
 
 .suggestedItem {
-  position: relative;
+position: relative;
 
-  width: 100%;
-  min-height: 2.8rem;
+width: 100%;
+min-height: 2.8rem;
 
-  margin-top: 0.45rem;
+margin-top: 0.45rem;
 
-  padding:
-    0.7rem
-    0.85rem;
+padding:
+0.7rem
+0.85rem;
 
-  box-sizing: border-box;
+box-sizing: border-box;
 
-  display: flex;
-  align-items: center;
+display: flex;
+align-items: center;
 
-  overflow: hidden;
+overflow: hidden;
 
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.62),
-      rgba(255, 255, 255, 0.34)
-    );
+background: var(--suggested-item-bg);
 
-  border: 1px solid rgba(255, 255, 255, 0.66);
+border: 1px solid var(--suggested-item-border);
 
-  border-radius: 0.9rem;
+border-radius: 0.9rem;
 
-  backdrop-filter: blur(14px) saturate(112%);
-  -webkit-backdrop-filter: blur(14px) saturate(112%);
+box-shadow: var(--suggested-item-shadow);
 
-  box-shadow:
-    0 5px 14px rgba(70, 76, 140, 0.06),
-    inset 0 1px 0 rgba(255, 255, 255, 0.68);
+color: var(--text-secondary);
 
-  color: var(--text-secondary);
+cursor: pointer;
 
-  cursor: pointer;
+-webkit-tap-highlight-color: transparent;
 
-  -webkit-tap-highlight-color: transparent;
-
-  transition:
-    transform 0.17s ease,
-    background 0.17s ease,
-    border-color 0.17s ease,
-    box-shadow 0.17s ease;
+transition:
+transform 0.17s ease,
+background 0.17s ease,
+border-color 0.17s ease,
+box-shadow 0.17s ease;
 }
 
-
-/* ================================================= */
-/* SUGGESTION ITEM HOVER                             */
-/* ================================================= */
+/* ================================================= /
+/ SUGGESTION ITEM HOVER                             /
+/ ================================================= */
 
 .suggestedItem:hover {
-  transform: translateY(-1px);
+transform: translateY(-1px);
 
-  background:
-    linear-gradient(
-      135deg,
-      rgba(255, 255, 255, 0.74),
-      rgba(255, 255, 255, 0.44)
-    );
+background: var(--suggested-item-hover-bg);
 
-  border-color: rgba(255, 255, 255, 0.80);
+border-color: var(--suggested-item-hover-border);
 
-  box-shadow:
-    0 7px 17px rgba(70, 76, 140, 0.09),
-    inset 0 1px 0 rgba(255, 255, 255, 0.76);
+box-shadow: var(--suggested-item-hover-shadow);
 }
-
 
 .suggestedItem:active {
-  transform: scale(0.985);
+transform: scale(0.985);
 
-  transition: transform 0.08s ease;
+transition: transform 0.08s ease;
 }
 
-
-/* ================================================= */
-/* MOBILE                                            */
-/* ================================================= */
+/* ================================================= /
+/ MOBILE                                            /
+/ ================================================= */
 
 @media (max-width: 600px) {
 
-  .search-header {
-    width: calc(100% - 0.75rem);
+.search-header {
+width: calc(100% - 0.75rem);
 
-    min-height: 4rem;
+min-height: 4rem;
 
-    padding:
-      0.6rem
-      0.5rem;
+padding:
+  0.6rem
+  0.5rem;
 
-    gap: 0.45rem;
-  }
-
-
-  .backArrowCont {
-    width: 2.65rem;
-    height: 2.65rem;
-  }
-
-
-  .header-search__bar {
-    height: 2.8rem;
-
-    padding:
-      0.3rem
-      0.6rem;
-  }
-
-
-  .suggestionCont {
-    padding:
-      0.75rem
-      0.8rem
-      5rem;
-  }
+gap: 0.45rem;
 
 }
 
+.backArrowCont {
+width: 2.65rem;
+height: 2.65rem;
+}
 
-/* ================================================= */
-/* VERY SMALL SCREENS                                */
-/* ================================================= */
+.header-search__bar {
+height: 2.8rem;
+
+padding:
+  0.3rem
+  0.6rem;
+
+}
+
+.suggestionCont {
+padding:
+0.75rem
+0.8rem
+5rem;
+}
+
+}
+
+/* ================================================= /
+/ VERY SMALL SCREENS                                /
+/ ================================================= */
 
 @media (max-width: 360px) {
 
-  .search-header {
-    width: calc(100% - 0.5rem);
+.search-header {
+width: calc(100% - 0.5rem);
 
-    padding:
-      0.55rem
-      0.4rem;
+padding:
+  0.55rem
+  0.4rem;
 
-    gap: 0.35rem;
-  }
+gap: 0.35rem;
 
+}
 
-  .backArrowCont {
-    width: 2.5rem;
-    height: 2.5rem;
-  }
+.backArrowCont {
+width: 2.5rem;
+height: 2.5rem;
+}
 
+.header-search__bar {
+height: 2.7rem;
 
-  .header-search__bar {
-    height: 2.7rem;
+border-radius: 0.9rem;
 
-    border-radius: 0.9rem;
-  }
+}
 
+.header-search__bar kairo-icon {
+font-size: 1.2rem;
 
-  .header-search__bar kairo-icon {
-    font-size: 1.2rem;
+padding-right: 0.4rem;
 
-    padding-right: 0.4rem;
-  }
+}
 
+.search-input {
+font-size: 0.84rem;
+}
 
-  .search-input {
-    font-size: 0.84rem;
-  }
+.search-cancel_button,
+.voice-input {
+width: 1.8rem;
+height: 1.8rem;
 
+min-width: 1.8rem;
 
-  .search-cancel_button,
-  .voice-input {
-    width: 1.8rem;
-    height: 1.8rem;
+}
 
-    min-width: 1.8rem;
-  }
+.suggestionCont {
+padding:
+0.7rem
+0.7rem
+5rem;
+}
 
+.suggestedItem {
+min-height: 2.65rem;
 
-  .suggestionCont {
-    padding:
-      0.7rem
-      0.7rem
-      5rem;
-  }
+padding:
+  0.62rem
+  0.75rem;
 
+border-radius: 0.82rem;
 
-  .suggestedItem {
-    min-height: 2.65rem;
-
-    padding:
-      0.62rem
-      0.75rem;
-
-    border-radius: 0.82rem;
-  }
+}
 
 }

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Essential Meta Tags -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="transparent" />
+
+    <!-- SEO: Title and Description -->
+    <title>About Deragle | Track What Matters to You!</title>
+
+    <meta
+      name="description"
+      content="Learn about Deragle, a discovery and tracking platform that helps people explore entities they care about and access available information and updates."
+    />
+
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+
+    <meta name="googlebot" content="index, follow" />
+
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://deragle.netlify.app/about.html"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      href="/assets/favicon-32x32.png"
+    />
+
+    <!-- Open Graph: Social Sharing -->
+    <meta property="og:type" content="website" />
+
+    <meta
+      property="og:title"
+      content="About Deragle | Track What Matters to You!"
+    />
+
+    <meta
+      property="og:description"
+      content="Discover Deragle, explore entities you care about, and access available information and updates in one place."
+    />
+    
+    <meta 
+      property="og:image"
+      content="https://deragle.netlify.app/assets/deragle.png"
+    />
+    
+    <meta
+      property="og:url"
+      content="https://deragle.netlify.app/about.html"
+    />
+
+    <meta property="og:site_name" content="Deragle" />
+
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X Sharing -->
+    <meta name="twitter:card" content="summary" />
+
+    <meta
+      name="twitter:title"
+      content="About Deragle | Track What Matters to You!"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Learn about Deragle, a platform for discovering and tracking artists, groups, games, companies, and other interests."
+    />
+    
+    <meta 
+      property="twitter:image"
+      content="https://deragle.netlify.app/assets/deragle.png"
+    />
+
+    <!-- Base Styles -->
+    <link rel="stylesheet" href="css/base/theme/defaultTheme.css" />
+    <link rel="stylesheet" href="css/base/theme/blackTheme.css" />
+    <link rel="stylesheet" href="css/base/variables.css" />
+    <link rel="stylesheet" href="css/base/utils.css" />
+    <link rel="stylesheet" href="css/base/base.css" />
+
+    <!-- App Styles -->
+    <link rel="stylesheet" href="css/main.css" />
+
+    <!-- Page Styles -->
+    <link rel="stylesheet" href="css/pages/about.css" />
+    <script>
+      (function () {
+          try {
+              const savedTheme = localStorage.getItem("deragle-theme");
+      
+              if (!savedTheme) return;
+      
+              const theme = JSON.parse(savedTheme);
+      
+              if (!theme || typeof theme.className !== "string") return;
+      
+              // Remove any previously applied theme classes
+              document.documentElement.classList.remove("theme-black");
+      
+              // Apply saved theme before the UI renders
+              if (theme.className) {
+                  document.documentElement.classList.add(theme.className);
+              }
+      
+          } catch (error) {
+              console.warn("Unable to restore saved theme:", error);
+          }
+      })();
+    </script>
+  </head>
+
+  <body class="about-page">
+    <script>
+      (function () {
+        // setting saved theme 
+        const savedTheme = localStorage.getItem("deragle-theme");
+        console.log(savedTheme)
+        if (savedTheme) {
+          const theme = JSON.parse(savedTheme);
+          if (theme && typeof theme.className === "string"){
+            // Remove any previously applied theme classes
+            document.body.classList.remove("theme-black");
+    
+            // Apply saved theme before the UI renders
+            if (theme.className) {
+              document.body.classList.add(theme.className);
+            }
+          }
+        }
+      }) ();
+    </script>
+    <div class="about-header">
+      <button  class= "back-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="1f1f1f"><path d="m313-440 224 224-57 56-320-320 320-320 57 56-224 224h487v80H313Z"/></svg>
+      </button>
+    </div>
+    <main class="about-container">
+      <!-- Hero Section -->
+      <section class="about-hero" aria-labelledby="about-hero-title">
+        <div class="about-hero-content">
+          <p class="about-eyebrow">WELCOME TO DERAGLE</p>
+  
+          <h1 id="about-hero-title">
+            Deragle
+            <span>Track What Matters to You!</span>
+          </h1>
+  
+          <p class="about-hero-description">
+            Deragle is a discovery and tracking platform that helps people
+            explore available entities they care about and keep up with
+            available updates.
+          </p>
+  
+          <a href="/" class="about-hero-button">
+            Explore Deragle
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <div class="about-hero-img-cont">
+            <img src="assets/deragle.png" alt="deragle logo" class="about-hero-img">
+          </div>
+        </div>
+      </section>
+      <section class="about-intro" aria-labelledby="about-intro-title">
+        <div class="about-intro-content">
+          <p class="about-eyebrow">MORE THAN DISCOVERY</p>
+      
+          <h2 id="about-intro-title">
+            Your Interests,
+            <span>One Place.</span>
+          </h2>
+      
+          <p class="about-intro-description">
+            The world is full of things worth discovering. Deragle helps you
+            explore the artists, music groups, games, companies, and other
+            interests that matter to you — with access to their available
+            information and updates.
+          </p>
+      
+          <div class="about-intro-features">
+            <article class="about-feature">
+              <span class="about-feature-number">01</span>
+              <h3>Discover</h3>
+              <p>
+                Explore available entities across different interests and
+                categories.
+              </p>
+            </article>
+      
+            <article class="about-feature">
+              <span class="about-feature-number">02</span>
+              <h3>Explore</h3>
+              <p>
+                Find information and available updates about the entities
+                you care about.
+              </p>
+            </article>
+      
+            <article class="about-feature">
+              <span class="about-feature-number">03</span>
+              <h3>Request</h3>
+              <p>
+                Can't find an entity? Submit a review request to suggest
+                what Deragle should add.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- Section 3: Our Vision -->
+      
+      <section class="about-vision" aria-labelledby="about-vision-title">
+        <div class="about-vision-content">
+      
+          <p class="about-eyebrow">THE VISION BEHIND DERAGLE</p>
+      
+          <h2 id="about-vision-title">
+            Your Interests Deserve
+            <span>A Place of Their Own.</span>
+          </h2>
+      
+          <p class="about-vision-description">
+            The things we care about are different for everyone. It might be
+            a music group, a game, a creator, a company, or something entirely
+            different. Deragle aims to bring these interests into one
+            personalized discovery experience, helping people explore what
+            matters to them without being limited to a single category.
+          </p>
+      
+          <div class="about-vision-highlight">
+            <span class="about-vision-mark" aria-hidden="true">“</span>
+      
+            <p>
+              A place to discover your interests, explore what matters,
+              and find something new along the way.
+            </p>
+      
+            <span class="about-vision-tag">THE IDEA BEHIND DERAGLE</span>
+          </div>
+      
+        </div>
+      </section>
+      <!-- Section 4: How Deragle Works -->
+
+      <section class="about-how" aria-labelledby="about-how-title">
+        <div class="about-how-content">
+      
+          <p class="about-eyebrow">GETTING STARTED</p>
+      
+          <h2 id="about-how-title">
+            How Deragle
+            <span>Works.</span>
+          </h2>
+      
+          <p class="about-how-description">
+            Start with an interest, explore what's available, and help us
+            discover what should come next.
+          </p>
+      
+          <div class="about-how-steps">
+      
+            <article class="about-how-card">
+              <span class="about-how-number">01</span>
+      
+              <h3>Discover</h3>
+      
+              <p>
+                Browse or search for supported artists, music groups, games,
+                companies, and other entities that interest you.
+              </p>
+            </article>
+      
+            <article class="about-how-card">
+              <span class="about-how-number">02</span>
+      
+              <h3>Explore</h3>
+      
+              <p>
+                Open an entity to explore its available information and check
+                Pulse for updates that are available on Deragle.
+              </p>
+            </article>
+      
+            <article class="about-how-card">
+              <span class="about-how-number">03</span>
+      
+              <h3>Request</h3>
+      
+              <p>
+                Can't find the entity you're looking for? Submit a review
+                request to suggest it for addition to Deragle.
+              </p>
+            </article>
+      
+          </div>
+      
+          <a href="/" class="about-how-button">
+            Start Exploring
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+      
+        </div>
+      </section>
+      <!-- Section 5: Explore Your Interests -->
+      
+      <section class="about-interests" aria-labelledby="about-interests-title">
+        <div class="about-interests-content">
+      
+          <p class="about-eyebrow">ONE PLATFORM, MANY INTERESTS</p>
+      
+          <h2 id="about-interests-title">
+            Whatever You're Into,
+            <span>Start Here.</span>
+          </h2>
+      
+          <p class="about-interests-description">
+            Everyone has different interests. Deragle brings different kinds
+            of entities into one discovery experience, so you can explore
+            what matters to you.
+          </p>
+      
+          <div class="about-interests-grid">
+      
+            <article class="about-interest-card">
+              <span class="about-interest-icon" aria-hidden="true">♫</span>
+              <h3>Music & Artists</h3>
+              <p>Explore music groups, artists, and the people you follow.</p>
+            </article>
+      
+            <article class="about-interest-card">
+              <span class="about-interest-icon" aria-hidden="true">▣</span>
+              <h3>Gaming</h3>
+              <p>Discover games and gaming-related entities.</p>
+            </article>
+      
+            <article class="about-interest-card">
+              <span class="about-interest-icon" aria-hidden="true">◎</span>
+              <h3>Companies</h3>
+              <p>Find companies and explore their available information.</p>
+            </article>
+      
+            <article class="about-interest-card">
+              <span class="about-interest-icon" aria-hidden="true">✳</span>
+              <h3>More to Discover</h3>
+              <p>Explore other supported entities that match your interests.</p>
+            </article>
+      
+          </div>
+      
+        </div>
+      </section>
+      <!-- SECTION 6: WHY DERAGLE -->
+      <section class="about-why" aria-labelledby="about-why-title">
+        <div class="about-why-content">
+          <p class="about-eyebrow">WHY DERAGLE</p>
+      
+          <h2 class="about-section-title" id="about-why-title">
+            Your Interests. <span>Your World.</span>
+          </h2>
+        
+          <p class="about-why-description">
+            Your interests are a part of who you are. Deragle aims to make
+            discovering and exploring those interests simpler by bringing
+            different categories into one place.
+          </p>
+        
+          <div class="about-why-grid">
+        
+            <article class="about-why-card">
+              <div class="about-why-icon" aria-hidden="true">✦</div>
+        
+            <h3>Beyond One Category</h3>
+          
+              <p>
+                Explore music, gaming, companies, and other interests on one platform.
+              </p>
+            </article>
+        
+            <article class="about-why-card">
+              <div class="about-why-icon" aria-hidden="true">⌕</div>
+          
+              <h3>Made for Discovery</h3>
+          
+              <p>
+                Find available information and updates about entities that matter to you.
+              </p>
+            </article>
+        
+            <article class="about-why-card">
+              <div class="about-why-icon" aria-hidden="true">↗</div>
+          
+              <h3>Growing With Your Interests</h3>
+          
+              <p>
+                Can't find an entity? Submit a review request to suggest it for Deragle.
+              </p>
+            </article>
+        
+          </div>
+        
+        </div>
+      </section>
+
+      <!-- SECTION 7: ABOUT DEVELOPER -->
+      <section class="about-developer" aria-labelledby="about-developer-title">
+        <div class="about-developer-content">
+          <p class="about-eyebrow">ABOUT THE  DEVELOPER</p>
+      
+          <h2 class="about-section-title" id="about-developer-title">
+            Kaushal
+          </h2>
+          <h3 class="about-section-role" id="about-developer-role">
+            Independent Software Developer
+          </h3>
+          
+          <p class="about-developer-description">
+            I'm an independent software developer and the creator of Deragle. I'm passionate about technology, building digital products, and turning ideas into practical solutions. Currently, I'm focused on developing Deragle and continuously expanding my knowledge of software development.
+          </p>
+          
+        </div>
+      </section>
+      
+      <!-- SECTION 8: MISSING SOMETHING? -->
+      <section class="about-missing" aria-labelledby="about-missing-title">
+        <div class="about-missing-content">
+          <p class="about-eyebrow">HELP SHAPE DERAGLE</p>
+      
+          <h2 class="about-section-title" id="about-missing-title">
+            Can't Find What You're Looking For?
+          </h2>
+          
+          <p class="about-missing-description">
+            Not every entity is available on Deragle yet. Submit a review request to suggest what you'd like us to add.
+          </p>
+          
+        </div>
+      </section>
+      <!-- SECTION 9: FINAL CALL TO ACTION -->
+      <section class="about-final-cta" aria-labelledby="about-final-title">
+        <div class="about-final-content">
+          <p class="about-eyebrow">YOUR NEXT DISCOVERY STARTS HERE</p>
+          
+          <h2 class="about-section-title" id="about-final-title">
+            Find What <span>Matters to You.</span>
+          </h2>
+          
+          <p class="about-final-description">
+            Explore Deragle, discover supported entities, and see
+            what's waiting for you.
+          </p>
+          
+          <a href="/" class="about-final-button">
+            Explore Deragle
+            <span aria-hidden="true">→</span>
+          </a>
+          
+          <p class="about-final-tagline">
+            Track What Matters to You!
+          </p>
+        
+        </div>
+      </section>
+    </main>
+    <script src="about.js"></script>
+  </body>
+</html>

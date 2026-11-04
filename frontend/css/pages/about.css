@@ -1,0 +1,1324 @@
+/* ================================================= /
+/ APP CONFIGS                                       /
+/ ================================================= */
+
+body {
+width: 100%;
+height: 100%;
+
+margin: 0;
+
+display: flex;
+flex-direction: column;
+
+color: var(--text);
+}
+
+body::before {
+content: "";
+
+position: fixed;
+inset: 0;
+
+z-index: -3;
+
+background: var(--gradient-main);
+}
+
+/* ================================================= /
+/ ABOUT PAGE HEADER                                 /
+/ ================================================= */
+
+.about-header {
+position: relative;
+
+width: calc(100% - 1rem);
+min-height: 4rem;
+
+margin: 0 auto;
+
+display: flex;
+align-items: center;
+
+padding: 0.85rem 0.8rem;
+
+box-sizing: border-box;
+
+background: var(--home-header-bg);
+
+border: 0;
+border-bottom: 1px solid var(--home-header-border);
+
+border-radius: 0 0 1.4rem 1.4rem;
+
+box-shadow: var(--home-header-shadow);
+
+z-index: 10;
+}
+
+/* ================================================= /
+/ BACK BUTTON                                       /
+/ ================================================= */
+
+.back-icon {
+width: 2.75rem;
+height: 2.75rem;
+
+flex-shrink: 0;
+
+display: flex;
+align-items: center;
+justify-content: center;
+
+padding: 0;
+
+box-sizing: border-box;
+
+background: var(--home-header-button-bg);
+
+border: 1px solid var(--home-header-button-border);
+
+border-radius: 50%;
+
+box-shadow: var(--home-header-button-shadow);
+
+cursor: pointer;
+
+-webkit-tap-highlight-color: transparent;
+
+transition:
+transform 0.16s ease,
+background 0.16s ease,
+border-color 0.16s ease,
+box-shadow 0.16s ease;
+}
+
+.back-icon:hover {
+background: var(--home-header-bg);
+
+border-color: var(--home-header-border);
+
+box-shadow: var(--home-header-button-shadow);
+
+transform: translateY(-1px);
+}
+
+/* ================================================= /
+/ ABOUT PAGE                                        /
+/ ================================================= */
+
+.about-page {
+font-family: inherit;
+
+min-height: 100vh;
+
+color: var(--text-primary);
+
+background: var(--gradient-main);
+}
+
+.about-container {
+width: min(100% - clamp(1.25rem, 4vw, 2rem), 1100px);
+
+margin-inline: auto;
+}
+
+/* ================================================= /
+/ SECTION 1 — HERO                                  /
+/ ================================================= */
+
+.about-hero {
+position: relative;
+
+isolation: isolate;
+
+display: grid;
+place-items: center;
+
+padding: clamp(3rem, 8vw, 8rem) 1rem clamp(1.25rem, 4vw, 3.5rem);
+
+overflow: hidden;
+
+text-align: center;
+}
+
+.about-hero::before {
+position: absolute;
+
+z-index: -1;
+
+top: 10%;
+left: 50%;
+
+width: min(75vw, 500px);
+
+aspect-ratio: 1;
+
+content: "";
+
+border-radius: 50%;
+
+background: var(--about-hero-glow);
+
+transform: translateX(-50%);
+
+pointer-events: none;
+}
+
+.about-hero-content {
+width: min(100%, 780px);
+}
+
+/* Eyebrow */
+
+.about-eyebrow {
+display: inline-block;
+
+margin-bottom: clamp(1.25rem, 3vw, 1.5rem);
+
+padding: 0.55rem 1rem;
+
+border: 1px solid var(--card-border);
+
+border-radius: 999px;
+
+background: var(--background-glass);
+
+color: var(--brand-text);
+
+font-size: clamp(0.68rem, 1.2vw, 0.75rem);
+font-weight: 500;
+
+letter-spacing: 0.16em;
+}
+
+/* Heading */
+
+.about-hero h1 {
+display: flex;
+flex-direction: column;
+
+gap: 0.6rem;
+
+color: var(--text-primary);
+
+font-size: clamp(2.5rem, 9vw, 6rem);
+font-weight: 500;
+
+line-height: 1.05;
+
+letter-spacing: -0.055em;
+}
+
+.about-hero h1 span {
+color: var(--brand-text);
+
+font-size: clamp(1.45rem, 4.5vw, 3rem);
+
+line-height: 1.2;
+
+letter-spacing: -0.035em;
+}
+
+/* Description */
+
+.about-hero-description {
+max-width: 650px;
+
+margin: clamp(1.25rem, 3vw, 1.75rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(1rem, 2.2vw, 1.15rem);
+
+line-height: 1.8;
+}
+
+/* CTA Button */
+
+.about-hero-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+
+gap: 0.75rem;
+
+min-height: 3.25rem;
+
+margin-top: clamp(1.5rem, 4vw, 2rem);
+
+padding: 0.85rem 1.5rem;
+
+border: 1px solid var(--primary);
+
+border-radius: 999px;
+
+background: var(--gradient-btn);
+
+color: var(--text-on-primary);
+
+font-size: 0.95rem;
+font-weight: 500;
+
+text-decoration: none;
+
+box-shadow: var(--card-shadow);
+
+transition:
+transform 180ms ease,
+box-shadow 180ms ease,
+filter 180ms ease;
+}
+
+.about-hero-button span {
+font-size: 1.2rem;
+
+transition: transform 180ms ease;
+}
+
+.about-hero-button:hover {
+transform: translateY(-2px);
+
+box-shadow: var(--card-shadow-hover);
+
+filter: brightness(1.04);
+}
+
+.about-hero-button:hover span {
+transform: translateX(3px);
+}
+
+.about-hero-button:focus-visible {
+outline: 3px solid var(--brand-text-soft);
+
+outline-offset: 4px;
+}
+
+/* Hero Image Container */
+
+.about-hero-img-cont {
+width: 85%;
+height: 10rem;
+
+margin: clamp(1.25rem, 3vw, 1.5rem) auto 0;
+
+padding: 0.5rem;
+
+display: grid;
+place-items: center;
+
+overflow: hidden;
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.5rem;
+
+background: var(--background-glass);
+
+box-shadow: var(--card-shadow);
+}
+
+/* Hero Image */
+
+.about-hero-img {
+display: block;
+
+width: 100%;
+height: 100%;
+
+object-fit: cover;
+
+border-radius: 0.75rem;
+}
+
+/* ================================================= /
+/ SECTION 2 — WHAT IS DERAGLE?                      /
+/ ================================================= */
+
+.about-intro {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-intro-content {
+width: min(100%, 850px);
+
+margin-inline: auto;
+
+text-align: center;
+}
+
+.about-intro h2 {
+margin: clamp(0.75rem, 2vw, 1rem) 0;
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+line-height: 1.15;
+
+font-weight: 500;
+
+color: var(--text-primary);
+}
+
+.about-intro h2 span {
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-intro-description {
+max-width: 680px;
+
+margin: clamp(1rem, 2.5vw, 1.25rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 1.6vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Features Grid */
+
+.about-intro-features {
+display: grid;
+
+grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+
+gap: clamp(0.875rem, 2vw, 1rem);
+
+margin-top: clamp(2rem, 5vw, 3rem);
+
+text-align: left;
+}
+
+.about-feature {
+padding: clamp(1.25rem, 3vw, 1.5rem);
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.25rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+
+transition: transform 0.25s ease;
+}
+
+.about-feature:hover {
+transform: translateY(-5px);
+}
+
+.about-feature-number {
+display: inline-block;
+
+margin-bottom: clamp(0.75rem, 2.5vw, 1.5rem);
+
+color: var(--brand-text);
+
+font-size: 0.85rem;
+
+letter-spacing: 0.08em;
+}
+
+.about-feature h3 {
+margin-bottom: 0.65rem;
+
+color: var(--text-primary);
+
+font-size: 1.2rem;
+
+font-weight: 500;
+}
+
+.about-feature p {
+margin: 0;
+
+color: var(--text-secondary);
+
+font-size: 0.9rem;
+
+line-height: 1.7;
+}
+
+/* ================================================= /
+/ SECTION 3 — OUR VISION                            /
+/ ================================================= */
+
+.about-vision {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-vision-content {
+width: min(100%, 850px);
+
+margin-inline: auto;
+
+text-align: center;
+}
+
+.about-vision h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-vision h2 span {
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-vision-description {
+max-width: 680px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Vision Highlight */
+
+.about-vision-highlight {
+position: relative;
+
+margin-top: clamp(2rem, 5vw, 3.5rem);
+
+padding: clamp(1.5rem, 5vw, 3rem);
+
+overflow: hidden;
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.5rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+}
+
+.about-vision-mark {
+display: block;
+
+height: 2.5rem;
+
+color: var(--brand-text);
+
+font-size: 4rem;
+
+line-height: 1;
+
+opacity: 0.8;
+}
+
+.about-vision-highlight p {
+max-width: 600px;
+
+margin: 1rem auto 1.5rem;
+
+color: var(--text-primary);
+
+font-size: clamp(1.15rem, 3vw, 1.65rem);
+
+line-height: 1.6;
+
+font-weight: 500;
+}
+
+.about-vision-tag {
+display: inline-block;
+
+color: var(--text-secondary);
+
+font-size: 0.7rem;
+
+letter-spacing: 0.12em;
+}
+
+/* ================================================= /
+/ SECTION 4 — HOW DERAGLE WORKS                     /
+/ ================================================= */
+
+.about-how {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-how-content {
+width: min(100%, 900px);
+
+margin-inline: auto;
+
+text-align: center;
+}
+
+.about-how h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-how h2 span {
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-how-description {
+max-width: 650px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Steps Grid */
+
+.about-how-steps {
+display: grid;
+
+grid-template-columns: repeat(
+auto-fit,
+minmax(min(100%, 14rem), 1fr)
+);
+
+gap: clamp(0.75rem, 2vw, 1.25rem);
+
+margin-top: clamp(2rem, 5vw, 3rem);
+
+text-align: left;
+}
+
+/* Step Card */
+
+.about-how-card {
+min-width: 0;
+
+padding: clamp(1.25rem, 3vw, 1.75rem);
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.25rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+}
+
+.about-how-number {
+display: inline-block;
+
+margin-bottom: 1.25rem;
+
+color: var(--brand-text);
+
+font-size: 0.85rem;
+
+letter-spacing: 0.1em;
+}
+
+.about-how-card h3 {
+margin: 0 0 0.65rem;
+
+color: var(--text-primary);
+
+font-size: 1.2rem;
+
+font-weight: 500;
+}
+
+.about-how-card p {
+margin: 0;
+
+color: var(--text-secondary);
+
+font-size: 0.9rem;
+
+line-height: 1.75;
+}
+
+/* CTA */
+
+.about-how-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+
+gap: 0.75rem;
+
+min-height: 3rem;
+
+margin-top: clamp(1.75rem, 4vw, 2.5rem);
+
+padding: 0.8rem 1.4rem;
+
+border: 1px solid var(--primary);
+
+border-radius: 999px;
+
+background: var(--gradient-btn);
+
+color: var(--text-on-primary);
+
+font-size: 0.95rem;
+
+font-weight: 500;
+
+text-decoration: none;
+
+box-shadow: var(--card-shadow);
+
+transition:
+transform 180ms ease,
+box-shadow 180ms ease;
+}
+
+.about-how-button span {
+transition: transform 180ms ease;
+}
+
+.about-how-button:hover {
+transform: translateY(-2px);
+
+box-shadow: var(--card-shadow-hover);
+}
+
+.about-how-button:hover span {
+transform: translateX(3px);
+}
+
+.about-how-button:focus-visible {
+outline: 3px solid var(--brand-text-soft);
+
+outline-offset: 4px;
+}
+
+/* ================================================= /
+/ SECTION 5 — YOUR INTERESTS                        /
+/ ================================================= */
+
+.about-interests {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-interests-content {
+width: min(100%, 950px);
+
+margin-inline: auto;
+
+text-align: center;
+}
+
+.about-interests h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-interests h2 span {
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-interests-description {
+max-width: 680px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Interest Cards */
+
+.about-interests-grid {
+display: grid;
+
+grid-template-columns: repeat(
+auto-fit,
+minmax(min(100%, 13rem), 1fr)
+);
+
+gap: clamp(0.75rem, 2vw, 1.25rem);
+
+margin-top: clamp(2rem, 5vw, 3rem);
+
+text-align: left;
+}
+
+.about-interest-card {
+min-width: 0;
+
+padding: clamp(1.25rem, 3vw, 1.75rem);
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.25rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+
+transition: transform 180ms ease;
+}
+
+.about-interest-card:hover {
+transform: translateY(-4px);
+}
+
+.about-interest-icon {
+display: grid;
+
+width: 2.75rem;
+height: 2.75rem;
+
+margin-bottom: 1.25rem;
+
+place-items: center;
+
+border: 1px solid var(--card-border);
+
+border-radius: 0.85rem;
+
+background: var(--background-glass);
+
+color: var(--brand-text);
+
+font-size: 1.4rem;
+}
+
+.about-interest-card h3 {
+margin: 0 0 0.65rem;
+
+color: var(--text-primary);
+
+font-size: 1.1rem;
+
+font-weight: 500;
+}
+
+.about-interest-card p {
+margin: 0;
+
+color: var(--text-secondary);
+
+font-size: 0.9rem;
+
+line-height: 1.75;
+}
+
+/* ================================================= /
+/ SECTION 6 — WHY DERAGLE                           /
+/ ================================================= */
+
+.about-why {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-why-content {
+width: min(100%, 950px);
+
+margin-inline: auto;
+
+text-align: center;
+}
+
+.about-why h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-why h2 span {
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-why-description {
+max-width: 680px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Why Deragle Cards */
+
+.about-why-grid {
+display: grid;
+
+grid-template-columns: repeat(
+auto-fit,
+minmax(min(100%, 14rem), 1fr)
+);
+
+gap: clamp(0.75rem, 2vw, 1.25rem);
+
+margin-top: clamp(2rem, 5vw, 3rem);
+
+text-align: left;
+}
+
+.about-why-card {
+min-width: 0;
+
+padding: clamp(1.25rem, 3vw, 1.75rem);
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.25rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+
+transition: transform 180ms ease;
+}
+
+.about-why-card:hover {
+transform: translateY(-4px);
+}
+
+.about-why-icon {
+display: grid;
+
+width: 2.75rem;
+height: 2.75rem;
+
+margin-bottom: 1.25rem;
+
+place-items: center;
+
+border: 1px solid var(--card-border);
+
+border-radius: 0.85rem;
+
+background: var(--background-glass);
+
+color: var(--brand-text);
+
+font-size: 1.4rem;
+}
+
+.about-why-card h3 {
+margin: 0 0 0.65rem;
+
+color: var(--text-primary);
+
+font-size: 1.1rem;
+
+font-weight: 500;
+
+line-height: 1.4;
+}
+
+.about-why-card p {
+margin: 0;
+
+color: var(--text-secondary);
+
+font-size: 0.9rem;
+
+line-height: 1.75;
+}
+
+/* ================================================= /
+/ SECTION 7 — ABOUT DEVELOPER                       /
+/ ================================================= */
+
+.about-developer {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+#about-developer-role {
+margin-top: 1rem;
+
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-developer-content {
+width: min(100%, 950px);
+
+margin-inline: auto;
+
+padding: clamp(1.5rem, 5vw, 3rem);
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.5rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+
+text-align: center;
+}
+
+.about-developer h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-developer-description {
+max-width: 680px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Request Entity Button */
+
+.about-developer-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+
+gap: 0.75rem;
+
+min-height: 3rem;
+
+margin-top: clamp(1.75rem, 4vw, 2.5rem);
+
+padding: 0.8rem 1.4rem;
+
+border: 1px solid var(--primary);
+
+border-radius: 999px;
+
+background: var(--gradient-btn);
+
+color: var(--text-on-primary);
+
+font-size: 0.95rem;
+
+font-weight: 500;
+
+text-decoration: none;
+
+box-shadow: var(--card-shadow);
+
+transition:
+transform 180ms ease,
+box-shadow 180ms ease,
+filter 180ms ease;
+}
+
+.about-developer-button span {
+font-size: 1.2rem;
+
+transition: transform 180ms ease;
+}
+
+.about-developer-button:hover {
+transform: translateY(-2px);
+
+box-shadow: var(--card-shadow-hover);
+
+filter: brightness(1.04);
+}
+
+.about-developer-button:hover span {
+transform: translateX(3px);
+}
+
+.about-developer-button:focus-visible {
+outline: 3px solid var(--brand-text-soft);
+
+outline-offset: 4px;
+}
+
+/* ================================================= /
+/ SECTION 8 — MISSING SOMETHING?                    /
+/ ================================================= */
+
+.about-missing {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-missing-content {
+width: min(100%, 950px);
+
+margin-inline: auto;
+
+padding: clamp(1.5rem, 5vw, 3rem);
+
+border: 1px solid var(--card-border);
+
+border-radius: 1.5rem;
+
+background: var(--card-background);
+
+box-shadow: var(--card-shadow);
+
+text-align: center;
+}
+
+.about-missing h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-missing-description {
+max-width: 680px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Request Entity Button */
+
+.about-missing-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+
+gap: 0.75rem;
+
+min-height: 3rem;
+
+margin-top: clamp(1.75rem, 4vw, 2.5rem);
+
+padding: 0.8rem 1.4rem;
+
+border: 1px solid var(--primary);
+
+border-radius: 999px;
+
+background: var(--gradient-btn);
+
+color: var(--text-on-primary);
+
+font-size: 0.95rem;
+
+font-weight: 500;
+
+text-decoration: none;
+
+box-shadow: var(--card-shadow);
+
+transition:
+transform 180ms ease,
+box-shadow 180ms ease,
+filter 180ms ease;
+}
+
+.about-missing-button span {
+font-size: 1.2rem;
+
+transition: transform 180ms ease;
+}
+
+.about-missing-button:hover {
+transform: translateY(-2px);
+
+box-shadow: var(--card-shadow-hover);
+
+filter: brightness(1.04);
+}
+
+.about-missing-button:hover span {
+transform: translateX(3px);
+}
+
+.about-missing-button:focus-visible {
+outline: 3px solid var(--brand-text-soft);
+
+outline-offset: 4px;
+}
+
+/* ================================================= /
+/ SECTION 9 — FINAL CTA                             /
+/ ================================================= */
+
+.about-final-cta {
+padding: clamp(3rem, 8vw, 7rem) 0;
+}
+
+.about-final-content {
+width: min(100%, 850px);
+
+margin-inline: auto;
+
+text-align: center;
+}
+
+.about-final-cta h2 {
+margin: 0;
+
+color: var(--text-primary);
+
+font-size: clamp(2rem, 6vw, 3.8rem);
+
+font-weight: 500;
+
+line-height: 1.15;
+
+letter-spacing: -0.035em;
+}
+
+.about-final-cta h2 span {
+display: block;
+
+color: var(--brand-text);
+}
+
+.about-final-description {
+max-width: 680px;
+
+margin: clamp(1rem, 3vw, 1.5rem) auto 0;
+
+color: var(--text-secondary);
+
+font-size: clamp(0.95rem, 2vw, 1rem);
+
+line-height: 1.8;
+}
+
+/* Explore Deragle Button */
+
+.about-final-button {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+
+gap: 0.75rem;
+
+min-height: 3.25rem;
+
+margin-top: clamp(1.5rem, 4vw, 2rem);
+
+padding: 0.85rem 1.5rem;
+
+border: 1px solid var(--primary);
+
+border-radius: 999px;
+
+background: var(--gradient-btn);
+
+color: var(--text-on-primary);
+
+font-size: 0.95rem;
+
+font-weight: 500;
+
+text-decoration: none;
+
+box-shadow: var(--card-shadow);
+
+transition:
+transform 180ms ease,
+box-shadow 180ms ease,
+filter 180ms ease;
+}
+
+.about-final-button span {
+font-size: 1.2rem;
+
+transition: transform 180ms ease;
+}
+
+.about-final-button:hover {
+transform: translateY(-2px);
+
+box-shadow: var(--card-shadow-hover);
+
+filter: brightness(1.04);
+}
+
+.about-final-button:hover span {
+transform: translateX(3px);
+}
+
+.about-final-button:focus-visible {
+outline: 3px solid var(--brand-text-soft);
+
+outline-offset: 4px;
+}
+
+.about-final-tagline {
+margin: 2rem 0 0;
+
+color: var(--brand-text);
+
+font-size: clamp(1rem, 3vw, 1.2rem);
+
+letter-spacing: 0.02em;
+}

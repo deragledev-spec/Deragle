@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deragle.netlify.app/sitemap.xml

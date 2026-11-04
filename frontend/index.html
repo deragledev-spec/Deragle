@@ -1,43 +1,211 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title> Deragle </title>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <meta
+      name="theme-color"
+      content="transparent"
+    />
     
+    <!-- title -->
+    <title>Deragle | Track What Matters to You!</title>
+    
+    <!-- description -->
+    <meta 
+      name="description"
+      content="Deragle is a discovery and tracking platform that helps people explore available entities they care about and keep up with available updates."
+    />
+    
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+
+    <meta name="googlebot" content="index, follow" />
+    
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://deragle.netlify.app/"
+    />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="192x192"
+      href="/assets/android-chrome-192x192.png">
+    
+    <!-- Open Graph: Social Sharing -->
+    <meta property="og:type" content="website" />
+    
+    <meta
+      property="og:title"
+      content="Deragle | Track What Matters to You!"
+    />
+    
+    <meta
+      property="og:description"
+      content="Discover artists, music groups, games, companies and more. Explore available information and updates about the things you care about."
+    />
+    
+    <meta 
+      property="og:image"
+      content="https://deragle.netlify.app/assets/deragle.png"
+    />
+    
+    <meta
+      property="og:url"
+      content="https://deragle.netlify.app"
+    />
+    
+    <meta property="og:site_name" content="Deragle" />
+    
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X Sharing -->
+    <meta name="twitter:card" content="summary" />
+
+    <meta
+      name="twitter:title"
+      content="Deragle | Track What Matters to You!"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Deragle, a platform for discovering and tracking artists, groups, games, companies, and other interests."
+    />
+    
+    <meta 
+      property="twitter:image"
+      content="https://deragle.netlify.app/assets/deragle.png"
+    />
+    
+    <!-- Splash styles -->
     <link rel="stylesheet" href="css/bootstrap/splash.css" />
-    
-    
-    <link rel="stylesheet" href="css/base/theme.css" />
+    <link rel="stylesheet" href="css/bootstrap/loader.css" />
+
+    <!-- Base styles -->
+    <link rel="stylesheet" href="css/base/theme/defaultTheme.css" />
+    <link rel="stylesheet" href="css/base/theme/blackTheme.css" />
     <link rel="stylesheet" href="css/base/variables.css" />
     <link rel="stylesheet" href="css/base/utils.css" />
     <link rel="stylesheet" href="css/base/base.css" />
+
+    <!-- App styles -->
     <link rel="stylesheet" href="css/main.css" />
     <link rel="stylesheet" href="css/layout/app.css" />
     <link rel="stylesheet" href="css/layout/footer.css" />
-    
-    
+
+    <!-- Page styles -->
     <link rel="stylesheet" href="css/pages/reviewPage.css" />
     <link rel="stylesheet" href="css/pages/pulsePage.css" />
     <link rel="stylesheet" href="css/pages/homePage.css" />
     <link rel="stylesheet" href="css/pages/searchPage.css" />
-    
-    
+
+    <!-- Overlay styles -->
     <link rel="stylesheet" href="css/overlays/searchOverlay.css" />
     <link rel="stylesheet" href="css/overlays/entityDetailsOverlay.css" />
     <link rel="stylesheet" href="css/overlays/viewAllEntitiesOverlay.css" />
     <link rel="stylesheet" href="css/overlays/entityScreenOverlay.css" />
+    <link rel="stylesheet" href="css/overlays/homePageMoreOptionsOverlay.css" />
     
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Deragle",
+        "url": "https://deragle.netlify.app/",
+        "description": "Deragle is a discovery and tracking platform that helps people explore entities they care about and keep up with available updates."
+      }
+    </script>
   </head>
+
   <body>
-    <div class="splashscreen">
-      <div class="wordmark_cont">
-        <img src="assets/t_watermark.png" alt="image not found">
+    <script>
+      (function () {
+        // setting saved theme 
+        const savedTheme = localStorage.getItem("deragle-theme");
+        console.log(savedTheme)
+        if (savedTheme) {
+          const theme = JSON.parse(savedTheme);
+          if (theme && typeof theme.className === "string"){
+            // Remove any previously applied theme classes
+            document.body.classList.remove("theme-black");
+    
+            // Apply saved theme before the UI renders
+            if (theme.className) {
+              document.body.classList.add(theme.className);
+            }
+          }
+        }
+      }) ();
+    </script>
+    <!-- Initial loading screen -->
+    <div
+      class="splashscreen"
+      role="status"
+      aria-label="Loading Deragle"
+    >
+      <!-- Centered branding -->
+      <div class="splash-brand">
+        <div class="wordmark_cont">
+          <img
+            src="assets/d_logo.png"
+            alt="Deragle"
+          />
+        </div>
+        <h1 class="wordmark" >Deragle</h1>
+
+        <p class="quotation">Track what matters to you!.</p>
       </div>
-      <p class="quotation">Track what matters.</p>
+
+      <!-- Loading section -->
+      <div class="splash-loading">
+        <div
+          class="loader-track"
+          aria-hidden="true"
+        >
+          <div class="loader-progress"></div>
+        </div>
+
+        <p class="loading-text">
+          Bringing your interests together…
+        </p>
+      </div>
+
+      <!-- Informational notice -->
+      <aside class="notice">
+        <div class="notice-icon" aria-hidden="true">
+          i
+        </div>
+
+        <div class="notice-content">
+          <p class="notice-title">
+            Taking a little longer?
+          </p>
+
+          <p class="notice-message">
+            Sometimes it takes longer. Please keep Deragle open while it loads.
+          </p>
+        </div>
+      </aside>
     </div>
+
+    
+    <!-- Loader html -->
+    <div class="loadingScreen hidden">
+      <div class="loader"></div>
+    </div>
+    
+    
+    <!-- Main application -->
     <div id="app">
       <div class="app-screens"></div>
     </div>
+
     <script type="module" src="js/main.js"></script>
   </body>
 </html>

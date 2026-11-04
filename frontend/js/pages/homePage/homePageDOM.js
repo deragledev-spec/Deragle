@@ -11,8 +11,8 @@ export function createHeader(){
   div.className = "home-header";
   div.innerHTML= `
     <h2 class="app-header__name">Deragle</h2>
-    <p class="home-header__btn toggle_btn">
-      <svg xmlns="http://www.w3.org/2000/svg" height="25px" viewBox="0 -960 960 960" width="25px" fill="black"><path d="M346-160 112-393q-8-8-12.5-17.5T95-431q0-11 4.5-21.5T112-471l221-221-121-121 51-51 393 393q8 8 12 18t4 21q0 11-4 21t-12 18L423-160q-8 8-18 12.5t-21 4.5q-11-1-20.5-5T346-160Zm38-481L175-432v-1 1h418v-1 1L384-641Zm393 497q-37 0-62.5-25T689-231q0-24 11-46.5t26-42.5l51-64 50 64q14 20 25.5 42.5T864-231q0 37-25.5 62T777-144Z"/></svg>
+    <p class="home-header__btn header__more-btn">
+      <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="black"><path d="M479.79-192Q450-192 429-213.21t-21-51Q408-294 429.21-315t51-21Q510-336 531-314.79t21 51Q552-234 530.79-213t-51 21Zm0-216Q450-408 429-429.21t-21-51Q408-510 429.21-531t51-21Q510-552 531-530.79t21 51Q552-450 530.79-429t-51 21Zm0-216Q450-624 429-645.21t-21-51Q408-726 429.21-747t51-21Q510-768 531-746.79t21 51Q552-666 530.79-645t-51 21Z"/></svg>
     </p>
   `;
   return div;

@@ -1,10 +1,23 @@
+// GETTING MORE OPTION OVERLAY DOM 
+import {
+  renderMoreOptionsOverlay
+} from "../../overlays/homeMoreOptionsOverlay/homeMoreOptionsOverlay.js";
+
 // ARTICLES REQUESTS MANAGER FUNCTION 
 import {managerArticlesRequest} from "./generalArticlesRequestManager.js";
 
 import {createExploreCard} from "./homePageDOM.js";
 
-export function setupHomeScreenListeners(screen){
+export function setupHomeScreenListeners(screen,wrapper,overlaysManager){
+  setupMoreBtn(screen,wrapper,overlaysManager);
   initInfiniteScrollListener(screen);
+}
+
+function setupMoreBtn(screen,wrapper,overlaysManager){
+  const btn = screen.querySelector(".header__more-btn");
+  btn.addEventListener("click",()=> {
+    overlaysManager.open(null,renderMoreOptionsOverlay,screen,wrapper)
+  })
 }
 
 // INFINITE SCROLL LOGIC 

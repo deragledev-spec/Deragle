@@ -1,49 +1,60 @@
 *,
 *::before,
-*::after{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  cursor: default;
+*::after {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
 }
+
+/* ================================================= /
+/ GLOBAL FONT                                       /
+/ ================================================= */
+
+@font-face {
+font-family: "Outfit";
+src: url("../../fonts/Outfit-Regular.ttf") format("truetype");
+font-weight: 400;
+font-style: normal;
+font-display: swap;
+}
+
+html,
+body {
+font-family: "Outfit", sans-serif;
+}
+
+/* ================================================= /
+/ INTERACTIVE ELEMENTS                              /
+/ ================================================= */
 
 button,
 a,
 [role="button"],
 .clickable {
-  cursor: pointer;
+cursor: pointer;
 }
 
-@font-face {
-  font-family: "Outfit";
-  src: url("../fonts/Outfit-Medium.ttf") format("truetype");
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-body {
-  font-family: "Outfit", sans-serif;
-}
-
+/* ================================================= /
+/ APP OVERLAYS                                      /
+/ ================================================= */
 
 .app-overlays {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  overflow: hidden;
-  isolation: isolate;
-  pointer-events: none;
+position: fixed;
+inset: 0;
+z-index: 9999;
+overflow: hidden;
+isolation: isolate;
+pointer-events: none;
 }
 
 .app-overlays > * {
-  pointer-events: auto;
+pointer-events: auto;
 }
 
 .app-overlays > *:not(.hidden) {
-  position: absolute;
-  inset: 0;
-  overflow-y: auto;
-  overscroll-behavior-y: contain;
-  -webkit-overflow-scrolling: touch;
+position: absolute;
+inset: 0;
+overflow-y: auto;
+overscroll-behavior-y: contain;
+-webkit-overflow-scrolling: touch;
 }

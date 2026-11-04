@@ -351,12 +351,135 @@
 
   --entity-overlay-shadow:
     0 10px 28px rgba(63,69,126,0.12);
+  --entity-overlay-bg: #e5e4fc;
+  --entity-overlay-text: var(--text-primary);
+
+  --entity-glass-bg: rgba(255, 255, 255, 0.78);
+  --entity-glass-bg-soft: rgba(255, 255, 255, 0.58);
+  --entity-glass-border: rgba(255, 255, 255, 0.75);
+  --entity-glass-shadow: 0 8px 20px rgba(70, 76, 140, 0.07);
+  --entity-glass-highlight: rgba(255, 255, 255, 0.65);
+
+  --entity-pill-bg: rgba(255, 255, 255, 0.72);
+  --entity-pill-border: rgba(111, 103, 207, 0.18);
+
+  --entity-icon-bg: rgba(255, 255, 255, 0.65);
+  --entity-icon-border: rgba(255, 255, 255, 0.75);
+
+  --entity-image-bg: rgba(215, 214, 235, 0.5);
+  --entity-image-border: rgba(255, 255, 255, 0.65);
+
+  --entity-divider: rgba(104, 100, 170, 0.14);
+
+  --entity-question-icon-bg: linear-gradient(135deg, #6571ed, #7256e6);
+  --entity-question-icon-shadow: 0 3px 8px rgba(101, 113, 237, 0.18);
+
+  --entity-hero-fade: linear-gradient(
+    180deg,
+    rgba(30, 32, 70, 0.02) 15%,
+    rgba(50, 48, 105, 0.12) 55%,
+    var(--entity-overlay-bg) 100%
+  );
+  
+  /* home screen explore card + skeleton */
+  /* Skeleton */
+  --home-skeleton-bg: #e5e7eb;
+
+  /* Header button */
+  --home-header-button-border: rgba(255,255,255,.72);
+  --home-header-button-bg: linear-gradient(
+    145deg,
+    rgba(255,255,255,.62),
+    rgba(231,228,255,.42)
+  );
+  --home-header-button-shadow: 0 6px 16px rgba(91,86,165,.10);
+
+  /* Trending section */
+  --trending-entity-expand-shadow: 0 3px 10px rgba(60,65,110,.07);
+  --trending-entity-expand-hover-shadow: 0 5px 12px rgba(60,65,110,.10);
+
+  /* Explore container */
+  --explore-container-bg: linear-gradient(
+    145deg,
+    rgba(255,255,255,.42),
+    rgba(232,229,255,.24)
+  );
+  --explore-container-border: rgba(255,255,255,.58);
+  --explore-container-shadow: 0 10px 28px rgba(70,76,140,.08);
+  --explore-container-inner-highlight: rgba(255,255,255,.62);
+  --explore-container-inner-shadow: rgba(105,100,180,.04);
+
+  /* Explore card */
+  --explore-card-bg: linear-gradient(
+    145deg,
+    rgba(255,255,255,.44),
+    rgba(235,232,255,.22)
+  );
+  --explore-card-border: rgba(255,255,255,.58);
+  --explore-card-shadow: 0 10px 26px rgba(70,76,140,.08);
+  --explore-card-highlight: rgba(255,255,255,.62);
+  --explore-card-bottom-highlight: rgba(105,100,180,.035);
+
+  --explore-card-hover-border: rgba(255,255,255,.72);
+  --explore-card-hover-shadow: 0 15px 34px rgba(70,76,140,.11);
+  --explore-card-hover-highlight: rgba(255,255,255,.72);
+  --explore-card-hover-bottom-highlight: rgba(105,100,180,.045);
+
+  /* Explore decorative overlay */
+  --explore-card-decoration: linear-gradient(
+    135deg,
+    rgba(255,255,255,.24),
+    transparent 34%,
+    transparent 68%,
+    rgba(126,112,230,.055)
+  );
+
+  /* Explore image */
+  --explore-image-bg: rgba(230,227,250,.28);
+  --explore-image-border: rgba(255,255,255,.30);
+
+  /* Explore entity badge */
+  --explore-entity-bg: linear-gradient(
+    135deg,
+    rgba(255,255,255,.34),
+    rgba(220,216,255,.20)
+  );
+  --explore-entity-border: rgba(255,255,255,.55);
+  --explore-entity-shadow: 0 6px 18px rgba(20,20,45,.13);
+  --explore-entity-highlight: rgba(255,255,255,.52);
+  --explore-entity-id-border: rgba(255,255,255,.30);
+
+  /* Explore image counter — intentionally dark */
+  --explore-counter-bg: rgba(25,24,42,.38);
+  --explore-counter-text: rgba(255,255,255,.94);
+  --explore-counter-border: rgba(255,255,255,.48);
+  --explore-counter-shadow: 0 5px 15px rgba(0,0,0,.10);
+  --explore-counter-highlight: rgba(255,255,255,.22);
+
+  /* Read more */
+  --explore-more-bg: rgba(255,255,255,.28);
+  --explore-more-border: rgba(255,255,255,.56);
+  --explore-more-text-bg: rgba(255,255,255,.42);
+  --explore-more-shadow: 0 4px 12px rgba(70,76,140,.05);
+  --explore-more-hover-shadow: 0 6px 15px rgba(70,76,140,.07);
+
+  /* Explore footer */
+  --explore-information-border: rgba(255,255,255,.34);
+
+  /* Explore source button */
+  --explore-source-bg: rgba(255,255,255,.30);
+  --explore-source-border: rgba(255,255,255,.58);
+  --explore-source-text: var(--pulse-link-text);
+  --explore-source-shadow: 0 5px 14px rgba(70,76,140,.07);
+  --explore-source-hover-bg: rgba(255,255,255,.46);
+  --explore-source-hover-border: rgba(145,130,255,.62);
+  --explore-source-hover-shadow: 0 7px 18px rgba(89,76,220,.14);
 
 
   /* ==========================================================
      PULSE CARD
   ========================================================== */
-
+  --pulse-header-icon-glow: 0 2px 5px rgba(116, 91, 220, 0.16);
   --pulse-card-bg:
     linear-gradient(
       180deg,
@@ -495,7 +618,49 @@
   /* ==========================================================
      PULSE — REFINED GLASS UI
   ========================================================== */
+  --pulse-pills-bg: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.32),
+    rgba(232, 229, 255, 0.20)
+  );
+  --pulse-pills-border: rgba(255, 255, 255, 0.48);
+  --pulse-pills-shadow: 0 6px 18px rgba(86, 82, 155, 0.06);
 
+  --pulse-pill-bg: rgba(255, 255, 255, 0.28);
+  --pulse-pill-border: rgba(255, 255, 255, 0.42);
+  --pulse-pill-hover-border: rgba(255, 255, 255, 0.62);
+  --pulse-pill-shadow: 0 3px 9px rgba(70, 76, 140, 0.06);
+
+  --pulse-more-bg: rgba(255, 255, 255, 0.48);
+  --pulse-more-border: rgba(255, 255, 255, 0.62);
+  --pulse-more-text: var(--text-dark);
+
+  /* Card reflection and hover */
+  --pulse-card-reflection: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.20),
+    transparent 34%,
+    transparent 68%,
+    rgba(126, 112, 230, 0.055)
+  );
+
+  --pulse-card-hover-border: rgba(255, 255, 255, 0.72);
+  --pulse-card-inner-highlight: rgba(255, 255, 255, 0.42);
+  --pulse-card-hover-highlight: rgba(255, 255, 255, 0.48);
+
+  /* Entity badge */
+  --pulse-entity-shadow: 0 5px 18px rgba(0, 0, 0, 0.14);
+  --pulse-entity-highlight: rgba(255, 255, 255, 0.20);
+  --pulse-entity-id-border: rgba(255, 255, 255, 0.24);
+
+  /* Image counter */
+  --pulse-counter-bg: rgba(12, 13, 25, 0.44);
+  --pulse-counter-highlight: rgba(255, 255, 255, 0.12);
+
+  /* Source button */
+  --pulse-source-hover-border: rgba(118, 87, 232, 0.55);
+  --pulse-source-hover-text: #ffffff;
+  --pulse-source-hover-shadow: 0 7px 18px rgba(89, 76, 220, 0.20);
   --pulse-glass-bg:
     rgba(255,255,255,0.72);
 
@@ -640,7 +805,30 @@
   /* ================================================= */
   /* SEARCH CATEGORY HEADER                            */
   /* ================================================= */
-  
+  /* Search bar */ 
+  --search-bar-bg: linear-gradient( 135deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.38) );
+  --search-bar-border: rgba(255, 255, 255, 0.82); 
+  --search-bar-focus-border: rgba(255, 255, 255, 0.95); 
+  --search-bar-focus-bg: linear-gradient( 135deg, rgba(255, 255, 255, 0.70), rgba(255, 255, 255, 0.46) );
+  --search-bar-shadow: 0 8px 22px rgba(70, 76, 140, 0.08); 
+  --search-bar-focus-shadow: 0 9px 24px rgba(70, 76, 140, 0.10); 
+  --search-bar-focus-ring: 0 0 0 3px rgba(126, 112, 230, 0.07);
+  /* Cancel button */ 
+  --search-cancel-bg: rgba(255, 255, 255, 0.42); 
+  --search-cancel-hover-bg: rgba(255, 255, 255, 0.62); 
+  --search-cancel-border: rgba(255, 255, 255, 0.55); 
+  --search-cancel-hover-border: rgba(255, 255, 255, 0.76);
+  /* Category separator */ 
+  --search-category-line: linear-gradient( 90deg, var(--border-muted), rgba(126, 112, 230, 0.14), transparent );
+  /* Entity pills */ 
+  --search-pill-bg: rgba(255, 255, 255, 0.38); 
+  --search-pill-bg-hover: rgba(255, 255, 255, 0.58);
+  --search-pill-border: rgba(255, 255, 255, 0.62); 
+  --search-pill-border-hover: rgba(126, 112, 230, 0.38);
+  --search-pill-shadow: 0 3px 9px rgba(70, 76, 140, 0.06); 
+  --search-pill-inner-highlight: transparent;
+  --search-pill-image-border: rgba(255, 255, 255, 0.65); 
+  --search-pill-image-bg: rgba(255, 255, 255, 0.35);
   --search-category-header-bg:
     linear-gradient(
       135deg,
@@ -660,683 +848,71 @@
       rgba(126, 112, 230, 0.08),
       transparent
     );
-    
+  /* search overlay vars */
+  --search-overlay-bg: linear-gradient(180deg, #e9e8ff 0%, #dfddfc 48%, #e7e6ff 100%);
   
-    
-}
-
-
-/* ============================================================
-   ORIGINAL BLACK THEME
-============================================================ */
-
-body.theme-black{
-
-  /* ==========================================================
-     BACKGROUND
-  ========================================================== */
-
-  --bg-dark:
-    hsl(0 0% 4%);
-
-  --bg:
-    hsl(0 0% 7%);
-
-  --bg-light:
-    hsl(0 0% 11%);
-
-
-  /* ==========================================================
-     ICON
-  ========================================================== */
-
-  --icon-1:
-    hsl(0 0% 90%);
-
-
-  /* ==========================================================
-     BLACK SHADES
-  ========================================================== */
-
-  --black-1:
-    hsl(0 0% 3%);
-
-  --black-2:
-    hsl(0 0% 5%);
-
-  --black-3:
-    hsl(0 0% 7%);
-
-  --black-4:
-    hsl(0 0% 10%);
-
-  --black-5:
-    hsl(0 0% 13%);
-
-  --black-6:
-    hsl(0 0% 16%);
-
-  --black-7:
-    hsl(0 0% 20%);
-
-  --black-8:
-    hsl(0 0% 24%);
-
-
-  /* ==========================================================
-     SHADOWS
-  ========================================================== */
-
-  --shadow-sm:
-    0 1px 2px hsla(0 0% 0% / 0.3);
-
-  --shadow-md:
-    0 4px 10px hsla(0 0% 0% / 0.4);
-
-  --shadow-lg:
-    0 8px 24px hsla(0 0% 0% / 0.5);
-
-
-  /* ==========================================================
-     TYPOGRAPHY — BLACK
-  ========================================================== */
-
-  --text-primary:
-    hsl(238 28% 91%);
-
-  --text-secondary:
-    hsl(238 18% 72%);
-
-  --text-muted:
-    hsl(238 14% 58%);
-
-  --text-heading:
-    var(--text-primary);
-
-  --text-body:
-    var(--text-secondary);
-
-  --text-subtle:
-    var(--text-muted);
-
-
-  /* ==========================================================
-     BRAND
-  ========================================================== */
-
-  --brand-text:
-    hsl(244 72% 74%);
-
-  --brand-text-soft:
-    hsl(244 58% 66%);
-
-
-  /* ==========================================================
-     ORIGINAL TEXT
-  ========================================================== */
-
-  --text-dark:
-    hsl(238 28% 94%);
-
-  --text:
-    hsl(238 20% 88%);
-
-  --text-muted:
-    hsl(238 14% 65%);
-
-  --text-on-primary:
-    hsl(0 0% 100%);
-
-
-  /* ==========================================================
-     HOME HEADER — BLACK
-  ========================================================== */
-
-  --home-header-text:
-    hsl(238 24% 90%);
-
-  --home-header-brand:
-    hsl(244 72% 74%);
-
-  --home-header-icon:
-    hsl(244 72% 74%);
-
-  --home-header-bg:
-    linear-gradient(
-      135deg,
-      rgba(35,35,52,.62),
-      rgba(31,28,52,.46)
-    );
-
-  --home-header-border:
-    rgba(185,180,255,.16);
-
-  --home-header-shadow:
-    0 8px 26px rgba(0,0,0,.24);
-
-  --home-header-inner-highlight:
-    rgba(255,255,255,.07);
-
-  --home-header-button-bg:
-    rgba(42,42,62,.58);
-
-  --home-header-button-border:
-    rgba(185,180,255,.18);
-
-  --home-header-button-shadow:
-    0 6px 16px rgba(0,0,0,.24);
-
-
-  /* ==========================================================
-     HIGHLIGHTS
-  ========================================================== */
-
-  --highlight:
-    hsl(200 100% 100%);
-
-  --highlight-pills:
-    hsl(0 0% 30%);
-
-  --highlight-card:
-    hsl(0 0% 14%);
-
-
-  /* ==========================================================
-     PRIMARY / BORDERS
-  ========================================================== */
-
-  --glow-primary:
-    hsla(245,70%,65%,0.20);
-
-  --border:
-    hsl(0 0% 20%);
-
-  --border-muted:
-    hsl(0 0% 30%);
-
-  --border-pinkish:
-    hsl(250 8% 22%);
-
-  --border-light-muted:
-    hsl(0 0% 12%);
-
-  --primary:
-    hsl(238 80% 66%);
-
-  --primary-light:
-    hsl(240 85% 75%);
-
-  --primary-dark:
-    hsl(235 70% 52%);
-
-
-  /* ==========================================================
-     BACKGROUNDS
-  ========================================================== */
-
-  --background:
-    rgba(20,20,20,.85);
-
-  --background-glass:
-    hsla(0,0%,12%,.55);
-
-
-  --gradient-main:
-    radial-gradient(
-      circle at top center,
-      hsl(0 0% 14%) 0%,
-      hsl(0 0% 8%) 30%,
-      hsl(0 0% 5%) 100%
-    );
-
-  --gradient-card:
-    linear-gradient(
-      180deg,
-      hsla(0,0%,14%,0.95),
-      hsla(0,0%,10%,0.75)
-    );
-
-  --gradient-border:
-    linear-gradient(
-      135deg,
-      hsla(0,0%,28%,0.6),
-      hsla(0,0%,18%,0.4)
-    );
-
-  --gradient-btn:
-    linear-gradient(
-      135deg,
-      hsl(228 70% 55%),
-      hsl(260 60% 60%)
-    );
-
-
-  /* ==========================================================
-     BLACK GRADIENTS
-  ========================================================== */
-
-  --gradient-cardDark:
-    linear-gradient(
-      180deg,
-      hsl(0 0% 14%),
-      hsl(0 0% 10%)
-    );
-
-  --gradient-bgDark:
-    radial-gradient(
-      circle at top,
-      hsl(0 0% 14%) 0%,
-      hsl(0 0% 8%) 35%,
-      hsl(0 0% 4%) 100%
-    );
-
-  --gradient-borderDark:
-    linear-gradient(
-      135deg,
-      hsl(0 0% 25%),
-      hsl(0 0% 15%)
-    );
-
-
-  /* ==========================================================
-     TRENDING ENTITIES — BLACK
-  ========================================================== */
-
-  --trending-entities-bg:
-    linear-gradient(
-      145deg,
-      rgba(27,29,43,0.78),
-      rgba(17,19,30,0.68)
-    );
-
-  --trending-entities-border:
-    rgba(255,255,255,0.10);
-
-  --trending-entities-shadow:
-    0 18px 42px rgba(0,0,0,0.38);
-
-  --trending-entities-inner-highlight:
-    rgba(255,255,255,0.06);
-
-  /*
-   * Dedicated lavender-tinted heading.
-   */
-  --trending-entities-heading:
-    hsl(238 30% 91%);
-
-  --trending-entities-heading-muted:
-    hsl(238 18% 68%);
-
-
-  /* ---------- Entity Card ---------- */
-
-  --trending-entity-bg:
-    linear-gradient(
-      145deg,
-      rgba(34,36,52,0.86),
-      rgba(21,23,36,0.76)
-    );
-
-  --trending-entity-border:
-    rgba(255,255,255,0.10);
-
-  --trending-entity-border-hover:
-    rgba(130,120,255,0.42);
-
-  --trending-entity-shadow:
-    0 10px 26px rgba(0,0,0,0.30);
-
-  --trending-entity-shadow-hover:
-    0 16px 34px rgba(0,0,0,0.46);
-
-  /*
-   * Added because homepage CSS uses
-   * --trending-entity-image-border.
-   */
-  --trending-entity-image-border:
-    rgba(255,255,255,0.14);
-
-  --trending-entity-image-ring:
-    rgba(255,255,255,0.14);
-
-  --trending-entity-image-shadow:
-    0 6px 16px rgba(0,0,0,0.38);
-
-  --trending-entity-name:
-    var(--text);
-
-  --trending-entity-type-bg:
-    rgba(110,94,235,0.14);
-
-  --trending-entity-type-border:
-    rgba(130,110,240,0.25);
-
-  --trending-entity-type-text:
-    #b8adff;
-
-  --trending-entity-accent:
-    #a99cff;
-
-  --trending-entity-meta:
-    var(--text-muted);
-
-  --trending-entity-button-bg:
-    rgba(30,32,47,0.72);
-
-  --trending-entity-button-border:
-    rgba(130,110,240,0.25);
-
-  --trending-entity-button-icon:
-    #b8adff;
-
-
-  /* ==========================================================
-     ORIGINAL BLACK CARD SYSTEM
-  ========================================================== */
-
-  --card-background:
-    linear-gradient(
-      135deg,
-      hsla(0,0%,16%,0.82),
-      hsla(238,30%,11%,0.72)
-    );
-
-  --card-background-hover:
-    linear-gradient(
-      135deg,
-      hsla(0,0%,19%,0.9),
-      hsla(238,35%,14%,0.78)
-    );
-
-  --card-border:
-    hsla(240,25%,55%,0.28);
-
-  --card-border-hover:
-    hsla(238,70%,66%,0.45);
-
-  --card-shadow:
-    0 8px 24px hsla(0,0%,0%,0.28);
-
-  --card-shadow-hover:
-    0 12px 30px hsla(0,0%,0%,0.42);
-
-  --card-inner-highlight:
-    hsla(0,0%,100%,0.06);
-
-
-  /* ==========================================================
-     ENTITY DETAILS OVERLAY — BLACK
-  ========================================================== */
-
-  --entity-overlay-page:
-    #10111a;
-
-  --entity-overlay-page-soft:
-    #171827;
-
-  --entity-overlay-card:
-    rgba(27,29,43,0.78);
-
-  --entity-overlay-card-solid:
-    #181a27;
-
-  --entity-overlay-text:
-    #e7e6f5;
-
-  --entity-overlay-muted:
-    #a5a7ba;
-
-  --entity-overlay-accent:
-    #8b82ff;
-
-  --entity-overlay-accent-2:
-    #a27cff;
-
-  --entity-overlay-border:
-    rgba(150,155,205,0.22);
-
-  --entity-overlay-shadow:
-    0 12px 32px rgba(0,0,0,0.38);
-
-
-  /* ==========================================================
-     PULSE CARD — BLACK
-  ========================================================== */
-
-  --pulse-card-bg:
-    linear-gradient(
-      180deg,
-      rgba(23,24,32,0.98) 0%,
-      rgba(12,14,22,0.98) 100%
-    );
-
-  --pulse-card-border:
-    rgba(150,155,205,0.22);
-
-  --pulse-card-shadow:
-    0 12px 34px rgba(0,0,0,0.40);
-
-  --pulse-card-shadow-hover:
-    0 18px 42px rgba(0,0,0,0.58);
-
-  --pulse-image-bg:
-    #08090f;
-
-  --pulse-image-overlay:
-    linear-gradient(
-      to bottom,
-      rgba(0,0,0,0.04) 35%,
-      rgba(0,0,0,0.74) 100%
-    );
-
-  --pulse-badge-bg:
-    rgba(0,0,0,0.68);
-
-  --pulse-badge-border:
-    rgba(255,255,255,0.18);
-
-  --pulse-badge-text:
-    #ffffff;
-
-  --pulse-counter-bg:
-    rgba(0,0,0,0.68);
-
-  --pulse-counter-border:
-    rgba(255,255,255,0.16);
-
-  --pulse-counter-text:
-    #ffffff;
-
-  --pulse-image-meta-bg:
-    rgba(0,0,0,0.68);
-
-  --pulse-image-meta-border:
-    rgba(255,255,255,0.16);
-
-  --pulse-image-meta-text:
-    #ffffff;
-
-  --pulse-trending-bg:
-    linear-gradient(
-      135deg,
-      #7045e8,
-      #4169e8
-    );
-
-  --pulse-trending-border:
-    rgba(255,255,255,0.20);
-
-  --pulse-title:
-    var(--text);
-
-  --pulse-description:
-    var(--text-muted);
-
-  --pulse-meta-text:
-    var(--text-muted);
-
-  --pulse-info-value:
-    var(--text);
-
-  --pulse-info-label:
-    var(--text-muted);
-
-  --pulse-divider:
-    rgba(255,255,255,0.12);
-
-  --pulse-more-bg:
-    rgba(116,92,235,0.12);
-
-  --pulse-more-border:
-    rgba(130,110,240,0.38);
-
-  --pulse-more-text:
-    #ad9cff;
-
-  --pulse-more-hover:
-    linear-gradient(
-      135deg,
-      rgba(89,76,220,0.22),
-      rgba(118,87,232,0.18)
-    );
-
-  --pulse-button-bg:
-    rgba(110,94,235,0.12);
-
-  --pulse-button-border:
-    rgba(130,110,240,0.32);
-
-  --pulse-button-text:
-    #b8adff;
-
-  --pulse-button-hover:
-    linear-gradient(
-      135deg,
-      #5964e8,
-      #7657e8
-    );
-
-  --pulse-button-hover-border:
-    rgba(140,125,255,0.72);
-
-  --pulse-tag-bg:
-    rgba(110,94,235,0.12);
-
-  --pulse-tag-border:
-    rgba(130,110,240,0.25);
-
-  --pulse-tag-text:
-    var(--text);
-
-  --pulse-tag-primary-bg:
-    rgba(226,83,181,0.14);
-
-  --pulse-tag-primary-border:
-    rgba(226,83,181,0.48);
-
-  --pulse-tag-primary-text:
-    #f08ad0;
-
-
-  /* ==========================================================
-     PULSE — REFINED GLASS UI — BLACK
-  ========================================================== */
-
-  --pulse-glass-bg:
-    rgba(20,22,34,0.74);
-
-  --pulse-glass-border:
-    rgba(255,255,255,0.10);
-
-  --pulse-glass-shadow:
-    0 20px 50px rgba(0,0,0,0.42);
-
-  --pulse-entity-bg:
-    rgba(5,7,14,0.68);
-
-  --pulse-entity-border:
-    rgba(255,255,255,0.18);
-
-  --pulse-entity-text:
-    rgba(255,255,255,0.92);
-
-  --pulse-footer-text:
-    rgba(185,188,205,0.72);
-
-  --pulse-footer-value:
-    rgba(198,201,218,0.82);
-
-  --pulse-footer-label:
-    rgba(160,164,185,0.54);
-
-  --pulse-footer-icon:
-    rgba(178,182,204,0.70);
-
-  --pulse-footer-divider:
-    rgba(255,255,255,0.10);
-
-  --pulse-link-bg:
-    rgba(110,94,235,0.10);
-
-  --pulse-link-border:
-    rgba(130,110,240,0.24);
-
-  --pulse-link-text:
-    rgba(184,173,255,0.82);
-
-  --pulse-link-hover-bg:
-    linear-gradient(
-      135deg,
-      rgba(89,76,220,0.88),
-      rgba(118,87,232,0.92)
-    );
-
-
-  /* ==========================================================
-     VIEW ALL ENTITIES OVERLAY — BLACK
-     (Used by trendingEntitiesViewAll component)
-  ========================================================== */
-
-  --heading:
-    hsl(238 30% 91%);
-
-  --page:
-    radial-gradient(
-      circle at top,
-      hsl(0 0% 14%) 0%,
-      hsl(0 0% 8%) 32%,
-      hsl(0 0% 4%) 100%
-    );
-
-  --header:
-    linear-gradient(
-      135deg,
-      rgba(35,35,52,.62),
-      rgba(31,28,52,.46)
-    );
-
-  --header-border:
-    rgba(185,180,255,.16);
-
-  --button-bg:
-    rgba(42,42,62,.58);
-
-  --button-border:
-    rgba(185,180,255,.18);
-
-  --card:
-    linear-gradient(
-      145deg,
-      rgba(34,36,52,.86),
-      rgba(21,23,36,.76)
-    );
-
-  --image-border:
-    rgba(255,255,255,.14);
-
-  --tap-bg:
-    rgba(30,32,47,.72);
-
-  --tap-border:
-    rgba(130,110,240,.25);
+  /* Search Bar */
+  --overlay-search-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.68), rgba(255, 255, 255, 0.40));
+  --overlay-search-border: rgba(255, 255, 255, 0.76);
+  --overlay-search-focus-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.76), rgba(255, 255, 255, 0.48));
+  --overlay-search-focus-border: rgba(255, 255, 255, 0.90);
+  --overlay-search-shadow: 0 6px 16px rgba(70, 76, 140, 0.07);
+  --overlay-search-focus-shadow: 0 7px 18px rgba(70, 76, 140, 0.09);
+  --overlay-search-focus-ring: 0 0 0 3px rgba(126, 112, 230, 0.06);
+  
+  /* Cancel Button */
+  --overlay-cancel-bg: rgba(255, 255, 255, 0.30);
+  --overlay-cancel-hover-bg: rgba(255, 255, 255, 0.52);
+  --overlay-cancel-border: rgba(255, 255, 255, 0.48);
+  --overlay-cancel-hover-border: rgba(255, 255, 255, 0.68);
+  
+  /* Suggested Items */
+  --suggested-item-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.34));
+  --suggested-item-hover-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.74), rgba(255, 255, 255, 0.44));
+  --suggested-item-border: rgba(255, 255, 255, 0.66);
+  --suggested-item-hover-border: rgba(255, 255, 255, 0.80);
+  --suggested-item-shadow: 0 5px 14px rgba(70, 76, 140, 0.06);
+  --suggested-item-hover-shadow: 0 7px 17px rgba(70, 76, 140, 0.09);
+  /* footer theme */
+  --footer-bg-start: rgba(248, 247, 255, 0.72);
+  --footer-bg-end: rgba(224, 221, 250, 0.62);
+
+  --footer-border: rgba(255, 255, 255, 0.62);
+  --footer-highlight: rgba(255, 255, 255, 0.58);
+
+  --footer-btn-bg-start: rgba(255, 255, 255, 0.30);
+  --footer-btn-bg-end: rgba(232, 229, 255, 0.18);
+
+  --footer-btn-hover-start: rgba(255, 255, 255, 0.46);
+  --footer-btn-hover-end: rgba(232, 229, 255, 0.30);
+
+  --footer-btn-border: rgba(255, 255, 255, 0.38);
+  --footer-btn-hover-border: rgba(255, 255, 255, 0.58);
+
+  --footer-shadow: 0 -10px 24px rgba(45, 43, 82, 0.16),
+                   0 -3px 10px rgba(55, 52, 105, 0.10);
+
+  --footer-shadow-mobile: 0 -9px 22px rgba(45, 43, 82, 0.15),
+                          0 -3px 9px rgba(55, 52, 105, 0.09);
+
+  --footer-highlight-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
+
+  --footer-btn-shadow: 0 4px 12px rgba(70, 76, 140, 0.06),
+                       inset 0 1px 0 rgba(255, 255, 255, 0.42);
+
+  --footer-btn-hover-shadow: 0 5px 14px rgba(70, 76, 140, 0.10),
+                             inset 0 1px 0 rgba(255, 255, 255, 0.52);
+
+  --footer-active-shadow: 0 5px 15px rgba(92, 82, 200, 0.18),
+                          inset 0 1px 0 rgba(255, 255, 255, 0.22);
+
+  --footer-active-hover-shadow: 0 6px 17px rgba(92, 82, 200, 0.22),
+                                inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  /* About Page — Hero Glow */
+  --about-hero-glow:
+  radial-gradient(
+  circle,
+  rgba(130, 112, 255, 0.18),
+  transparent 70%
+  ); 
 }
