@@ -1,6 +1,6 @@
 export function createEntityDetailsScreen(){
   const screen =  document.createElement("div");
-  screen.classList.add("entity-details-screen");
+  screen.classList.add("entity-details-overlay");
   return screen;
 }
 

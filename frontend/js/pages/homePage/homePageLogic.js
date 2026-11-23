@@ -5,7 +5,7 @@ import {managerArticlesRequest} from "./generalArticlesRequestManager.js";
 import {resetAllCursors} from "./generalCursors.js";
 
 // getting stored entities
-import {getStoredEntities} from "../../entities.js";
+import {getInitialStoredEntities} from "../../entities.js";
 
 import {
   getTrendingArticles
@@ -34,6 +34,9 @@ import {
 import {
   // GETTING HOME SCREEN 
   createHomeScreen,
+
+  //IDEA BAR 
+  createDeragleIdeaBar,
   
   // HEADER
   createHeader,
@@ -69,6 +72,8 @@ export async function setupHomePageScreen(){
   // LAYOUT WRAPPER
   const wrapper = document.createElement("div");
   wrapper.classList.add("home_screen_layout--wrapper")
+
+  const ideaBar = createDeragleIdeaBar();
   
   // getting layout parts
   const header  = createHeader();
@@ -102,6 +107,7 @@ export async function setupHomePageScreen(){
   // appending layouts 
   wrapper.append(
     header,
+    ideaBar,
     trendingEntitiesCont,
     trendingCardsCont,
     dotsContainer,
@@ -121,7 +127,7 @@ export async function setupHomePageScreen(){
 
 
 function getSortedEntities() {
-  const entities = getStoredEntities();
+  const entities = getInitialStoredEntities();
 
   return entities.sort(
     (a, b) => b.initial_trend_score - a.initial_trend_score
@@ -152,7 +158,7 @@ function renderTrendingEntities(entities,overlaysManager,screen,wrapper){
   
   if (viewAllBtn){
     viewAllBtn.addEventListener("click",() => {
-      overlaysManager.open(entities,renderViewAllEntitiesOverlay,screen,wrapper)
+      overlaysManager.open(null,renderViewAllEntitiesOverlay,screen,wrapper)
     })
   }
   

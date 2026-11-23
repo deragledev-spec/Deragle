@@ -7,6 +7,7 @@ position: fixed;
 inset: 0;
 
 width: 100%;
+max-width: 720px;
 min-height: 100vh;
 
 box-sizing: border-box;
@@ -16,9 +17,30 @@ overflow-y: auto;
 
 color: var(--text-primary);
 
-background: var(--search-overlay-bg);
 
 z-index: var(--z-overlay2);
+}
+
+/* Remaining work: 
+  adding varibles for this colors 
+  add this design to the other overlays */
+
+.search__overlay_screen::-webkit-scrollbar {
+  width: 0.5rem;
+}
+
+.search__overlay_screen::-webkit-scrollbar-track {
+  background: var(--suggested-item-bg);
+  border-radius: 999px;
+}
+
+.search__overlay_screen::-webkit-scrollbar-thumb {
+  background: var(--home-header-brand);
+  border-radius: 999px;
+}
+
+.search__overlay_screen::-webkit-scrollbar-thumb:hover {
+  background: #8f7dff;
 }
 
 /* ================================================= /

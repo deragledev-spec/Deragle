@@ -6,12 +6,18 @@
 
 .options-overlay {
   width: 100%;
-  max-width: 680px;
+  max-width: 720px;
   min-height: 100vh;
   
   margin: 0 auto;
   padding: 20px 17px 30px;
   padding-bottom: 10rem;
+
+  scrollbar-width: none;
+}
+
+.options-overlay::-webkit-scrollbar {
+  display: none;
 }
 
 /* =====================================================

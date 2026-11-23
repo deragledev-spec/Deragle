@@ -1,7 +1,7 @@
 export async function postServer(payload){
   try{
     console.log("payload : ",payload);
-    const response = await fetch("https://deragle.onrender.com/review",{
+    const response = await fetch("http://localhost:8000/review",{
       method: "POST",
       headers:{
         'Content-Type':"application/json"

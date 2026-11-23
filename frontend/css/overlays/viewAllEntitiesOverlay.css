@@ -15,10 +15,12 @@
   min-height: 100vh;
   margin: auto;
   padding: 0 1rem 3rem;
-
-  background: var(--view-all-bg);
+  scrollbar-width: none;
 }
 
+.trendingEntitiesViewAll::-webkit-scrollbar{
+  display: none;
+}
 
 /* =========================================================
    CONTAINER HEADER

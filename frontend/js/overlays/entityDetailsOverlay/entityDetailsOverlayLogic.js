@@ -78,11 +78,6 @@ export function setupEntityDetailsScreen(entity){
     contentCont.appendChild(exploreTab)
   }
   
-  const keyInsights = DOM.createEntityOverlayKeyInsights(data);
-  if (keyInsights){
-    contentCont.appendChild(keyInsights)
-  }
-  
   const aroundTheWeb = DOM.createEntityOverlayAroundTheWeb(data);
   if (aroundTheWeb){
     contentCont.appendChild(aroundTheWeb)

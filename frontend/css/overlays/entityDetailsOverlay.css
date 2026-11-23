@@ -7,19 +7,26 @@
 .entity-details-overlay {
   position: relative;
 
-  width: min(100%, 480px);
+  width: 100%;
+  max-width: 720px;
   min-height: 100vh;
+  height: 100vh;
   margin: 0 auto;
 
-  background: var(--entity-overlay-bg);
   color: var(--entity-overlay-text);
 
   overflow-x: hidden;
   overflow-y: auto;
 
   z-index: var(--z-overlay1);
+
+  /* scroll bar */
+  scrollbar-width: none;
 }
 
+.entity-details-overlay::-webkit-scrollbar {
+  display: none;
+}
 
 /* =========================================================
    GLOBAL BOX SIZING
@@ -186,7 +193,7 @@
 
   margin-top: 1rem;
 
-  border-radius: 1.35rem 1.35rem 0 0;
+  border-radius: 1.35rem;
 }
 
 
@@ -203,6 +210,8 @@
   pointer-events: none;
 
   background: var(--entity-hero-fade);
+
+  border-radius: 0 0 1.35rem 1.35rem;
 }
 
 

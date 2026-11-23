@@ -11,6 +11,7 @@ import {createExploreCard} from "./homePageDOM.js";
 export function setupHomeScreenListeners(screen,wrapper,overlaysManager){
   setupMoreBtn(screen,wrapper,overlaysManager);
   initInfiniteScrollListener(screen);
+  setupIdeaBarListener(screen);
 }
 
 function setupMoreBtn(screen,wrapper,overlaysManager){
@@ -188,4 +189,14 @@ function openArticle(card,article){
     );
 
   }
+}
+
+
+// IDEA BAR REMOVING LISTENER VIA (X) BUTTON
+function setupIdeaBarListener(screen){
+  const button = screen.querySelector('.ideaBar-backBtn');
+
+  button.addEventListener("click",()=> {
+    screen.querySelector(".deragleIdeaBarSection").remove();
+  })
 }

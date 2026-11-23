@@ -1,5 +1,8 @@
 // initilizing entities
-import {initEntities} from "../entities.js";
+import {
+  initInitialEntities,
+  initEntities
+} from "../entities.js";
 
 // getting app footer
 import {renderAppFooter} from "../globalLogic.js/layout.js";
@@ -31,9 +34,9 @@ export async function initRouter(app){
     console.log("Router check - Screen manager not found || screenManager : ",screenManager);
   }
   
-  // initilizing entities for this session
+  // initilizing initial entities for this session
   try{
-    await initEntities();
+    await initInitialEntities();
   } catch(err){
     console.log(`Error occured while initilizing entities || Error : ${err}`);
   }
@@ -70,4 +73,12 @@ export async function initRouter(app){
   } catch(err){
     console.log(`Error occured while rendering app : Error - ${err}`);
   }
+
+  // NOW GETTING ALL THE ENTITIES AND STORING THEM IN THE LOCALLY FOR THIS SESSION
+  try{
+    await initEntities();
+  } catch(err){
+    console.log(`Error occured while initilizing entities || Error : ${err}`);
+  }
+
 }

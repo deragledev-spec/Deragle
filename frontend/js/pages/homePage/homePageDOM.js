@@ -11,12 +11,70 @@ export function createHeader(){
   div.className = "home-header";
   div.innerHTML= `
     <h2 class="app-header__name">Deragle</h2>
-    <p class="home-header__btn header__more-btn">
+    <div class="home-header__btn header__more-btn">
       <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="black"><path d="M479.79-192Q450-192 429-213.21t-21-51Q408-294 429.21-315t51-21Q510-336 531-314.79t21 51Q552-234 530.79-213t-51 21Zm0-216Q450-408 429-429.21t-21-51Q408-510 429.21-531t51-21Q510-552 531-530.79t21 51Q552-450 530.79-429t-51 21Zm0-216Q450-624 429-645.21t-21-51Q408-726 429.21-747t51-21Q510-768 531-746.79t21 51Q552-666 530.79-645t-51 21Z"/></svg>
-    </p>
+    </div>
   `;
   return div;
 }
+
+
+export function createDeragleIdeaBar(){
+  const section = document.createElement("section");
+  section.classList.add("deragleIdeaBarSection");
+
+  const content = document.createElement("div");
+  content.className = "deragleIdeaBar";
+
+  content.innerHTML = `
+    <div class="ideaBar-backBar">
+      <div class="ideaBar-backBtn">
+        <svg xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 20 20"
+          height="20px"
+          width="20px"
+          fill="#e3e3e3">
+          <path d="M6.06,15L5,13.94L8.94,10L5,6.06L6.06,5L10,8.94L13.94,5L15,6.06L11.06,10L15,13.94L13.94,15L10,11.06L6.06,15Z"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="ideaBar-eyebrow">
+      DISCOVER · EXPLORE · FOLLOW · TRACK
+    </div>
+
+    <h2 class="ideaBar-title">
+      Everything you care about, in one place.
+    </h2>
+
+    <div class="ideaBar-description">
+
+      <p>
+        Deragle is a discovery and tracking platform that helps you
+        keep up with the things you're interested in.
+      </p>
+
+      <p>
+        Explore artists, music groups, games, companies, personalities
+        and more. Discover entities you're interested in, open their
+        profiles to learn more, and follow the ones that matter to you.
+      </p>
+
+      <p>
+        Once you follow an entity, you can keep track of its available
+        updates in one place instead of searching across multiple
+        websites. Can't find something you're looking for?
+        You can also request an entity to be added to Deragle.
+      </p>
+
+    </div>
+  `;
+
+  section.appendChild(content);
+
+  return section;
+}
+
 
 export function createTrendingEntitiesList(){
   const container = document.createElement("div");

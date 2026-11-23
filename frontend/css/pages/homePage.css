@@ -201,39 +201,6 @@
 /* ============================= */
 
 .home-header .home-header__btn{
-  width:2.9rem;
-  height:2.9rem;
-
-  display:flex;
-  align-items:center;
-  justify-content:center;
-
-  flex-shrink:0;
-
-  padding:0;
-
-  border:1px solid var(--home-header-button-border);
-  border-radius:50%;
-
-  background: var(--home-header-button-bg);
-
-  color:var(--brand-text);
-
-  box-shadow: var(--home-header-button-shadow);
-
-  cursor:pointer;
-
-  -webkit-tap-highlight-color:transparent;
-
-  transition:
-    transform .18s ease,
-    border-color .18s ease,
-    background .18s ease,
-    box-shadow .18s ease;
-}
-
-
-.home-header .home-header__btn{
   width:2.75rem;
   height:2.75rem;
 
@@ -275,9 +242,6 @@
   height:1.1rem;
 
   flex-shrink:0;
-}
-
-.home-header .home-header__btn svg path{
   fill:currentColor;
 }
 
@@ -406,7 +370,7 @@
   letter-spacing: -0.015em;
 }
 
-.trendEnt__expand_btn{
+.trendEnt__expand_btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -429,7 +393,7 @@
 
   white-space: nowrap;
 
-  box-shadow: var(--trending-entity-expand-shadow)
+  box-shadow: var(--trending-entity-expand-shadow);
 
   cursor: pointer;
 
@@ -448,7 +412,7 @@
 
   background: var(--trending-entity-bg);
 
-  box-shadow: var(--trending-entity-expand-hover-shadow)
+  box-shadow: var(--trending-entity-expand-hover-shadow);
 
   transform: translateY(-1px);
 }
@@ -656,6 +620,175 @@
   transform: scale(0.975);
 }
 
+
+/* ================================================================
+   DERAGLE IDEA BAR — INFORMATION NOTE
+================================================================ */
+
+.deragleIdeaBarSection {
+  width: 100%;
+  margin-top: 1rem;
+  padding-inline: 1rem;
+}
+
+.deragleIdeaBar {
+  position: relative;
+
+  width: min(100%, 850px);
+  margin-inline: auto;
+
+  padding: 1.5rem 4rem 1.5rem 1.5rem;
+
+  border: 1px solid var(--card-border);
+  border-left: 3px solid var(--brand-text);
+  border-radius: 0.75rem;
+
+  background: var(--background-glass);
+
+  box-shadow: none;
+
+  text-align: left;
+}
+
+/* Close button positioning */
+
+.ideaBar-backBar {
+  position: absolute;
+  top: 0.85rem;
+  right: 0.85rem;
+
+  display: flex;
+  justify-content: flex-end;
+
+  padding: 0;
+}
+
+.ideaBar-backBtn {
+  width: 2.25rem;
+  height: 2.25rem;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0;
+
+  border: 1px solid var(--home-header-button-border);
+  border-radius: 50%;
+
+  background: var(--home-header-button-bg);
+  color: var(--home-header-icon);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow:
+    var(--home-header-button-shadow),
+    inset 0 1px 0 var(--home-header-inner-highlight);
+
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+
+  transition:
+    transform .16s ease,
+    background .16s ease,
+    border-color .16s ease,
+    box-shadow .16s ease;
+}
+
+.ideaBar-backBtn:hover {
+  transform: scale(1.05);
+}
+
+.ideaBar-backBtn svg {
+  width: 1rem;
+  height: 1rem;
+
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+/* Eyebrow */
+
+.ideaBar-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 0.65rem;
+
+  color: var(--text-secondary);
+
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+/* Heading */
+
+.ideaBar-title {
+  margin: 0;
+
+  color: var(--text-primary);
+
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-weight: 600;
+
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+/* Description */
+
+.ideaBar-description {
+  max-width: 680px;
+
+  margin: 0.55rem 0 0;
+
+  color: var(--text-secondary);
+
+  font-size: clamp(0.88rem, 1.5vw, 0.95rem);
+
+  line-height: 1.7;
+}
+
+/* ================================================================
+   MOBILE
+================================================================ */
+
+@media (max-width: 600px) {
+
+  .deragleIdeaBarSection {
+    padding-inline: 0.85rem;
+  }
+
+  .deragleIdeaBar {
+    padding: 1.25rem 3rem 1.25rem 1rem;
+    border-radius: 0.7rem;
+  }
+
+  .ideaBar-backBar {
+    top: 0.65rem;
+    right: 0.65rem;
+  }
+
+  .ideaBar-backBtn {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .ideaBar-title {
+    font-size: 1.3rem;
+  }
+
+  .ideaBar-description {
+    font-size: 0.85rem;
+    line-height: 1.65;
+  }
+}
+
+
+
 /* ================================================= */
 /* HOME TRENDING CARD                                */
 /* ================================================= */
@@ -739,72 +872,72 @@
   
   width: 0.35rem;
   height: 0.35rem;
-
+  
   display: block;
   flex-shrink: 0;
-
+  
   border-radius: 50%;
-
+  
   background: var(--border-muted);
-
+  
   opacity: 0.55;
-
+  
   transition:
     width 0.2s ease,
     opacity 0.2s ease,
     background 0.2s ease;
-}
-
-
-.home-trending-dot--active{
-  width: 0.9rem;
-
-  border-radius: 999px;
-
-  background: var(--primary);
-
-  opacity: 1;
-}
-
-/* ================================================= */
-/* HOME TRENDING CARD CSS                                */
-/* ================================================= */
-
-
+  }
+  
+  
+  .home-trending-dot--active{
+    width: 0.9rem;
+    
+    border-radius: 999px;
+    
+    background: var(--primary);
+    
+    opacity: 1;
+  }
+  
+  /* ================================================= */
+  /* HOME TRENDING CARD CSS                                */
+  /* ================================================= */
+  
+  
 .home-trending-card{
   width: calc(100% - 3rem);
   max-width: 48rem;
-
+  
   min-height: 0;
 
   box-sizing: border-box;
 
   margin: 0;
   padding: 0.85rem;
-
+  
   border-radius: 1rem;
-
+  
   background: var(--card-background);
-
+  
   border: 1px solid var(--card-border);
-
+  
   box-shadow:
-    var(--card-shadow),
-    inset 0 1px 0 var(--card-inner-highlight);
-
+  var(--card-shadow),
+  inset 0 1px 0 var(--card-inner-highlight);
+  
   overflow: hidden;
-
+  
   transform: scale(1);
   transform-origin: center center;
-
+  
   transition:
-    transform 0.22s ease,
-    background 0.22s ease,
-    box-shadow 0.22s ease,
-    border-color 0.22s ease;
-
+  transform 0.22s ease,
+  background 0.22s ease,
+  box-shadow 0.22s ease,
+  border-color 0.22s ease;
+  
   cursor: pointer;
-
+  
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -812,6 +945,29 @@
 /* ---------- Card Hover ---------- */
 
 .home-trending-card:hover{
+  transform: scale(1.018);
+  
+  background: var(--card-background-hover);
+  
+  box-shadow:
+  var(--card-shadow-hover),
+  inset 0 1px 0 var(--card-inner-highlight);
+  
+  border-color: var(--card-border-hover);
+}
+
+
+/* ---------- Card Tap ---------- */
+
+.home-trending-card:active{
+  transform: scale(0.985);
+  
+  transition:
+  transform 0.08s ease;
+}
+
+/* ---------- trending card initial css --------- */
+.home-trending-card .initial-scale{
   transform: scale(1.018);
 
   background: var(--card-background-hover);
@@ -823,14 +979,22 @@
   border-color: var(--card-border-hover);
 }
 
+/* Desktop */
+.home-trending-cards > .home-trending-card:first-child{
+  margin-left: calc(50vw - 24rem);
+}
 
-/* ---------- Card Tap ---------- */
+/* Mobile / Small screens */
+@media (max-width: 750px){
 
-.home-trending-card:active{
-  transform: scale(0.985);
+  .home-trending-cards > .home-trending-card:first-child{
+    margin-left: 1.5rem; /* ya 0 */
+  }
 
-  transition:
-    transform 0.08s ease;
+  .home-trending-card{
+    scroll-snap-align: center;
+  }
+
 }
 
 

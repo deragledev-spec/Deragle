@@ -13,13 +13,7 @@
   padding: 0 0 10rem;
   box-sizing: border-box;
   color: var(--text-primary);
-  background:
-    radial-gradient(
-      circle at 8% 0%,
-      var(--home-header-inner-highlight),
-      transparent 30%
-    ),
-    var(--gradient-main);
+  background: transparent;
   overflow-wrap: anywhere;
 }
 
@@ -416,15 +410,6 @@
 
 /* DARK THEME */
 
-body.theme-black .review-page {
-  background:
-    radial-gradient(
-      circle at 8% 0%,
-      var(--home-header-inner-highlight),
-      transparent 30%
-    ),
-    var(--gradient-main);
-}
 
 body.theme-black .review-input {
   background: var(--background-glass);
