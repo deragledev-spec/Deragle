@@ -80,6 +80,23 @@ function addMissingMetadata(entities){
   })
 }
 
+// INTIAL ENTITIES SETUP
+export async function getInitialEntities(req,res){
+  try{
+    const coll = await getCollection("entities");
+    const entities = await coll.find({}).limit(10).toArray();
+
+    //ADDING MISSING DATA
+    addMissingMetadata(entities);
+
+    return res.json(entities);
+  } catch (err){
+    console.log("error occured", err);
+    return res.status(500).json({
+      err : "failed to fetch pulse entities"
+    });
+  }
+}
 
 // MAIN FUNC FOR GETTING ENTITIES 
 export async function getEntities(req,res){
@@ -96,5 +113,5 @@ export async function getEntities(req,res){
     return res.status(500).json({
       err : "failed to fetch pulse entities"
     });
-  }
+ }
 }

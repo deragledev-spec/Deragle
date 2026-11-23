@@ -1,6 +1,5 @@
 import { 
   getTrendArticles,
-  // get articles is directly used by the client means get articles is untouched here 
   getArticles
 } from '../services/homeEntitiesService.js';
 

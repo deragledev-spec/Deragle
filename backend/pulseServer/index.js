@@ -22,4 +22,5 @@ app.use("/pulse", pulseRoute);
 app.use("/home", homeRoute);
 app.use("/review", reviewRoute);
 
-app.listen(PORT, () => console.log("Pulse server started"));
+
+app.listen(PORT,"0.0.0.0", () => console.log("Pulse server started"));

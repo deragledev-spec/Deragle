@@ -7,4 +7,4 @@ const PORT = 9000;
 
 app.use(express.static(path.join(__dirname,"../../frontend")));
 
-app.listen(PORT,()=>{console.log("server started")});
+app.listen(PORT,"0.0.0.0",()=>{console.log("server started")});
