@@ -2,7 +2,7 @@ import {addHomeFallbackImages} from "../fallback_workers/article_image_fallback.
 
 export async function getTrendingArticles(){
  try{
-  const response = await fetch("http://localhost:8000/home/entities/trendingArticles");
+  const response = await fetch("https://deragle.onrender.com/home/entities/trendingArticles");
   
   const jsonObj = await response.json();
   
@@ -20,7 +20,7 @@ export async function getExploreArticles(
   ){
  try{
    
-  let url = `http://localhost:8000/home/entities/articles`;
+  let url = `https://deragle.onrender.com/home/entities/articles`;
   
   // Pagination request
   if (start_cursor && last_cursor) {
