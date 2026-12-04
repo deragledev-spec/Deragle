@@ -26,7 +26,7 @@ export const getpyqs = async (req,res) => {
             return res.status(200).json(docs);
 
         } else {
-            if (className && subjectName && !yearName){
+            if (className && subjectName){
                 // Process the request without year
                 const coll = await getCollection("pyqs");
 
@@ -37,7 +37,15 @@ export const getpyqs = async (req,res) => {
 
                 return res.status(200).json(docs);
             } else {
-                if (className && !subjectName && !yearName){
+                if (className && yearName){
+                    // Process the request without subject
+                    const coll = await getCollection("pyqs");
+                    const docs = await coll.find({
+                        class: className,
+                        year: yearName
+                    }).toArray();;
+                    return res.status(200).json(docs);
+                } else{
                     // Process the request without subject and year
                     const coll = await getCollection("pyqs");
                     const docs = await coll.find({
@@ -72,6 +80,20 @@ export const getSublist = async (req,res)  => {
         return res.status(200).json(subjects);
     } catch (err) {
         console.error("Error in subject list controller:", err);
+        return res.status(500).json({
+            error: "Internal server error"
+        });
+    }
+}
+
+//getting class lists
+export const getClasslist = async (req,res)  => {
+    try{
+        const coll = await getCollection("pyqs");
+        const classes = await coll.distinct("class");
+        return res.status(200).json(classes);
+    } catch (err) {
+        console.error("Error in class list controller:", err);
         return res.status(500).json({
             error: "Internal server error"
         });
